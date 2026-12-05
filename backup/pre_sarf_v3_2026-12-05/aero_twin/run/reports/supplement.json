@@ -1,0 +1,768 @@
+{
+  "metadata": {
+    "throttle": {
+      "variants": 120,
+      "variants_with_metadata": 120,
+      "metadata_segments": 5905,
+      "correct_source_segments": 5905,
+      "labels_equal_metadata_inclusive": 0,
+      "label_rows_outside_metadata": 22924,
+      "metadata_rows_outside_labels": 9
+    },
+    "thermal_rise": {
+      "variants": 120,
+      "variants_with_metadata": 120,
+      "metadata_segments": 382,
+      "correct_source_segments": 382,
+      "labels_equal_metadata_inclusive": 120,
+      "label_rows_outside_metadata": 0,
+      "metadata_rows_outside_labels": 0
+    },
+    "thermal_drop": {
+      "variants": 120,
+      "variants_with_metadata": 120,
+      "metadata_segments": 382,
+      "correct_source_segments": 382,
+      "labels_equal_metadata_inclusive": 119,
+      "label_rows_outside_metadata": 6,
+      "metadata_rows_outside_labels": 0
+    }
+  },
+  "injectors": {
+    "throttle": {
+      "E1 RPM": {
+        "changed_active": 15493,
+        "changed_outside": 305,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 92.3169474046064,
+        "paired_off_grid_pct": 90.73349948435889,
+        "signed_delta_among_changed_rows": {
+          "min": -4181.239,
+          "p10": -16.69,
+          "median": 0.1,
+          "p90": 18.55,
+          "max": 4479.527
+        },
+        "boundary_step_median_of_flight_p90": 16.7775,
+        "paired_boundary_step_median_of_flight_p90": 13.52
+      },
+      "E1 FFlow": {
+        "changed_active": 15325,
+        "changed_outside": 298,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 17.759539360605018,
+        "paired_off_grid_pct": 3.6997249914059815,
+        "signed_delta_among_changed_rows": {
+          "min": -138.846,
+          "p10": -0.135,
+          "median": 0.005,
+          "p90": 0.15,
+          "max": 181.997
+        },
+        "boundary_step_median_of_flight_p90": 0.1615,
+        "paired_boundary_step_median_of_flight_p90": 0.15
+      },
+      "E1 CHT1": {
+        "changed_active": 21762,
+        "changed_outside": 62,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 92.75094534204194,
+        "paired_off_grid_pct": 90.39403575111723,
+        "signed_delta_among_changed_rows": {
+          "min": -158.07,
+          "p10": -1.165,
+          "median": 0.01,
+          "p90": 1.275,
+          "max": 126.89
+        },
+        "boundary_step_median_of_flight_p90": 0.89175,
+        "paired_boundary_step_median_of_flight_p90": 0.37
+      },
+      "E1 CHT2": {
+        "changed_active": 21832,
+        "changed_outside": 52,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 92.89059814369199,
+        "paired_off_grid_pct": 90.72275696115504,
+        "signed_delta_among_changed_rows": {
+          "min": -158.07,
+          "p10": -1.2,
+          "median": 0.01,
+          "p90": 1.28,
+          "max": 126.89
+        },
+        "boundary_step_median_of_flight_p90": 0.8959999999999999,
+        "paired_boundary_step_median_of_flight_p90": 0.37
+      },
+      "E1 CHT3": {
+        "changed_active": 21874,
+        "changed_outside": 94,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 92.66715366105191,
+        "paired_off_grid_pct": 90.26297696803024,
+        "signed_delta_among_changed_rows": {
+          "min": -158.07,
+          "p10": -1.145,
+          "median": 0.01,
+          "p90": 1.19,
+          "max": 126.89
+        },
+        "boundary_step_median_of_flight_p90": 0.87075,
+        "paired_boundary_step_median_of_flight_p90": 0.3645
+      },
+      "E1 CHT4": {
+        "changed_active": 21933,
+        "changed_outside": 42,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 92.46519422481953,
+        "paired_off_grid_pct": 90.0953936060502,
+        "signed_delta_among_changed_rows": {
+          "min": -158.07,
+          "p10": -1.18,
+          "median": 0.01,
+          "p90": 1.25,
+          "max": 126.89
+        },
+        "boundary_step_median_of_flight_p90": 0.8795,
+        "paired_boundary_step_median_of_flight_p90": 0.3735
+      }
+    },
+    "thermal_rise": {
+      "E1 RPM": {
+        "changed_active": 0,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 91.16624159517737,
+        "paired_off_grid_pct": 91.16624159517737,
+        "signed_delta_among_changed_rows": null,
+        "boundary_step_median_of_flight_p90": 8.690000000000001,
+        "paired_boundary_step_median_of_flight_p90": 8.690000000000001
+      },
+      "E1 FFlow": {
+        "changed_active": 0,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 3.095293299327614,
+        "paired_off_grid_pct": 3.095293299327614,
+        "signed_delta_among_changed_rows": null,
+        "boundary_step_median_of_flight_p90": 0.111,
+        "paired_boundary_step_median_of_flight_p90": 0.111
+      },
+      "E1 CHT1": {
+        "changed_active": 10922,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 95.78019939717134,
+        "paired_off_grid_pct": 90.31416647345236,
+        "signed_delta_among_changed_rows": {
+          "min": -4.831,
+          "p10": 1.653,
+          "median": 9.612,
+          "p90": 20.3069,
+          "max": 32.022
+        },
+        "boundary_step_median_of_flight_p90": 18.586750000000002,
+        "paired_boundary_step_median_of_flight_p90": 0.236
+      },
+      "E1 CHT2": {
+        "changed_active": 11462,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 96.261303037329,
+        "paired_off_grid_pct": 90.51124507303501,
+        "signed_delta_among_changed_rows": {
+          "min": -3.755,
+          "p10": 1.6643,
+          "median": 9.5495,
+          "p90": 20.4307,
+          "max": 32.022
+        },
+        "boundary_step_median_of_flight_p90": 19.97875,
+        "paired_boundary_step_median_of_flight_p90": 0.268
+      },
+      "E1 CHT3": {
+        "changed_active": 10800,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 95.50776721539532,
+        "paired_off_grid_pct": 90.14607002086714,
+        "signed_delta_among_changed_rows": {
+          "min": -4.831,
+          "p10": 1.61,
+          "median": 9.2535,
+          "p90": 19.965,
+          "max": 32.022
+        },
+        "boundary_step_median_of_flight_p90": 17.1622,
+        "paired_boundary_step_median_of_flight_p90": 0.242
+      },
+      "E1 CHT4": {
+        "changed_active": 11260,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 96.2091351727336,
+        "paired_off_grid_pct": 90.48226292603756,
+        "signed_delta_among_changed_rows": {
+          "min": -4.467,
+          "p10": 1.6708,
+          "median": 9.5315,
+          "p90": 20.3559,
+          "max": 32.022
+        },
+        "boundary_step_median_of_flight_p90": 18.8669,
+        "paired_boundary_step_median_of_flight_p90": 0.2525
+      }
+    },
+    "thermal_drop": {
+      "E1 RPM": {
+        "changed_active": 0,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 91.39308414484809,
+        "paired_off_grid_pct": 91.39308414484809,
+        "signed_delta_among_changed_rows": null,
+        "boundary_step_median_of_flight_p90": 9.015,
+        "paired_boundary_step_median_of_flight_p90": 9.015
+      },
+      "E1 FFlow": {
+        "changed_active": 0,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 3.5395649892121988,
+        "paired_off_grid_pct": 3.5395649892121988,
+        "signed_delta_among_changed_rows": null,
+        "boundary_step_median_of_flight_p90": 0.104,
+        "paired_boundary_step_median_of_flight_p90": 0.104
+      },
+      "E1 CHT1": {
+        "changed_active": 10129,
+        "changed_outside": 1,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 95.73152953524986,
+        "paired_off_grid_pct": 90.65251618170156,
+        "signed_delta_among_changed_rows": {
+          "min": -4.994,
+          "p10": -3.255,
+          "median": -1.426,
+          "p90": -0.311,
+          "max": -0.027
+        },
+        "boundary_step_median_of_flight_p90": 2.8476,
+        "paired_boundary_step_median_of_flight_p90": 0.239
+      },
+      "E1 CHT2": {
+        "changed_active": 9702,
+        "changed_outside": 4,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 95.23587381188408,
+        "paired_off_grid_pct": 90.5708787684413,
+        "signed_delta_among_changed_rows": {
+          "min": -4.994,
+          "p10": -3.2729,
+          "median": -1.429,
+          "p90": -0.311,
+          "max": -0.028
+        },
+        "boundary_step_median_of_flight_p90": 2.73935,
+        "paired_boundary_step_median_of_flight_p90": 0.258
+      },
+      "E1 CHT3": {
+        "changed_active": 10549,
+        "changed_outside": 5,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 95.34666744416585,
+        "paired_off_grid_pct": 90.09271677648843,
+        "signed_delta_among_changed_rows": {
+          "min": -4.994,
+          "p10": -3.275,
+          "median": -1.423,
+          "p90": -0.31,
+          "max": -0.027
+        },
+        "boundary_step_median_of_flight_p90": 3.01315,
+        "paired_boundary_step_median_of_flight_p90": 0.2395
+      },
+      "E1 CHT4": {
+        "changed_active": 10098,
+        "changed_outside": 0,
+        "missing_mismatch": 0,
+        "off_grid_active_pct": 95.23587381188408,
+        "paired_off_grid_pct": 89.58539856551403,
+        "signed_delta_among_changed_rows": {
+          "min": -4.994,
+          "p10": -3.287,
+          "median": -1.454,
+          "p90": -0.3167,
+          "max": -0.027
+        },
+        "boundary_step_median_of_flight_p90": 2.7343,
+        "paired_boundary_step_median_of_flight_p90": 0.2465
+      }
+    }
+  },
+  "residuals_by_horizon_and_family": {
+    "thermal_drop": {
+      "1": {
+        "n": 6258,
+        "mean_abs_injected": 0.18582666340894732,
+        "mean_abs_paired": 0.15378690470783332,
+        "median_abs_injected": 0.15547084364453667,
+        "median_abs_paired": 0.120415558880552
+      },
+      "5": {
+        "n": 6258,
+        "mean_abs_injected": 0.895917549795943,
+        "mean_abs_paired": 0.7477408135164946,
+        "median_abs_injected": 0.7752246206402447,
+        "median_abs_paired": 0.5148211368260718
+      },
+      "30": {
+        "n": 6192,
+        "mean_abs_injected": 5.005900582620976,
+        "mean_abs_paired": 4.475113899879823,
+        "median_abs_injected": 3.919765293506117,
+        "median_abs_paired": 2.7415707765530897
+      }
+    },
+    "thermal_rise": {
+      "1": {
+        "n": 6466,
+        "mean_abs_injected": 1.695001785911332,
+        "mean_abs_paired": 0.1392708674236558,
+        "median_abs_injected": 1.4316850615487056,
+        "median_abs_paired": 0.09367530911802646
+      },
+      "5": {
+        "n": 6466,
+        "mean_abs_injected": 2.6288727043298565,
+        "mean_abs_paired": 0.6638841411264715,
+        "median_abs_injected": 2.29000841152137,
+        "median_abs_paired": 0.4431616437913988
+      },
+      "30": {
+        "n": 6466,
+        "mean_abs_injected": 10.050033064889224,
+        "mean_abs_paired": 3.902085937120358,
+        "median_abs_injected": 9.675777299431047,
+        "median_abs_paired": 2.552153141723494
+      }
+    }
+  },
+  "binary_operational_all_classifiers": {
+    "Logistic Regression / F1": {
+      "precision": 0.020149690409677727,
+      "recall": 0.648082526183164,
+      "f1": 0.03908420437762085,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 1823,
+      "false_alarms_per_normal_hour": 10.673979126310705,
+      "event_detection_rate": 0.6668383110195675,
+      "detected_events": 1295,
+      "missed_events": 647,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 0.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          1211
+        ],
+        "Thermal anomaly": [
+          118,
+          84
+        ]
+      }
+    },
+    "Logistic Regression / F2": {
+      "precision": 0.03442218634113451,
+      "recall": 0.4583038034490905,
+      "f1": 0.0640348560866121,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 9455,
+      "false_alarms_per_normal_hour": 55.36065421791976,
+      "event_detection_rate": 0.3861997940267765,
+      "detected_events": 750,
+      "missed_events": 1192,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 1.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          656
+        ],
+        "Thermal anomaly": [
+          118,
+          94
+        ]
+      }
+    },
+    "Logistic Regression / F3": {
+      "precision": 0.10390435715136831,
+      "recall": 0.41200094495629574,
+      "f1": 0.16595562463324504,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 12954,
+      "false_alarms_per_normal_hour": 75.84790214055342,
+      "event_detection_rate": 0.41040164778578786,
+      "detected_events": 797,
+      "missed_events": 1145,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 1.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          708
+        ],
+        "Thermal anomaly": [
+          118,
+          89
+        ]
+      }
+    },
+    "Random Forest / F1": {
+      "precision": 0.021272241719787584,
+      "recall": 0.32742735648476257,
+      "f1": 0.03994907885571542,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 23865,
+      "false_alarms_per_normal_hour": 139.7336872459709,
+      "event_detection_rate": 0.4428424304840371,
+      "detected_events": 860,
+      "missed_events": 1082,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          770
+        ],
+        "Thermal anomaly": [
+          118,
+          90
+        ]
+      }
+    },
+    "Random Forest / F2": {
+      "precision": 0.08797951639294588,
+      "recall": 0.4572801007953382,
+      "f1": 0.14756743707355502,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 23208,
+      "false_alarms_per_normal_hour": 135.88683903643383,
+      "event_detection_rate": 0.5319258496395468,
+      "detected_events": 1033,
+      "missed_events": 909,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          937
+        ],
+        "Thermal anomaly": [
+          118,
+          96
+        ]
+      }
+    },
+    "Random Forest / F3": {
+      "precision": 0.10868996775037043,
+      "recall": 0.490983542011182,
+      "f1": 0.17798013245033112,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 13898,
+      "false_alarms_per_normal_hour": 81.37518480387612,
+      "event_detection_rate": 0.5072090628218332,
+      "detected_events": 985,
+      "missed_events": 957,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          891
+        ],
+        "Thermal anomaly": [
+          118,
+          94
+        ]
+      }
+    },
+    "Histogram Gradient Boosting / F1": {
+      "precision": 0.020849977039548592,
+      "recall": 0.5220096070556737,
+      "f1": 0.04009835559843575,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 23044,
+      "false_alarms_per_normal_hour": 134.92659077712776,
+      "event_detection_rate": 0.6333676622039135,
+      "detected_events": 1230,
+      "missed_events": 712,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 1.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          1122
+        ],
+        "Thermal anomaly": [
+          118,
+          108
+        ]
+      }
+    },
+    "Histogram Gradient Boosting / F2": {
+      "precision": 0.06822143916913946,
+      "recall": 0.5793369556658005,
+      "f1": 0.12206837621018923,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 47814,
+      "false_alarms_per_normal_hour": 279.95920896622056,
+      "event_detection_rate": 0.8398558187435633,
+      "detected_events": 1631,
+      "missed_events": 311,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          1520
+        ],
+        "Thermal anomaly": [
+          118,
+          111
+        ]
+      }
+    },
+    "Histogram Gradient Boosting / F3": {
+      "precision": 0.07500856709257356,
+      "recall": 0.6032758484920072,
+      "f1": 0.13342738213421113,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 41226,
+      "false_alarms_per_normal_hour": 241.3853337692184,
+      "event_detection_rate": 0.8341915550978373,
+      "detected_events": 1620,
+      "missed_events": 322,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          1509
+        ],
+        "Thermal anomaly": [
+          118,
+          111
+        ]
+      }
+    }
+  },
+  "test_by_aircraft": {
+    "C172R": {
+      "accuracy": 0.8032606745604592,
+      "macro_f1": 0.45288655045149895,
+      "balanced_accuracy": 0.5997691717602909,
+      "confusion": [
+        [
+          106117,
+          23566,
+          1323
+        ],
+        [
+          906,
+          682,
+          15
+        ],
+        [
+          446,
+          63,
+          658
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9874196279857447,
+          "recall": 0.8100163351296887,
+          "f1": 0.889963308522906,
+          "average_precision": 0.9877728057811872,
+          "support": 131006
+        },
+        "Throttle anomaly": {
+          "precision": 0.028053144667023158,
+          "recall": 0.42545227698066124,
+          "f1": 0.05263564096627306,
+          "average_precision": 0.07684003267186522,
+          "support": 1603
+        },
+        "Thermal anomaly": {
+          "precision": 0.32965931863727455,
+          "recall": 0.5638389031705227,
+          "f1": 0.41606070186531774,
+          "average_precision": 0.5338698193441598,
+          "support": 1167
+        }
+      }
+    },
+    "C172S": {
+      "accuracy": 0.9281160888930785,
+      "macro_f1": 0.5116012369812435,
+      "balanced_accuracy": 0.6352427763705486,
+      "confusion": [
+        [
+          156010,
+          8976,
+          1421
+        ],
+        [
+          1240,
+          701,
+          55
+        ],
+        [
+          475,
+          34,
+          820
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9891266444761452,
+          "recall": 0.9375206571838925,
+          "f1": 0.9626325077437587,
+          "average_precision": 0.9923316257068421,
+          "support": 166407
+        },
+        "Throttle anomaly": {
+          "precision": 0.07218618061991557,
+          "recall": 0.35120240480961923,
+          "f1": 0.11975741009652345,
+          "average_precision": 0.1404757270774735,
+          "support": 1996
+        },
+        "Thermal anomaly": {
+          "precision": 0.35714285714285715,
+          "recall": 0.617005267118134,
+          "f1": 0.45241379310344826,
+          "average_precision": 0.5741057046966965,
+          "support": 1329
+        }
+      }
+    },
+    "SR20": {
+      "accuracy": 0.9136190429059237,
+      "macro_f1": 0.4662824036893423,
+      "balanced_accuracy": 0.6187776688111387,
+      "confusion": [
+        [
+          146206,
+          10015,
+          2205
+        ],
+        [
+          1059,
+          817,
+          27
+        ],
+        [
+          596,
+          62,
+          669
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9888070552748865,
+          "recall": 0.9228661962051683,
+          "f1": 0.9546993506090693,
+          "average_precision": 0.9914641391110539,
+          "support": 158426
+        },
+        "Throttle anomaly": {
+          "precision": 0.07499541031760602,
+          "recall": 0.42932212296374145,
+          "f1": 0.1276861764476049,
+          "average_precision": 0.17803207011810318,
+          "support": 1903
+        },
+        "Thermal anomaly": {
+          "precision": 0.23061013443640124,
+          "recall": 0.5041446872645065,
+          "f1": 0.3164616840113529,
+          "average_precision": 0.4658283800761491,
+          "support": 1327
+        }
+      }
+    },
+    "SR20G6": {
+      "accuracy": 0.9666329999507316,
+      "macro_f1": 0.5779819854770264,
+      "balanced_accuracy": 0.6385092198005319,
+      "confusion": [
+        [
+          155378,
+          2471,
+          1153
+        ],
+        [
+          998,
+          884,
+          29
+        ],
+        [
+          744,
+          23,
+          696
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9889129327902241,
+          "recall": 0.977207833863725,
+          "f1": 0.9830255407722335,
+          "average_precision": 0.9905174054696673,
+          "support": 159002
+        },
+        "Throttle anomaly": {
+          "precision": 0.2616933096506809,
+          "recall": 0.46258503401360546,
+          "f1": 0.33427869162412555,
+          "average_precision": 0.28214754143297294,
+          "support": 1911
+        },
+        "Thermal anomaly": {
+          "precision": 0.3706070287539936,
+          "recall": 0.47573479152426523,
+          "f1": 0.41664172403472016,
+          "average_precision": 0.46209424309746067,
+          "support": 1463
+        }
+      }
+    }
+  },
+  "selected_thermal_recall_by_subtype": {
+    "thermal_drop": {
+      "scored": 2610,
+      "recall": 0.09157088122605364
+    },
+    "thermal_rise": {
+      "scored": 2676,
+      "recall": 0.9730941704035875
+    }
+  },
+  "macro_f1_outside_two_seconds_of_boundaries": {
+    "Logistic Regression / F1": 0.17851988474813177,
+    "Logistic Regression / F2": 0.2980197656804216,
+    "Logistic Regression / F3": 0.3978286514728515,
+    "Random Forest / F1": 0.2794545816436477,
+    "Random Forest / F2": 0.43413610959473675,
+    "Random Forest / F3": 0.45749738669050427,
+    "Histogram Gradient Boosting / F1": 0.2274316703142025,
+    "Histogram Gradient Boosting / F2": 0.371731689561213,
+    "Histogram Gradient Boosting / F3": 0.38847054362680106
+  },
+  "boundary_removed_by_class": [
+    7265,
+    6678,
+    470
+  ]
+}

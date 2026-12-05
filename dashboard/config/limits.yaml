@@ -1,0 +1,10 @@
+# Engine operating limits (filled by the engineering team).
+# Leave empty (null) until verified against the target engine manual revision.
+# D6 (time-to-limit), D7 (mission margins), and the fixed-limit monitor in D8
+# will display "Limit not set" while a limit is null.
+
+cht_c_max: null
+egt_c_max: null
+oil_press_psi_min: null
+oil_temp_c_max: null
+vibration_g_max: null

@@ -1,0 +1,206 @@
+{
+  "C172R": {
+    "metrics": {
+      "accuracy": 0.6840016146393972,
+      "macro_f1": 0.46641226121424956,
+      "balanced_accuracy": 0.569958570860657,
+      "confusion": [
+        [
+          90081,
+          40565,
+          360
+        ],
+        [
+          758,
+          842,
+          3
+        ],
+        [
+          457,
+          130,
+          580
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.986691640378549,
+          "recall": 0.6876097277987268,
+          "f1": 0.8104380527390667,
+          "average_precision": 0.987287283898247,
+          "support": 131006
+        },
+        "Throttle anomaly": {
+          "precision": 0.02027108361220117,
+          "recall": 0.5252651278852152,
+          "f1": 0.03903569772832638,
+          "average_precision": 0.045662025440487065,
+          "support": 1603
+        },
+        "Thermal anomaly": {
+          "precision": 0.6150583244962884,
+          "recall": 0.49700085689802914,
+          "f1": 0.5497630331753555,
+          "average_precision": 0.509883212465141,
+          "support": 1167
+        }
+      }
+    },
+    "train_groups": 63,
+    "test_groups": 5,
+    "fit_seconds": 40.723632999986876,
+    "eligible_rows": 133776
+  },
+  "C172S": {
+    "metrics": {
+      "accuracy": 0.9406829590177456,
+      "macro_f1": 0.5142015846060962,
+      "balanced_accuracy": 0.6046716143455109,
+      "confusion": [
+        [
+          158311,
+          6893,
+          1203
+        ],
+        [
+          1331,
+          618,
+          47
+        ],
+        [
+          566,
+          28,
+          735
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9881591431139518,
+          "recall": 0.9513482004963734,
+          "f1": 0.9694043445647016,
+          "average_precision": 0.9912448339521533,
+          "support": 166407
+        },
+        "Throttle anomaly": {
+          "precision": 0.08197373656983685,
+          "recall": 0.3096192384769539,
+          "f1": 0.129627687467226,
+          "average_precision": 0.1305147540066412,
+          "support": 1996
+        },
+        "Thermal anomaly": {
+          "precision": 0.3702770780856423,
+          "recall": 0.5530474040632054,
+          "f1": 0.44357272178636087,
+          "average_precision": 0.5335112547071148,
+          "support": 1329
+        }
+      }
+    },
+    "train_groups": 63,
+    "test_groups": 5,
+    "fit_seconds": 40.57028059998993,
+    "eligible_rows": 169732
+  },
+  "SR20": {
+    "metrics": {
+      "accuracy": 0.8547718612362053,
+      "macro_f1": 0.38964554049922806,
+      "balanced_accuracy": 0.5957990332240041,
+      "confusion": [
+        [
+          136711,
+          15386,
+          6329
+        ],
+        [
+          1037,
+          797,
+          69
+        ],
+        [
+          555,
+          101,
+          671
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9884890421755131,
+          "recall": 0.8629328519308699,
+          "f1": 0.9214535822248584,
+          "average_precision": 0.9905652151488236,
+          "support": 158426
+        },
+        "Throttle anomaly": {
+          "precision": 0.04894374846475068,
+          "recall": 0.418812401471361,
+          "f1": 0.08764502116896684,
+          "average_precision": 0.10421754353686435,
+          "support": 1903
+        },
+        "Thermal anomaly": {
+          "precision": 0.0949214881878625,
+          "recall": 0.5056518462697814,
+          "f1": 0.15983801810385898,
+          "average_precision": 0.4129154390417475,
+          "support": 1327
+        }
+      }
+    },
+    "train_groups": 63,
+    "test_groups": 5,
+    "fit_seconds": 39.312404399970546,
+    "eligible_rows": 161656
+  },
+  "SR20G6": {
+    "metrics": {
+      "accuracy": 0.966134157757304,
+      "macro_f1": 0.5689761073199561,
+      "balanced_accuracy": 0.6286887997903029,
+      "confusion": [
+        [
+          155353,
+          2367,
+          1282
+        ],
+        [
+          1052,
+          828,
+          31
+        ],
+        [
+          750,
+          17,
+          696
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9885336133116986,
+          "recall": 0.9770506031370675,
+          "f1": 0.9827585661554228,
+          "average_precision": 0.9894426546600248,
+          "support": 159002
+        },
+        "Throttle anomaly": {
+          "precision": 0.2577833125778331,
+          "recall": 0.43328100470957615,
+          "f1": 0.32324809681827055,
+          "average_precision": 0.23212686414896483,
+          "support": 1911
+        },
+        "Thermal anomaly": {
+          "precision": 0.3464410154305625,
+          "recall": 0.47573479152426523,
+          "f1": 0.4009216589861751,
+          "average_precision": 0.45182655941328526,
+          "support": 1463
+        }
+      }
+    },
+    "train_groups": 63,
+    "test_groups": 5,
+    "fit_seconds": 39.894768800004385,
+    "eligible_rows": 162376
+  }
+}

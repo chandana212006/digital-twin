@@ -1,0 +1,677 @@
+[
+  {
+    "path": "aero_twin/.gitignore",
+    "sha256": "c0871d945ccc3eedf5aa7a6fb9508089e773f017e242ab82736414a429986149",
+    "bytes": 43
+  },
+  {
+    "path": "aero_twin/__init__.py",
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "bytes": 2
+  },
+  {
+    "path": "aero_twin/advanced.py",
+    "sha256": "deac19a914aa32f949f343e926ac1c181f29b74cbab9ed048bb4311bdfc6f60c",
+    "bytes": 3351
+  },
+  {
+    "path": "aero_twin/alarm.py",
+    "sha256": "718e5947a3ec3072333e72e5a96e2ec1bbf1def7c9426bf350a81a747cf3753c",
+    "bytes": 2726
+  },
+  {
+    "path": "aero_twin/audit.py",
+    "sha256": "afe7657b1b8053899a7849e50f015b37107867a3c7458d90d3e4a84ba21d87d2",
+    "bytes": 13796
+  },
+  {
+    "path": "aero_twin/data.py",
+    "sha256": "169bd8ebf0dc1b2ac5d73c6444efe2c7d828b6c4d3f5765daeddec642bcb7adb",
+    "bytes": 10464
+  },
+  {
+    "path": "aero_twin/demo.py",
+    "sha256": "9ab331ebe973aeebad19221690dc1dcbe34b810cdd0f0d25b9f051ff83767399",
+    "bytes": 2884
+  },
+  {
+    "path": "aero_twin/evaluation.py",
+    "sha256": "3a96c562a76bc497151a3d0ca26c9b3529e1b2de1f6b2e6324bd4f2cfb7a6554",
+    "bytes": 4606
+  },
+  {
+    "path": "aero_twin/final_demo.py",
+    "sha256": "41428476f3a8974a6a1fde282f0e5a40a97192b7e7df64387c103335e23a72b9",
+    "bytes": 3043
+  },
+  {
+    "path": "aero_twin/final_evaluation.py",
+    "sha256": "58a08169db88c73505f456bc45f3e66db5601ba234852d8b2c8cf37be0ac9a62",
+    "bytes": 7170
+  },
+  {
+    "path": "aero_twin/final_report.py",
+    "sha256": "53e3329234878129709f820d3dd3a2811e72e721a124cb1e281edf84720facca",
+    "bytes": 25205
+  },
+  {
+    "path": "aero_twin/INTEGRATION.md",
+    "sha256": "fe13618eef8c15bfe85301df371f5aafd7517586211fc7db1949a36ff312a929",
+    "bytes": 2495
+  },
+  {
+    "path": "aero_twin/MODEL_CARD.md",
+    "sha256": "dbd518d6159a510d2bab73ec9206d8860f242673526935bcbf3fb9756d71de69",
+    "bytes": 2021
+  },
+  {
+    "path": "aero_twin/optimize.py",
+    "sha256": "43396be3bd3b3c6c20aaa6255d32d399191380b094c108234df8fd3119652c1a",
+    "bytes": 18519
+  },
+  {
+    "path": "aero_twin/perturb.py",
+    "sha256": "9f79a66189333ba936aa3ded841e9642c4be2863469e6c33a235d847baed7954",
+    "bytes": 3971
+  },
+  {
+    "path": "aero_twin/physics.py",
+    "sha256": "b7c679f18fca97f5e741960f18a54d02bb03a29247f225b2f7eafaa6cdeca8f5",
+    "bytes": 4574
+  },
+  {
+    "path": "aero_twin/pipeline.py",
+    "sha256": "c857a1b02d1319331cbc99f856162dd1dffc2520148c59736a36762349578350",
+    "bytes": 4166
+  },
+  {
+    "path": "aero_twin/README.md",
+    "sha256": "680c26a022d76c1ef18daf8234538247cfaa3092196d1c296fecf95cf2afc0a3",
+    "bytes": 4275
+  },
+  {
+    "path": "aero_twin/report.py",
+    "sha256": "ac6a703477ee45a027707c8caa583582771c6c13b27078cdb1ee74dd97e952ea",
+    "bytes": 18751
+  },
+  {
+    "path": "aero_twin/report_cli.py",
+    "sha256": "5ac377e606a46a5c30a183d28de1301fae5855997b9941b35c405a2cb723e339",
+    "bytes": 572
+  },
+  {
+    "path": "aero_twin/requirements.txt",
+    "sha256": "1ad4adf41b3c0076426a7a0524da5555fd8a7b80cc38bd725c3fbb76c9ace57e",
+    "bytes": 116
+  },
+  {
+    "path": "aero_twin/robustness.py",
+    "sha256": "15df8ccf37b93a07d18eae2de5ec69c596901ea94b8c7ae7037bbec09813975d",
+    "bytes": 4073
+  },
+  {
+    "path": "aero_twin/run/models/aero_twin.joblib",
+    "sha256": "e21f202e94f66b112fb1c30ccb99488dc848296cc4e9b57775465b5e8ce309c5",
+    "bytes": 4382800
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/C172R.joblib",
+    "sha256": "e3d0087893a24a0170dd6347937d59662b291b4733a01c30058711cc6e0e88a9",
+    "bytes": 3653887
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/C172R.json",
+    "sha256": "dba5a07e98cf186998125a08981f0dac0a190f8de671fe62fec6ebf001b34b34",
+    "bytes": 1171
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/C172S.joblib",
+    "sha256": "05f1005c17d58871ab603aa074496e0d39a1a4103fd06602ec8f3028c89d0ec3",
+    "bytes": 3586800
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/C172S.json",
+    "sha256": "51dec205767c2deb794a9e0ea702bcbf6ddc0e0d5e76eeed8369e480fbdea635",
+    "bytes": 1171
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/SR20.joblib",
+    "sha256": "ee583e787e3823328bf85fb68ad2df438d0eb4eda1ea93fa20efd6766b2b6b53",
+    "bytes": 3806258
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/SR20.json",
+    "sha256": "31db31becedf74f2320874bc490318c4d29f7dcb1299ef04567b3784d161caa8",
+    "bytes": 1177
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/SR20G6.joblib",
+    "sha256": "0875238855cde1c880c0f60fb9f0142e4d2028cf2960d12801f967f3066cc311",
+    "bytes": 4159689
+  },
+  {
+    "path": "aero_twin/run/models/aircraft_transfer/SR20G6.json",
+    "sha256": "d10b955ccf30a82dd3d092602fe08a68cd7fc2664b10dc8444fc0f38b1e5039a",
+    "bytes": 1175
+  },
+  {
+    "path": "aero_twin/run/models/histogram_gradient_boosting_F1.joblib",
+    "sha256": "11f9d1eba7648b3d3f46e6a5ddc95817b5ab69341437e4894e48bbe9ddc46ca4",
+    "bytes": 350864
+  },
+  {
+    "path": "aero_twin/run/models/histogram_gradient_boosting_F2.joblib",
+    "sha256": "5df33b0702df69883f61fc177158bcb59e88b2787668de87a40982e2f114469b",
+    "bytes": 393857
+  },
+  {
+    "path": "aero_twin/run/models/histogram_gradient_boosting_F3.joblib",
+    "sha256": "cd12d12bb5b4e539e19e2e9a0c31af5a2ffc7e76985764d5aebc13f9c53d9c5f",
+    "bytes": 438783
+  },
+  {
+    "path": "aero_twin/run/models/logistic_regression_F1.joblib",
+    "sha256": "1456385ca239e9ebfefc21fc16dc683a352cbefc45041357231ac1e6dfbcad67",
+    "bytes": 1146
+  },
+  {
+    "path": "aero_twin/run/models/logistic_regression_F2.joblib",
+    "sha256": "2794f42ad4e0f35f370adeed7b57aee5ab8e323fbcd93397d959815ae5ed8954",
+    "bytes": 3214
+  },
+  {
+    "path": "aero_twin/run/models/logistic_regression_F3.joblib",
+    "sha256": "1f4c00b14e71b7c099a6ed95b0bbb60d653a4f87dfc13ccd03ae725bc8a7c172",
+    "bytes": 4904
+  },
+  {
+    "path": "aero_twin/run/models/random_forest_F1.joblib",
+    "sha256": "5bff0f54bde13660020f89e5ae73ac5002ee2391d81919a782b0c0dd11639d18",
+    "bytes": 5501417
+  },
+  {
+    "path": "aero_twin/run/models/random_forest_F2.joblib",
+    "sha256": "ee84c80c29987d09447ee7ff281841a9b54eece18482e4cf9149ff6cb5ad7eda",
+    "bytes": 4587241
+  },
+  {
+    "path": "aero_twin/run/models/random_forest_F3.joblib",
+    "sha256": "64cb0118936433e85d4100f82741ce86278a025e8b23fd570c8eec0ef59c1fa7",
+    "bytes": 4072391
+  },
+  {
+    "path": "aero_twin/run/reports/aircraft_transfer.json",
+    "sha256": "ebf4e8123b22c6e4d4b51d48ae2846c69fa29c59055c72c9491ed9cbcb4a0f53",
+    "bytes": 5153
+  },
+  {
+    "path": "aero_twin/run/reports/aircraft_transfer.md",
+    "sha256": "83de9d091c4c761bb69e4d424458000238a41f7d8c59684dea1a934401ec8d56",
+    "bytes": 707
+  },
+  {
+    "path": "aero_twin/run/reports/dataset_audit.json",
+    "sha256": "172d1447c159e177a67e162625fe2d0de4bb9bcf460ab7afb17e2757e0d06b2a",
+    "bytes": 1788597
+  },
+  {
+    "path": "aero_twin/run/reports/figures/01_cht_predictions.png",
+    "sha256": "5ce0f0ec2a2112a149164f06c14c84325f299d5a6e2ea0617a7f4139ed6fb96a",
+    "bytes": 218880
+  },
+  {
+    "path": "aero_twin/run/reports/figures/02_residuals.png",
+    "sha256": "7fc674bfbf0da08218ae99f4caae5606ef617127406700addf32a87e422f5586",
+    "bytes": 126897
+  },
+  {
+    "path": "aero_twin/run/reports/figures/03_cusum.png",
+    "sha256": "6234629fa5243f017de630f6a5f5dddc3352b1cad2e4b3d08390de3079b56b27",
+    "bytes": 46169
+  },
+  {
+    "path": "aero_twin/run/reports/figures/04_classifiers.png",
+    "sha256": "ee7e52ac7d4bdf73ed8f1799d675ed461219c81e2c8a438a75687296352d08da",
+    "bytes": 31439
+  },
+  {
+    "path": "aero_twin/run/reports/figures/05_ablation.png",
+    "sha256": "e40fe0ff02904591994cc618ec0e2f950e449502b3c2e160e8264edf20398740",
+    "bytes": 49306
+  },
+  {
+    "path": "aero_twin/run/reports/figures/06_confusion.png",
+    "sha256": "fb1b5545f88650472b92b1e8400a9fd0fcf779cfc638dddbd05be425842daad1",
+    "bytes": 258051
+  },
+  {
+    "path": "aero_twin/run/reports/figures/07_per_class.png",
+    "sha256": "edd02d9f1d760d47799bcae3ece703b7a9af50629229957020102ed322dc5e2f",
+    "bytes": 28761
+  },
+  {
+    "path": "aero_twin/run/reports/figures/08_cost.png",
+    "sha256": "bfe67694236e9d250b5bc653970162d898f5bbb06f8f8c5b140b6d1e60bd5526",
+    "bytes": 51774
+  },
+  {
+    "path": "aero_twin/run/reports/figures/09_heldout_replay.png",
+    "sha256": "695dd548e261e81b9bfe840da6eb653350df8a51888c5f7da5b6d5c5c0e297c0",
+    "bytes": 185339
+  },
+  {
+    "path": "aero_twin/run/reports/metrics.json",
+    "sha256": "6bb6bd0430f19c9805ecf9cd1868065bfce9a23b9d13fb0ec4c2efab9af1e3b4",
+    "bytes": 42476
+  },
+  {
+    "path": "aero_twin/run/reports/model_comparison.csv",
+    "sha256": "7c2246a4a7bb36775a9d204b73af3d246adc76d4b28930b3bd6c0cada2f55263",
+    "bytes": 1893
+  },
+  {
+    "path": "aero_twin/run/reports/presentation_summary.md",
+    "sha256": "3ab8cf7156730ad1ba9e4b543c64b818a197138d8bf94b93716edc4916320543",
+    "bytes": 3356
+  },
+  {
+    "path": "aero_twin/run/reports/release_audit.md",
+    "sha256": "63b689d3bc51e781f3d694371cdaa2cea5f596d72d41b1eefbbe1d605e510402",
+    "bytes": 5483
+  },
+  {
+    "path": "aero_twin/run/reports/representative_flight.json",
+    "sha256": "75f6ea2e96f4313bdf4927c6eac39ea0bcae3cd4977d27255bbf73bd6cdc0996",
+    "bytes": 314
+  },
+  {
+    "path": "aero_twin/run/reports/results.md",
+    "sha256": "63c66c33f2eaf83254c932146575a14268693bcad2fa397c5545d97908be2f0f",
+    "bytes": 4031
+  },
+  {
+    "path": "aero_twin/run/reports/robustness.json",
+    "sha256": "b6e02d4d5e3e4572fe5fac288ff66a66ec1b869e169918634e8a4afda28eccb3",
+    "bytes": 5087
+  },
+  {
+    "path": "aero_twin/run/reports/robustness.md",
+    "sha256": "e48472959b96c06575175d073d48d3e0dd9ffb798da1ce218e2fe7530a33b7a3",
+    "bytes": 848
+  },
+  {
+    "path": "aero_twin/run/reports/split_manifest.csv",
+    "sha256": "f7b9d4f65e2daf04825abb2a5eb10687ef1b980d711d13dd2486e11463e46d64",
+    "bytes": 54336
+  },
+  {
+    "path": "aero_twin/run/reports/streaming_replay.json",
+    "sha256": "a2e86dfa3db7207b8ff07e6883355a398397f3aa1b6480d7dd9f9e87f7d39a83",
+    "bytes": 293
+  },
+  {
+    "path": "aero_twin/run/reports/supplement.json",
+    "sha256": "1f97fa036b0687256c2665552009e8f78be2b3a0ff445c30ee4436d70b68b3a3",
+    "bytes": 22994
+  },
+  {
+    "path": "aero_twin/selection.py",
+    "sha256": "1a109f67baaa0f3a84ab530c5119fd6fbff497b0c9c43fded9ea7d2a03831fea",
+    "bytes": 6022
+  },
+  {
+    "path": "aero_twin/smoke/models/aero_twin.joblib",
+    "sha256": "3d5f5bd41bdd52d33e544b96b8cae248ef2d8f897b7afd7bc60aa828e25d4e54",
+    "bytes": 88622
+  },
+  {
+    "path": "aero_twin/smoke/models/histogram_gradient_boosting_F1.joblib",
+    "sha256": "3f2678249d74efb9a6752fe480df3fbafbafefce78d4da3dcca490a009f8858c",
+    "bytes": 23313
+  },
+  {
+    "path": "aero_twin/smoke/models/histogram_gradient_boosting_F2.joblib",
+    "sha256": "0b9e3aeb65c624d0c3b463f2bea9eec82ffd6dca51ff3f1822e3fa25ddb23c41",
+    "bytes": 52290
+  },
+  {
+    "path": "aero_twin/smoke/models/histogram_gradient_boosting_F3.joblib",
+    "sha256": "31c562802aa4f29863fff31b585eb2d7c7f526b88b6c7bea39733e3f25b9643d",
+    "bytes": 93172
+  },
+  {
+    "path": "aero_twin/smoke/models/logistic_regression_F1.joblib",
+    "sha256": "a6f9a1e4ec0e4ca36c14aeff290384ae5c7aa5662481b9bab6ec3681825c4054",
+    "bytes": 1141
+  },
+  {
+    "path": "aero_twin/smoke/models/logistic_regression_F2.joblib",
+    "sha256": "45a057cd745c665f9db149394e89cce6eea630e000fce09866256d5a7c339c9c",
+    "bytes": 3223
+  },
+  {
+    "path": "aero_twin/smoke/models/logistic_regression_F3.joblib",
+    "sha256": "02a145d29fbe9792599a9750791d31228690b00bf40e24db50dc2b8aa8b816ce",
+    "bytes": 4902
+  },
+  {
+    "path": "aero_twin/smoke/models/random_forest_F1.joblib",
+    "sha256": "949f20bfeb9a4cdeec5118d02a7a0d151f79216531311e2e3fe6fc5f27a1c041",
+    "bytes": 112481
+  },
+  {
+    "path": "aero_twin/smoke/models/random_forest_F2.joblib",
+    "sha256": "267e8519b8a403c6ee54aea86a7a8666fd748f8289b0d4801daf8e70c34ed4a2",
+    "bytes": 81470
+  },
+  {
+    "path": "aero_twin/smoke/models/random_forest_F3.joblib",
+    "sha256": "a5ae802d27e5e00fc70da5ab2b6388bc20b36702e7d3987f206fada3867272f8",
+    "bytes": 81513
+  },
+  {
+    "path": "aero_twin/smoke/reports/dataset_audit.json",
+    "sha256": "7a8e9e611cf27ce700aa7c29e9fec169f102cd00cdfe4598bba8b67876478229",
+    "bytes": 302739
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/01_cht_predictions.png",
+    "sha256": "62e070ae6e77b265b3011b1f4707a532dc900bb9ab4d0e056817e6fff5f12da6",
+    "bytes": 219912
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/02_residuals.png",
+    "sha256": "990960409729bd34b333be807aa9be52bb495fedc00fa251a726b3542d335b46",
+    "bytes": 132501
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/03_cusum.png",
+    "sha256": "14df91fc2139688eeb8c1f2ca0417a6e9e0a0f627e5deb2582e4d725d351d829",
+    "bytes": 46096
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/04_classifiers.png",
+    "sha256": "1574acbe8c8f99cfafe19dc9f9c33ba62fb79da30a94ee5b0e32afbd835209fa",
+    "bytes": 31412
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/05_ablation.png",
+    "sha256": "76ffcba02b801dc7c5b60cc2497ef24d302ac8c35ecad249f6f56a8a5180f0d0",
+    "bytes": 45647
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/06_confusion.png",
+    "sha256": "06a59769ebe38f2e524cd831acf1db47660445eb5061d0c2b9c9f81500e40af8",
+    "bytes": 241941
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/07_per_class.png",
+    "sha256": "9272aabab273dc92f1d300210e8b4e65e1ef0d7ea5c126dc390dba8097c9a304",
+    "bytes": 28703
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/08_cost.png",
+    "sha256": "42113f534248b01f2a3f15138b7c09e99f7e09aa47607c5bef1fddf1e3c382ca",
+    "bytes": 53635
+  },
+  {
+    "path": "aero_twin/smoke/reports/figures/09_heldout_replay.png",
+    "sha256": "ea7a85ff322a19da0ea1a682cb27bad1ccac57c69b1f52ab51b36aff5ec9b009",
+    "bytes": 184931
+  },
+  {
+    "path": "aero_twin/smoke/reports/metrics.json",
+    "sha256": "5f9d53121f7602c3a5aa8c1aa7d9707016a9134037c843309167b054963625dc",
+    "bytes": 39566
+  },
+  {
+    "path": "aero_twin/smoke/reports/model_comparison.csv",
+    "sha256": "17e62eef79cf3f6b77c56d20bb9d3b92ebbbd463b48e81f8902a93eefff18fc7",
+    "bytes": 1890
+  },
+  {
+    "path": "aero_twin/smoke/reports/presentation_summary.md",
+    "sha256": "5cd1c5213c564d3532f7b6e26398b9d33a0f83428f65ae01beab2e7da6942dd8",
+    "bytes": 2409
+  },
+  {
+    "path": "aero_twin/smoke/reports/representative_flight.json",
+    "sha256": "c2953ae606b74a4b8d5d6bafdfacf00d3224f133b73ff2ad85c1af7c6e5e8c11",
+    "bytes": 313
+  },
+  {
+    "path": "aero_twin/smoke/reports/results.md",
+    "sha256": "c768ed3dd56851f0c2cd13b265ae6271a3426f902a35f72319ea11efba183406",
+    "bytes": 3805
+  },
+  {
+    "path": "aero_twin/smoke/reports/split_manifest.csv",
+    "sha256": "a67ff5e35b8a9cfd1135c6a5c14c1f40523a26874ce6370a91d24e84420fc761",
+    "bytes": 9051
+  },
+  {
+    "path": "aero_twin/SOURCES.md",
+    "sha256": "74dc3625436f0b3d092e7854cf0909d33fb741141353f5f9524429c7e837d2a7",
+    "bytes": 9549
+  },
+  {
+    "path": "aero_twin/test_final.py",
+    "sha256": "9e2605a833717f3789374f442ef533e5a3a8ce3248ab99c90bb27ceea8d770c0",
+    "bytes": 5958
+  },
+  {
+    "path": "aero_twin/test_twin.py",
+    "sha256": "56e73c281a6046b8c094242f56c5050b976b440cdee95b74f0f040a68593471e",
+    "bytes": 6273
+  },
+  {
+    "path": "aero_twin/train.py",
+    "sha256": "3636005f168a55d6237a0a322d7df437339d920f40f3d4447254786d44ab0f94",
+    "bytes": 13606
+  },
+  {
+    "path": "aero_twin/transfer.py",
+    "sha256": "53337d30d4e9a4216c4b1bf5ad59c2061786494cd6f081c7fd4fa710e5e110f7",
+    "bytes": 4942
+  },
+  {
+    "path": "aero_twin/v2/models/final/aero_twin/__init__.py",
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "bytes": 2
+  },
+  {
+    "path": "aero_twin/v2/models/final/aero_twin/advanced.py",
+    "sha256": "deac19a914aa32f949f343e926ac1c181f29b74cbab9ed048bb4311bdfc6f60c",
+    "bytes": 3351
+  },
+  {
+    "path": "aero_twin/v2/models/final/aero_twin/alarm.py",
+    "sha256": "718e5947a3ec3072333e72e5a96e2ec1bbf1def7c9426bf350a81a747cf3753c",
+    "bytes": 2726
+  },
+  {
+    "path": "aero_twin/v2/models/final/aero_twin/data.py",
+    "sha256": "169bd8ebf0dc1b2ac5d73c6444efe2c7d828b6c4d3f5765daeddec642bcb7adb",
+    "bytes": 10464
+  },
+  {
+    "path": "aero_twin/v2/models/final/aero_twin/physics.py",
+    "sha256": "b7c679f18fca97f5e741960f18a54d02bb03a29247f225b2f7eafaa6cdeca8f5",
+    "bytes": 4574
+  },
+  {
+    "path": "aero_twin/v2/models/final/aero_twin/pipeline.py",
+    "sha256": "c857a1b02d1319331cbc99f856162dd1dffc2520148c59736a36762349578350",
+    "bytes": 4166
+  },
+  {
+    "path": "aero_twin/v2/models/final/aero_twin.joblib",
+    "sha256": "fb7e83ad023e17dc260a5a980740cc0a2a3b2ff21ba4672afebf0c9259ad1932",
+    "bytes": 439639
+  },
+  {
+    "path": "aero_twin/v2/models/final/metadata.json",
+    "sha256": "e7f149254f9040d895fefc32e076e8d9996e9d725e575518c247fbdf0f7da216",
+    "bytes": 3861
+  },
+  {
+    "path": "aero_twin/v2/models/final/requirements.txt",
+    "sha256": "ddffc2b16a5e92b7c55d508a973f3b72c3bf4a57fe3e663571b466ad113a71a9",
+    "bytes": 102
+  },
+  {
+    "path": "aero_twin/v2/reports/development_diagnostics.json",
+    "sha256": "aca09d255afa659c22f8c74ac7892811773367f7827200f8fb0e20d1767ac57d",
+    "bytes": 15800
+  },
+  {
+    "path": "aero_twin/v2/reports/feature_mapping.json",
+    "sha256": "60fc42d339acf12642631c6269e6ca3e17d1640bdb90a05b69adc14cfa3b53ec",
+    "bytes": 3065
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/01_classifiers.png",
+    "sha256": "2e990d39d725c0f0038544c996475664d0ccbdf9826b65c25830827cb0e66331",
+    "bytes": 74787
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/02_physics_ablation.png",
+    "sha256": "60066b9e0cb384b124f634cadccf301f8f0261e8fff53b53a5a53153e0cc4cf2",
+    "bytes": 61537
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/03_false_alarms_events.png",
+    "sha256": "93c765377eafcbc230055cdc6e5b5efcea5146e42dc0860882e24e55f9781f5e",
+    "bytes": 109921
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/04_original_vs_final.png",
+    "sha256": "49661b72f5f711ae16440a07f6b0a857162c4629544a987c6f837e419be27e8e",
+    "bytes": 60024
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/05_confusion.png",
+    "sha256": "ca5e2df89a81ed86fc8cbeaab017adb6bcfcf1f69a712bd16c0b64bc51db7241",
+    "bytes": 50301
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/06_per_class_recall.png",
+    "sha256": "a8aa2049c044a39a076ff1a23bd40a6f75be6c27b15d7a6df582f39b8dfe18e4",
+    "bytes": 29835
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/07_thermal_forecast.png",
+    "sha256": "5ce0f0ec2a2112a149164f06c14c84325f299d5a6e2ea0617a7f4139ed6fb96a",
+    "bytes": 218880
+  },
+  {
+    "path": "aero_twin/v2/reports/figures/08_representative_replay.png",
+    "sha256": "68040cc8fc5380321f1d0d6eeab3c2528047136613abffd855278666cb23f529",
+    "bytes": 172200
+  },
+  {
+    "path": "aero_twin/v2/reports/metrics.json",
+    "sha256": "da352f1c6cd439bed9412b15f3c3587671018171871165a590153d446d779b4a",
+    "bytes": 121258
+  },
+  {
+    "path": "aero_twin/v2/reports/model_comparison.csv",
+    "sha256": "c096285b412a42205aa7732052b37e515be2463027e66cbe44b9193f975710bf",
+    "bytes": 9403
+  },
+  {
+    "path": "aero_twin/v2/reports/presentation_summary.md",
+    "sha256": "d291fe9e189db70b38508c7bcbb0f06a53f2f506bb5f62700d1c254d28577037",
+    "bytes": 1108
+  },
+  {
+    "path": "aero_twin/v2/reports/results.md",
+    "sha256": "b3bf74a91ea4deebbf5e5a0a68d4d099078049dcb26d23466d258d51d97eb7ef",
+    "bytes": 6245
+  },
+  {
+    "path": "aero_twin/v2/reports/validation_noise_v1.json",
+    "sha256": "b89acb8c8b4420de807b560a9d5d7486763f0e67b83be0bdd0f7c00266658253",
+    "bytes": 6087
+  },
+  {
+    "path": "aero_twin/v2/reports/validation_perturbations.json",
+    "sha256": "0971d6305fcca14eabc9b5b22f142ba1951d3c42d4a8c20c8cfe81a3f17104cc",
+    "bytes": 26850
+  },
+  {
+    "path": "aero_twin/v2/reports/validation_selection.json",
+    "sha256": "59e9c43f2040cb2e7217741bd9fd897df9244ef560bfb1f4a971972d5f40a32f",
+    "bytes": 1063671
+  },
+  {
+    "path": "NGAFID/audit/dataset_audit.md",
+    "sha256": "00909f432957b6fcdd2117b71b5aaa2c7aa5b065edd5a81f308f2c9621c60e8f",
+    "bytes": 17987
+  },
+  {
+    "path": "NGAFID/audit/dataset_audit.py",
+    "sha256": "0863789127656a09f8945fe5989a41eaf7bccc61d5a7d15d763e7b3d96d5d14d",
+    "bytes": 16996
+  },
+  {
+    "path": "NGAFID/audit/dataset_statistics.json",
+    "sha256": "3620877e0e23b7234d232fb67d4b70893a874d3ab3b8485f46f9da8196822114",
+    "bytes": 5471779
+  },
+  {
+    "path": "NGAFID/audit/flight_level_statistics.parquet",
+    "sha256": "c67015aff24abd6ed5c9c8dceb0ae36b995c3bf23416e8aa3d3fcef54cb3205e",
+    "bytes": 879149
+  },
+  {
+    "path": "NGAFID/audit/maintenance_distribution.csv",
+    "sha256": "a88b31c281960812719030e10372c84b93bbc1d5085069fcbdea422e617652c4",
+    "bytes": 3531
+  },
+  {
+    "path": "NGAFID/audit/plots/01_sensor_distributions.png",
+    "sha256": "a6230f30bf6020cf97b83d8c0b0d23e8b7a2a022461d7c210f84ee789b7603a0",
+    "bytes": 126309
+  },
+  {
+    "path": "NGAFID/audit/plots/02_maintenance_phases.png",
+    "sha256": "be36689c88a91b0e91016395d4ef9c802889bd974a473f8cb782e306ee066477",
+    "bytes": 94323
+  },
+  {
+    "path": "NGAFID/audit/plots/03_rpm_relationships.png",
+    "sha256": "cbdfd5a3fc82da6b68958c0027a55f33390a1909fabe715aede542313b595f95",
+    "bytes": 581232
+  },
+  {
+    "path": "NGAFID/audit/plots/04_representative_traces.png",
+    "sha256": "6034ec3cab56c6f307a24822bba73fbda70f9ddbc4b42dad9faf1ccbbb3be317",
+    "bytes": 371988
+  },
+  {
+    "path": "NGAFID/audit/plots/05_correlation_matrices.png",
+    "sha256": "6595429fcac0913ccecbf91b500b4b4a4ce7bba081bbb6432fab4dda16c01a55",
+    "bytes": 203416
+  },
+  {
+    "path": "NGAFID/audit/plots/06_cylinder_spread_missingness.png",
+    "sha256": "ea92b61fdaf27c6c010174083475317f6a37bd000d0b3b140aea0dd04c58999d",
+    "bytes": 82405
+  },
+  {
+    "path": "NGAFID/audit/targeted_eda.md",
+    "sha256": "d5c800317aedd51c64ce37170f7ae93061c486e39e908ee089c20d9ff09e1ecf",
+    "bytes": 28837
+  },
+  {
+    "path": "NGAFID/audit/targeted_eda.py",
+    "sha256": "b515115b9343b8dee86934bb9ad5f3632e98abf9b970a680e60ed77f1390f3e1",
+    "bytes": 44134
+  },
+  {
+    "path": "NGAFID/audit/targeted_statistics.json",
+    "sha256": "34effb9883d7162ed8f3c4bb5e24a9eac2ba3709a84d010055099f981db37b8f",
+    "bytes": 99627
+  }
+]

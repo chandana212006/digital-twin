@@ -1,0 +1,30 @@
+{
+  "seed": 20261205,
+  "robustness_seed": 20261306,
+  "dt_seconds": 1,
+  "nominal_runs": 400,
+  "robustness_runs": 96,
+  "upstream_commit": "31591e029f5c18ab3573e1df8999d743851b88e6",
+  "noise_sd": [
+    15.0,
+    0.2,
+    1.5,
+    5.0,
+    1.0,
+    1.0,
+    0.05,
+    0.15
+  ],
+  "split": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "seed_derivation": "SeedSequence(master, spawn_key=(run_index,))",
+  "robustness_scenarios": [
+    "nominal",
+    "noise",
+    "weak",
+    "combined"
+  ]
+}

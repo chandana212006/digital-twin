@@ -1,0 +1,1824 @@
+{
+  "label": "reported, synthetic",
+  "badge": "V3 MODEL",
+  "source_file": "reports/v3/metrics.json",
+  "selected": "M5",
+  "headline": {
+    "m5_test_macro_f1_pct": 88.68,
+    "m4_vs_m3_pp": 2.16,
+    "m4_vs_m3_ci95_pp": [
+      0.73,
+      3.85
+    ],
+    "m5_false_starts_per_hour": 10.69,
+    "m5_event_detection_pct": 100.0
+  },
+  "configurations": {
+    "M1": {
+      "macro_f1": 0.854882526617385,
+      "accuracy": 0.8597688187200451,
+      "balanced_accuracy": 0.8564568970358816,
+      "binary_f1": 0.8667547690186164,
+      "binary_precision": 0.8612617756208963,
+      "binary_recall": 0.8723182790724571,
+      "false_starts_per_hour": 111.70160092424493,
+      "normal_alarm_fraction": 0.13368542663805907,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 564,
+      "normal_hours": 5.049166666666666,
+      "median_delay_s": 11.0,
+      "p90_delay_s": 49.300000000000004,
+      "confusion": [
+        [
+          15747,
+          1570,
+          305,
+          555
+        ],
+        [
+          1120,
+          4570,
+          30,
+          2
+        ],
+        [
+          705,
+          158,
+          5010,
+          39
+        ],
+        [
+          383,
+          55,
+          52,
+          5169
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8770258980785297,
+          "recall": 0.866314573361941,
+          "f1": 0.8716373297907671,
+          "average_precision": 0.9577548590049104,
+          "support": 18177
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7193451912482292,
+          "recall": 0.7986717930793429,
+          "f1": 0.756935817805383,
+          "average_precision": 0.8908262895761475,
+          "support": 5722
+        },
+        "Lubrication degradation": {
+          "precision": 0.9282934963868816,
+          "recall": 0.8474289580514208,
+          "f1": 0.8860199840834734,
+          "average_precision": 0.941363393793279,
+          "support": 5912
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.8966175195143105,
+          "recall": 0.9134122636508217,
+          "f1": 0.904936974789916,
+          "average_precision": 0.96057458720616,
+          "support": 5659
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 3107,
+          "binary_recall": 0.45896363051174766,
+          "correct_category_recall": 0.3723849372384937
+        },
+        "0.1\u20130.3": {
+          "n": 4414,
+          "binary_recall": 0.8851381966470322,
+          "correct_category_recall": 0.8699592206615315
+        },
+        "0.3\u20130.6": {
+          "n": 5735,
+          "binary_recall": 0.9965126416739319,
+          "correct_category_recall": 0.9965126416739319
+        },
+        "0.6\u20132": {
+          "n": 4037,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null,
+      "label": "Random Forest",
+      "serialized_bytes": 1318856
+    },
+    "M2": {
+      "macro_f1": 0.8719313342931294,
+      "accuracy": 0.8782915139554553,
+      "balanced_accuracy": 0.8638025044756742,
+      "binary_f1": 0.8804853625493314,
+      "binary_precision": 0.897185042914591,
+      "binary_recall": 0.8643959983808478,
+      "false_starts_per_hour": 76.64631127248721,
+      "normal_alarm_fraction": 0.09423997359300215,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 387,
+      "normal_hours": 5.049166666666666,
+      "median_delay_s": 15.5,
+      "p90_delay_s": 59.1,
+      "confusion": [
+        [
+          16464,
+          1098,
+          219,
+          396
+        ],
+        [
+          1159,
+          4522,
+          29,
+          12
+        ],
+        [
+          808,
+          124,
+          4951,
+          29
+        ],
+        [
+          378,
+          42,
+          23,
+          5216
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8753256419799033,
+          "recall": 0.9057600264069978,
+          "f1": 0.8902828097117829,
+          "average_precision": 0.9605995991405997,
+          "support": 18177
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7815416522640857,
+          "recall": 0.7902831177909821,
+          "f1": 0.7858880778588808,
+          "average_precision": 0.8941936115857412,
+          "support": 5722
+        },
+        "Lubrication degradation": {
+          "precision": 0.9481041746457296,
+          "recall": 0.8374492557510149,
+          "f1": 0.8893479432369319,
+          "average_precision": 0.9392403405299261,
+          "support": 5912
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9226959136741553,
+          "recall": 0.9217176179537021,
+          "f1": 0.9222065063649222,
+          "average_precision": 0.9689387480013462,
+          "support": 5659
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 3107,
+          "binary_recall": 0.41873189571934344,
+          "correct_category_recall": 0.3514644351464435
+        },
+        "0.1\u20130.3": {
+          "n": 4414,
+          "binary_recall": 0.8830992297236067,
+          "correct_category_recall": 0.8717716357045764
+        },
+        "0.3\u20130.6": {
+          "n": 5735,
+          "binary_recall": 0.9959895379250218,
+          "correct_category_recall": 0.9959895379250218
+        },
+        "0.6\u20132": {
+          "n": 4037,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null,
+      "label": "Histogram Gradient Boosting",
+      "serialized_bytes": 727939
+    },
+    "M3": {
+      "macro_f1": 0.8419143067993548,
+      "accuracy": 0.841979137299126,
+      "balanced_accuracy": 0.8601371228945959,
+      "binary_f1": 0.8599659658560685,
+      "binary_precision": 0.8184525364401024,
+      "binary_recall": 0.9059156884288441,
+      "false_starts_per_hour": 109.9191285690708,
+      "normal_alarm_fraction": 0.19117566155031082,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 555,
+      "normal_hours": 5.049166666666666,
+      "median_delay_s": 7.0,
+      "p90_delay_s": 41.400000000000006,
+      "confusion": [
+        [
+          14702,
+          2508,
+          402,
+          565
+        ],
+        [
+          799,
+          4870,
+          48,
+          5
+        ],
+        [
+          536,
+          269,
+          5058,
+          49
+        ],
+        [
+          292,
+          84,
+          48,
+          5235
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.900361320350297,
+          "recall": 0.8088243384496892,
+          "f1": 0.8521416565235032,
+          "average_precision": 0.9572695584723777,
+          "support": 18177
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.6299314448324925,
+          "recall": 0.8511010136315973,
+          "f1": 0.7240020813201516,
+          "average_precision": 0.8921029454986836,
+          "support": 5722
+        },
+        "Lubrication degradation": {
+          "precision": 0.9103671706263499,
+          "recall": 0.8555480378890392,
+          "f1": 0.8821067317753749,
+          "average_precision": 0.9439268643416383,
+          "support": 5912
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.8942603348138025,
+          "recall": 0.925075101608058,
+          "f1": 0.9094067575783896,
+          "average_precision": 0.9645928987273341,
+          "support": 5659
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 3107,
+          "binary_recall": 0.577727711618925,
+          "correct_category_recall": 0.4509172835532668
+        },
+        "0.1\u20130.3": {
+          "n": 4414,
+          "binary_recall": 0.9315813321250567,
+          "correct_category_recall": 0.9068871771635705
+        },
+        "0.3\u20130.6": {
+          "n": 5735,
+          "binary_recall": 0.9977332170880558,
+          "correct_category_recall": 0.9977332170880558
+        },
+        "0.6\u20132": {
+          "n": 4037,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null,
+      "label": "Conventional stacking",
+      "serialized_bytes": 2046877
+    },
+    "M4": {
+      "macro_f1": 0.8635108898538749,
+      "accuracy": 0.8670143783478996,
+      "balanced_accuracy": 0.8761265287308578,
+      "binary_f1": 0.8800716324360625,
+      "binary_precision": 0.8525887774464624,
+      "binary_recall": 0.9093853004105708,
+      "false_starts_per_hour": 133.2893216702426,
+      "normal_alarm_fraction": 0.14958463992958135,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 673,
+      "normal_hours": 5.049166666666666,
+      "median_delay_s": 4.5,
+      "p90_delay_s": 38.1,
+      "confusion": [
+        [
+          15458,
+          1815,
+          402,
+          502
+        ],
+        [
+          774,
+          4846,
+          93,
+          9
+        ],
+        [
+          545,
+          133,
+          5191,
+          43
+        ],
+        [
+          248,
+          83,
+          70,
+          5258
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9079588839941263,
+          "recall": 0.8504153600704186,
+          "f1": 0.8782455542298733,
+          "average_precision": 0.9633409682636142,
+          "support": 18177
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7046677330231206,
+          "recall": 0.846906675987417,
+          "f1": 0.7692674021747757,
+          "average_precision": 0.8986043323826448,
+          "support": 5722
+        },
+        "Lubrication degradation": {
+          "precision": 0.9018415566365532,
+          "recall": 0.8780446549391069,
+          "f1": 0.8897840246828934,
+          "average_precision": 0.953587053072784,
+          "support": 5912
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9046799724707502,
+          "recall": 0.9291394239264887,
+          "f1": 0.9167465783279575,
+          "average_precision": 0.9672551387764279,
+          "support": 5659
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 3107,
+          "binary_recall": 0.584486643064049,
+          "correct_category_recall": 0.47215963952365625
+        },
+        "0.1\u20130.3": {
+          "n": 4414,
+          "binary_recall": 0.9397371998187585,
+          "correct_category_recall": 0.9211599456275487
+        },
+        "0.3\u20130.6": {
+          "n": 5735,
+          "binary_recall": 0.998256320836966,
+          "correct_category_recall": 0.998256320836966
+        },
+        "0.6\u20132": {
+          "n": 4037,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null,
+      "label": "SARF (argmax)",
+      "serialized_bytes": 2501622
+    },
+    "M5": {
+      "macro_f1": 0.8867729029528078,
+      "accuracy": 0.89517902452777,
+      "balanced_accuracy": 0.8510787416570844,
+      "binary_f1": 0.8838646611799578,
+      "binary_precision": 0.9719140083217753,
+      "binary_recall": 0.8104435320649974,
+      "false_starts_per_hour": 10.694834131044727,
+      "normal_alarm_fraction": 0.022280904439676515,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 54,
+      "normal_hours": 5.049166666666666,
+      "median_delay_s": 35.0,
+      "p90_delay_s": 86.9,
+      "confusion": [
+        [
+          17772,
+          315,
+          14,
+          76
+        ],
+        [
+          1576,
+          4146,
+          0,
+          0
+        ],
+        [
+          1186,
+          0,
+          4726,
+          0
+        ],
+        [
+          516,
+          22,
+          13,
+          5108
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8442755344418053,
+          "recall": 0.9777190955603234,
+          "f1": 0.9061105870956229,
+          "average_precision": 0.9633409682636142,
+          "support": 18177
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.9248271246932858,
+          "recall": 0.7245718280321566,
+          "f1": 0.8125428711415973,
+          "average_precision": 0.8986043323826448,
+          "support": 5722
+        },
+        "Lubrication degradation": {
+          "precision": 0.9943193772354303,
+          "recall": 0.7993910690121786,
+          "f1": 0.8862634786685419,
+          "average_precision": 0.953587053072784,
+          "support": 5912
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9853395061728395,
+          "recall": 0.9026329740236791,
+          "f1": 0.9421746749054689,
+          "average_precision": 0.9672551387764279,
+          "support": 5659
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 3107,
+          "binary_recall": 0.2491149018345671,
+          "correct_category_recall": 0.2378500160926939
+        },
+        "0.1\u20130.3": {
+          "n": 4414,
+          "binary_recall": 0.7965564114182148,
+          "correct_category_recall": 0.7965564114182148
+        },
+        "0.3\u20130.6": {
+          "n": 5735,
+          "binary_recall": 0.9918047079337402,
+          "correct_category_recall": 0.9918047079337402
+        },
+        "0.6\u20132": {
+          "n": 4037,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": {
+        "thresholds": [
+          0.77,
+          0.77,
+          0.84
+        ],
+        "confirm": 3,
+        "hold": 3
+      },
+      "label": "SARF (alarm policy)",
+      "serialized_bytes": 2501674
+    },
+    "A1": {
+      "macro_f1": 0.8543092142981624,
+      "accuracy": 0.8564420637158162,
+      "balanced_accuracy": 0.8699135417586266,
+      "binary_f1": 0.8719654140339208,
+      "binary_precision": 0.8372093023255814,
+      "binary_recall": 0.9097322616087434,
+      "false_starts_per_hour": 149.72767783462618,
+      "normal_alarm_fraction": 0.16828959674313693,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 756,
+      "normal_hours": 5.049166666666666,
+      "median_delay_s": 4.5,
+      "p90_delay_s": 38.300000000000004,
+      "confusion": [
+        [
+          15118,
+          2154,
+          422,
+          483
+        ],
+        [
+          806,
+          4811,
+          96,
+          9
+        ],
+        [
+          521,
+          150,
+          5195,
+          46
+        ],
+        [
+          234,
+          102,
+          69,
+          5254
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9064092571497092,
+          "recall": 0.8317104032568631,
+          "f1": 0.8674546706449392,
+          "average_precision": 0.9613741243618577,
+          "support": 18177
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.6666204794235832,
+          "recall": 0.8407899335896539,
+          "f1": 0.7436432490918927,
+          "average_precision": 0.8805423097083547,
+          "support": 5722
+        },
+        "Lubrication degradation": {
+          "precision": 0.8984780352819094,
+          "recall": 0.8787212449255751,
+          "f1": 0.8884898238412862,
+          "average_precision": 0.9511148277735808,
+          "support": 5912
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9071132596685083,
+          "recall": 0.9284325852624139,
+          "f1": 0.9176491136145315,
+          "average_precision": 0.9668648315153501,
+          "support": 5659
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 3107,
+          "binary_recall": 0.6092693916961699,
+          "correct_category_recall": 0.48439008690054713
+        },
+        "0.1\u20130.3": {
+          "n": 4414,
+          "binary_recall": 0.9397371998187585,
+          "correct_category_recall": 0.9218396012686906
+        },
+        "0.3\u20130.6": {
+          "n": 5735,
+          "binary_recall": 0.9858761987794246,
+          "correct_category_recall": 0.9850043591979076
+        },
+        "0.6\u20132": {
+          "n": 4037,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null,
+      "label": "SARF without residuals",
+      "serialized_bytes": 2480223
+    }
+  },
+  "validation": {
+    "M1": {
+      "macro_f1": 0.8637910062899383,
+      "accuracy": 0.8715808324427371,
+      "balanced_accuracy": 0.8548877297599995,
+      "binary_f1": 0.8787594837227579,
+      "binary_precision": 0.8939179632248939,
+      "binary_recall": 0.8641065271668054,
+      "false_starts_per_hour": 97.89314006404854,
+      "normal_alarm_fraction": 0.09691555705376706,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 484,
+      "normal_hours": 4.944166666666667,
+      "median_delay_s": 18.0,
+      "p90_delay_s": 52.2,
+      "confusion": [
+        [
+          16074,
+          1327,
+          238,
+          160
+        ],
+        [
+          960,
+          4800,
+          69,
+          41
+        ],
+        [
+          849,
+          114,
+          4377,
+          149
+        ],
+        [
+          477,
+          49,
+          13,
+          4924
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8754901960784314,
+          "recall": 0.9030844429462329,
+          "f1": 0.889073259769352,
+          "average_precision": 0.9614923104373335,
+          "support": 17799
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7631160572337043,
+          "recall": 0.817717206132879,
+          "f1": 0.7894736842105263,
+          "average_precision": 0.9013648720889503,
+          "support": 5870
+        },
+        "Lubrication degradation": {
+          "precision": 0.9318714072812433,
+          "recall": 0.7974130078338495,
+          "f1": 0.8594148831729825,
+          "average_precision": 0.9180601624294052,
+          "support": 5489
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9336367083807356,
+          "recall": 0.9013362621270364,
+          "f1": 0.9172021980068921,
+          "average_precision": 0.9585123935868188,
+          "support": 5463
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 2972,
+          "binary_recall": 0.3997308209959623,
+          "correct_category_recall": 0.2923956931359354
+        },
+        "0.1\u20130.3": {
+          "n": 4179,
+          "binary_recall": 0.8837042354630295,
+          "correct_category_recall": 0.8597750658052166
+        },
+        "0.3\u20130.6": {
+          "n": 5399,
+          "binary_recall": 0.9970364882385627,
+          "correct_category_recall": 0.9948138544174847
+        },
+        "0.6\u20132": {
+          "n": 4272,
+          "binary_recall": 1.0,
+          "correct_category_recall": 0.9990636704119851
+        }
+      },
+      "policy": null
+    },
+    "M2": {
+      "macro_f1": 0.867263133882752,
+      "accuracy": 0.8758556945206667,
+      "balanced_accuracy": 0.8536987323213256,
+      "binary_f1": 0.8804580807152919,
+      "binary_precision": 0.9078681485223541,
+      "binary_recall": 0.8546546189513732,
+      "false_starts_per_hour": 74.22888926344177,
+      "normal_alarm_fraction": 0.08197089724141805,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 367,
+      "normal_hours": 4.944166666666667,
+      "median_delay_s": 16.0,
+      "p90_delay_s": 49.000000000000014,
+      "confusion": [
+        [
+          16340,
+          1067,
+          309,
+          83
+        ],
+        [
+          1102,
+          4652,
+          79,
+          37
+        ],
+        [
+          881,
+          167,
+          4353,
+          88
+        ],
+        [
+          462,
+          19,
+          4,
+          4978
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8698429598083577,
+          "recall": 0.918029102758582,
+          "f1": 0.8932866827028209,
+          "average_precision": 0.9576194332636003,
+          "support": 17799
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7878069432684166,
+          "recall": 0.792504258943782,
+          "f1": 0.7901486199575372,
+          "average_precision": 0.8930016444034168,
+          "support": 5870
+        },
+        "Lubrication degradation": {
+          "precision": 0.917386722866175,
+          "recall": 0.7930406267079614,
+          "f1": 0.8506937658784444,
+          "average_precision": 0.920539909032079,
+          "support": 5489
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.959892016968762,
+          "recall": 0.9112209408749771,
+          "f1": 0.9349234669922059,
+          "average_precision": 0.9663788476501458,
+          "support": 5463
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 2972,
+          "binary_recall": 0.3916554508748318,
+          "correct_category_recall": 0.29946164199192465
+        },
+        "0.1\u20130.3": {
+          "n": 4179,
+          "binary_recall": 0.8537927733907633,
+          "correct_category_recall": 0.8257956448911222
+        },
+        "0.3\u20130.6": {
+          "n": 5399,
+          "binary_recall": 0.9951842933876643,
+          "correct_category_recall": 0.9946286349323948
+        },
+        "0.6\u20132": {
+          "n": 4272,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null
+    },
+    "M3": {
+      "macro_f1": 0.8494800427719735,
+      "accuracy": 0.8528927529534098,
+      "balanced_accuracy": 0.856475373882376,
+      "binary_f1": 0.8710264183629277,
+      "binary_precision": 0.8467972828832875,
+      "binary_recall": 0.8966829152300558,
+      "false_starts_per_hour": 98.90443283330524,
+      "normal_alarm_fraction": 0.15332322040564075,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 489,
+      "normal_hours": 4.944166666666667,
+      "median_delay_s": 13.0,
+      "p90_delay_s": 36.1,
+      "confusion": [
+        [
+          15070,
+          2187,
+          391,
+          151
+        ],
+        [
+          720,
+          4997,
+          104,
+          49
+        ],
+        [
+          661,
+          234,
+          4481,
+          113
+        ],
+        [
+          357,
+          110,
+          16,
+          4980
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8965968586387435,
+          "recall": 0.8466767795943593,
+          "f1": 0.8709220677897536,
+          "average_precision": 0.9607688677852273,
+          "support": 17799
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.663788522848034,
+          "recall": 0.8512776831345826,
+          "f1": 0.7459322286908494,
+          "average_precision": 0.900819354938258,
+          "support": 5870
+        },
+        "Lubrication degradation": {
+          "precision": 0.897636217948718,
+          "recall": 0.8163599927126981,
+          "f1": 0.855071081003721,
+          "average_precision": 0.9206184509094391,
+          "support": 5489
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9408652937842433,
+          "recall": 0.9115870400878638,
+          "f1": 0.9259947936035701,
+          "average_precision": 0.9642699599120073,
+          "support": 5463
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 2972,
+          "binary_recall": 0.5279273216689099,
+          "correct_category_recall": 0.3620457604306864
+        },
+        "0.1\u20130.3": {
+          "n": 4179,
+          "binary_recall": 0.9205551567360613,
+          "correct_category_recall": 0.8894472361809045
+        },
+        "0.3\u20130.6": {
+          "n": 5399,
+          "binary_recall": 0.9994443415447305,
+          "correct_category_recall": 0.998888683089461
+        },
+        "0.6\u20132": {
+          "n": 4272,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null
+    },
+    "M4": {
+      "macro_f1": 0.8592378176316174,
+      "accuracy": 0.8639842869934433,
+      "balanced_accuracy": 0.8623641832864075,
+      "binary_f1": 0.8748752861083396,
+      "binary_precision": 0.8638734353268428,
+      "binary_recall": 0.8861609796694805,
+      "false_starts_per_hour": 115.28737569526378,
+      "normal_alarm_fraction": 0.13197370638799932,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 570,
+      "normal_hours": 4.944166666666667,
+      "median_delay_s": 10.5,
+      "p90_delay_s": 40.0,
+      "confusion": [
+        [
+          15450,
+          1647,
+          579,
+          123
+        ],
+        [
+          785,
+          4874,
+          148,
+          63
+        ],
+        [
+          745,
+          83,
+          4582,
+          79
+        ],
+        [
+          385,
+          61,
+          11,
+          5006
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8897207025626259,
+          "recall": 0.8680262936120007,
+          "f1": 0.8787396200659766,
+          "average_precision": 0.9601527591616601,
+          "support": 17799
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7312828207051763,
+          "recall": 0.8303236797274276,
+          "f1": 0.7776625448743518,
+          "average_precision": 0.8972893684792766,
+          "support": 5870
+        },
+        "Lubrication degradation": {
+          "precision": 0.8612781954887218,
+          "recall": 0.8347604299508107,
+          "f1": 0.8478120085114257,
+          "average_precision": 0.9200259173806099,
+          "support": 5489
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9497249098842724,
+          "recall": 0.9163463298553908,
+          "f1": 0.9327370970747159,
+          "average_precision": 0.9656937726397908,
+          "support": 5463
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 2972,
+          "binary_recall": 0.4798115746971736,
+          "correct_category_recall": 0.376514131897712
+        },
+        "0.1\u20130.3": {
+          "n": 4179,
+          "binary_recall": 0.9124192390524049,
+          "correct_category_recall": 0.8808327351040919
+        },
+        "0.3\u20130.6": {
+          "n": 5399,
+          "binary_recall": 0.9994443415447305,
+          "correct_category_recall": 0.9983330246341915
+        },
+        "0.6\u20132": {
+          "n": 4272,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null
+    },
+    "M5": {
+      "macro_f1": 0.8862545251505782,
+      "accuracy": 0.895583605326247,
+      "balanced_accuracy": 0.8451401375150733,
+      "binary_f1": 0.8830759119290175,
+      "binary_precision": 0.9873603762492651,
+      "binary_recall": 0.798715967185828,
+      "false_starts_per_hour": 6.472273723242878,
+      "normal_alarm_fraction": 0.00966346423956402,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 32,
+      "normal_hours": 4.944166666666667,
+      "median_delay_s": 42.0,
+      "p90_delay_s": 102.2,
+      "confusion": [
+        [
+          17627,
+          112,
+          27,
+          33
+        ],
+        [
+          1501,
+          4347,
+          10,
+          12
+        ],
+        [
+          1277,
+          10,
+          4181,
+          21
+        ],
+        [
+          608,
+          4,
+          0,
+          4851
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8388616570694332,
+          "recall": 0.990336535760436,
+          "f1": 0.9083273214469751,
+          "average_precision": 0.9601527591616601,
+          "support": 17799
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.971830985915493,
+          "recall": 0.7405451448040886,
+          "f1": 0.8405685004350769,
+          "average_precision": 0.8972893684792766,
+          "support": 5870
+        },
+        "Lubrication degradation": {
+          "precision": 0.9912280701754386,
+          "recall": 0.7617052286390964,
+          "f1": 0.8614401977954054,
+          "average_precision": 0.9200259173806099,
+          "support": 5489
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9865771812080537,
+          "recall": 0.8879736408566722,
+          "f1": 0.9346820809248555,
+          "average_precision": 0.9656937726397908,
+          "support": 5463
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 2972,
+          "binary_recall": 0.21433378196500674,
+          "correct_category_recall": 0.20053835800807537
+        },
+        "0.1\u20130.3": {
+          "n": 4179,
+          "binary_recall": 0.7659727207465901,
+          "correct_category_recall": 0.7621440536013401
+        },
+        "0.3\u20130.6": {
+          "n": 5399,
+          "binary_recall": 0.9864789775884423,
+          "correct_category_recall": 0.9864789775884423
+        },
+        "0.6\u20132": {
+          "n": 4272,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": {
+        "thresholds": [
+          0.77,
+          0.77,
+          0.84
+        ],
+        "confirm": 3,
+        "hold": 3
+      }
+    },
+    "A1": {
+      "macro_f1": 0.8490718692711983,
+      "accuracy": 0.8554634470408133,
+      "balanced_accuracy": 0.8545326741743055,
+      "binary_f1": 0.871561506373793,
+      "binary_precision": 0.8556618363021937,
+      "binary_recall": 0.8880632505052907,
+      "false_starts_per_hour": 133.49064554188436,
+      "normal_alarm_fraction": 0.14158098769593797,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 60,
+      "false_starts": 660,
+      "normal_hours": 4.944166666666667,
+      "median_delay_s": 6.0,
+      "p90_delay_s": 33.60000000000001,
+      "confusion": [
+        [
+          15279,
+          1729,
+          644,
+          147
+        ],
+        [
+          790,
+          4801,
+          202,
+          77
+        ],
+        [
+          772,
+          102,
+          4521,
+          94
+        ],
+        [
+          321,
+          114,
+          12,
+          5016
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8902808530474303,
+          "recall": 0.858419012304062,
+          "f1": 0.8740596664855125,
+          "average_precision": 0.9565934604949858,
+          "support": 17799
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7116809961458642,
+          "recall": 0.8178875638841567,
+          "f1": 0.7610970196575777,
+          "average_precision": 0.8839435395262929,
+          "support": 5870
+        },
+        "Lubrication degradation": {
+          "precision": 0.8404907975460123,
+          "recall": 0.8236472945891784,
+          "f1": 0.8319838056680162,
+          "average_precision": 0.9117344760983994,
+          "support": 5489
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9403824521934758,
+          "recall": 0.9181768259198243,
+          "f1": 0.9291469852736871,
+          "average_precision": 0.9684180619664075,
+          "support": 5463
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 2972,
+          "binary_recall": 0.5292732166890982,
+          "correct_category_recall": 0.382907133243607
+        },
+        "0.1\u20130.3": {
+          "n": 4179,
+          "binary_recall": 0.8875329026082794,
+          "correct_category_recall": 0.849485522852357
+        },
+        "0.3\u20130.6": {
+          "n": 5399,
+          "binary_recall": 0.9974069272087424,
+          "correct_category_recall": 0.9961103908131136
+        },
+        "0.6\u20132": {
+          "n": 4272,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      },
+      "policy": null
+    }
+  },
+  "bootstrap": {
+    "macro_f1_95": {
+      "M1": [
+        0.8158434132730031,
+        0.8822917498038602
+      ],
+      "M2": [
+        0.8387398828515139,
+        0.8955903459671636
+      ],
+      "M3": [
+        0.7978097785282545,
+        0.873436584565193
+      ],
+      "M4": [
+        0.8243981438270481,
+        0.889382692636787
+      ],
+      "M5": [
+        0.8656626291382075,
+        0.9042692348481458
+      ],
+      "A1": [
+        0.8156079235183431,
+        0.8819309428002763
+      ]
+    },
+    "paired_M4_minus_M3_95": [
+      0.007255853975745308,
+      0.03854269166812778
+    ]
+  },
+  "scenarios": {
+    "combined": {
+      "macro_f1": 0.7007784920406688,
+      "accuracy": 0.7757528505993568,
+      "balanced_accuracy": 0.6392922863032221,
+      "binary_f1": 0.6695476807836358,
+      "binary_precision": 0.8681359731042212,
+      "binary_recall": 0.5449003516998827,
+      "false_starts_per_hour": 24.616410940627084,
+      "normal_alarm_fraction": 0.058872581721147434,
+      "event_recall": 0.9444444444444444,
+      "correct_category_event_recall": 0.9444444444444444,
+      "missed_events": 1,
+      "events": 18,
+      "false_starts": 41,
+      "normal_hours": 1.6655555555555555,
+      "median_delay_s": 53.0,
+      "p90_delay_s": 126.4,
+      "confusion": [
+        [
+          5643,
+          210,
+          137,
+          6
+        ],
+        [
+          756,
+          526,
+          0,
+          0
+        ],
+        [
+          778,
+          0,
+          746,
+          0
+        ],
+        [
+          407,
+          0,
+          7,
+          1045
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.7440664556962026,
+          "recall": 0.9411274182788526,
+          "f1": 0.8310751104565538,
+          "average_precision": 0.8924196715151651,
+          "support": 5996
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.7146739130434783,
+          "recall": 0.41029641185647425,
+          "f1": 0.5213082259663032,
+          "average_precision": 0.6487860852699274,
+          "support": 1282
+        },
+        "Lubrication degradation": {
+          "precision": 0.8382022471910112,
+          "recall": 0.489501312335958,
+          "f1": 0.6180613090306545,
+          "average_precision": 0.7578815748906528,
+          "support": 1524
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.994291151284491,
+          "recall": 0.7162440027416038,
+          "f1": 0.8326693227091634,
+          "average_precision": 0.884790393395456,
+          "support": 1459
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 1696,
+          "binary_recall": 0.22287735849056603,
+          "correct_category_recall": 0.21875
+        },
+        "0.1\u20130.3": {
+          "n": 1900,
+          "binary_recall": 0.7452631578947368,
+          "correct_category_recall": 0.7452631578947368
+        },
+        "0.3\u20130.6": {
+          "n": 669,
+          "binary_recall": 0.7922272047832586,
+          "correct_category_recall": 0.7922272047832586
+        },
+        "0.6\u20132": {
+          "n": 0,
+          "binary_recall": null,
+          "correct_category_recall": null
+        }
+      }
+    },
+    "noise": {
+      "macro_f1": 0.8408405379717232,
+      "accuracy": 0.8611724071764367,
+      "balanced_accuracy": 0.7911613983548639,
+      "binary_f1": 0.8398576512455516,
+      "binary_precision": 0.989258580036678,
+      "binary_recall": 0.7296618357487923,
+      "false_starts_per_hour": 9.603658536585366,
+      "normal_alarm_fraction": 0.0078125,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 18,
+      "false_starts": 14,
+      "normal_hours": 1.4577777777777778,
+      "median_delay_s": 39.0,
+      "p90_delay_s": 106.90000000000003,
+      "confusion": [
+        [
+          5207,
+          23,
+          0,
+          18
+        ],
+        [
+          759,
+          1042,
+          6,
+          1
+        ],
+        [
+          476,
+          0,
+          1032,
+          0
+        ],
+        [
+          164,
+          0,
+          0,
+          1695
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.7882228277323645,
+          "recall": 0.9921875,
+          "f1": 0.8785220178842584,
+          "average_precision": 0.9609460066639479,
+          "support": 5248
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.9784037558685446,
+          "recall": 0.5763274336283186,
+          "f1": 0.7253741733379743,
+          "average_precision": 0.8395963026472266,
+          "support": 1808
+        },
+        "Lubrication degradation": {
+          "precision": 0.9942196531791907,
+          "recall": 0.6843501326259946,
+          "f1": 0.8106834249803614,
+          "average_precision": 0.8705977136163461,
+          "support": 1508
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9889148191365228,
+          "recall": 0.9117805271651426,
+          "f1": 0.9487825356842989,
+          "average_precision": 0.9709766479254278,
+          "support": 1859
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 900,
+          "binary_recall": 0.18777777777777777,
+          "correct_category_recall": 0.18444444444444444
+        },
+        "0.1\u20130.3": {
+          "n": 1279,
+          "binary_recall": 0.6012509773260359,
+          "correct_category_recall": 0.5981235340109461
+        },
+        "0.3\u20130.6": {
+          "n": 1691,
+          "binary_recall": 0.9071555292726198,
+          "correct_category_recall": 0.9071555292726198
+        },
+        "0.6\u20132": {
+          "n": 1305,
+          "binary_recall": 0.9992337164750957,
+          "correct_category_recall": 0.9992337164750957
+        }
+      }
+    },
+    "nominal": {
+      "macro_f1": 0.8709340623801419,
+      "accuracy": 0.8811305889304708,
+      "balanced_accuracy": 0.8406062789046793,
+      "binary_f1": 0.8715011347671026,
+      "binary_precision": 0.9409568261376896,
+      "binary_recall": 0.8115942028985508,
+      "false_starts_per_hour": 15.271885846509834,
+      "normal_alarm_fraction": 0.04878519089857308,
+      "event_recall": 1.0,
+      "correct_category_event_recall": 1.0,
+      "missed_events": 0,
+      "events": 18,
+      "false_starts": 22,
+      "normal_hours": 1.4405555555555556,
+      "median_delay_s": 35.5,
+      "p90_delay_s": 84.40000000000003,
+      "confusion": [
+        [
+          4933,
+          249,
+          0,
+          4
+        ],
+        [
+          408,
+          1124,
+          0,
+          0
+        ],
+        [
+          313,
+          0,
+          1293,
+          18
+        ],
+        [
+          215,
+          0,
+          0,
+          1597
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.8405179758050775,
+          "recall": 0.951214809101427,
+          "f1": 0.8924468566259611,
+          "average_precision": 0.956023802605401,
+          "support": 5186
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.8186453022578296,
+          "recall": 0.7336814621409922,
+          "f1": 0.7738382099827883,
+          "average_precision": 0.860306206964927,
+          "support": 1532
+        },
+        "Lubrication degradation": {
+          "precision": 1.0,
+          "recall": 0.7961822660098522,
+          "f1": 0.8865272540281111,
+          "average_precision": 0.9642924382575346,
+          "support": 1624
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9864113650401483,
+          "recall": 0.8813465783664459,
+          "f1": 0.9309239288837073,
+          "average_precision": 0.962281643745406,
+          "support": 1812
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 833,
+          "binary_recall": 0.2148859543817527,
+          "correct_category_recall": 0.21008403361344538
+        },
+        "0.1\u20130.3": {
+          "n": 1197,
+          "binary_recall": 0.7878028404344194,
+          "correct_category_recall": 0.7761069340016709
+        },
+        "0.3\u20130.6": {
+          "n": 1619,
+          "binary_recall": 0.9827053736874614,
+          "correct_category_recall": 0.9827053736874614
+        },
+        "0.6\u20132": {
+          "n": 1319,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        }
+      }
+    },
+    "weak": {
+      "macro_f1": 0.7417371446925827,
+      "accuracy": 0.7984016744363048,
+      "balanced_accuracy": 0.6768921046991094,
+      "binary_f1": 0.7257704918032787,
+      "binary_precision": 0.9534803583735355,
+      "binary_recall": 0.5858564471734067,
+      "false_starts_per_hour": 9.95162404975812,
+      "normal_alarm_fraction": 0.023324118866620596,
+      "event_recall": 0.8888888888888888,
+      "correct_category_event_recall": 0.8333333333333334,
+      "missed_events": 2,
+      "events": 18,
+      "false_starts": 16,
+      "normal_hours": 1.6077777777777778,
+      "median_delay_s": 44.5,
+      "p90_delay_s": 72.5,
+      "confusion": [
+        [
+          5653,
+          99,
+          36,
+          0
+        ],
+        [
+          830,
+          711,
+          0,
+          17
+        ],
+        [
+          764,
+          0,
+          777,
+          0
+        ],
+        [
+          362,
+          11,
+          0,
+          1251
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.7429359968458404,
+          "recall": 0.9766758811333794,
+          "f1": 0.8439202806598493,
+          "average_precision": 0.868924864872844,
+          "support": 5788
+        },
+        "Overheating / thermal degradation": {
+          "precision": 0.8660170523751523,
+          "recall": 0.4563543003851091,
+          "f1": 0.5977301387137453,
+          "average_precision": 0.670522020337525,
+          "support": 1558
+        },
+        "Lubrication degradation": {
+          "precision": 0.955719557195572,
+          "recall": 0.5042180402336145,
+          "f1": 0.6601529311809685,
+          "average_precision": 0.7431387909331584,
+          "support": 1541
+        },
+        "Misfire-related vibration anomaly": {
+          "precision": 0.9865930599369085,
+          "recall": 0.770320197044335,
+          "f1": 0.8651452282157677,
+          "average_precision": 0.9187050923329847,
+          "support": 1624
+        }
+      },
+      "severity": {
+        "0\u20130.1": {
+          "n": 2067,
+          "binary_recall": 0.27189163038219644,
+          "correct_category_recall": 0.2593130140299952
+        },
+        "0.1\u20130.3": {
+          "n": 2008,
+          "binary_recall": 0.775398406374502,
+          "correct_category_recall": 0.774402390438247
+        },
+        "0.3\u20130.6": {
+          "n": 648,
+          "binary_recall": 1.0,
+          "correct_category_recall": 1.0
+        },
+        "0.6\u20132": {
+          "n": 0,
+          "binary_recall": null,
+          "correct_category_recall": null
+        }
+      }
+    }
+  },
+  "forecast": {
+    "1": {
+      "cht_c": {
+        "reference": {
+          "mae": 1.6455290153202093,
+          "rmse": 2.0777194553420633
+        },
+        "persistence": {
+          "mae": 1.683568000793457,
+          "rmse": 2.1260533332824707
+        }
+      },
+      "egt_c": {
+        "reference": {
+          "mae": 5.471967720719119,
+          "rmse": 6.877202229003215
+        },
+        "persistence": {
+          "mae": 5.875231742858887,
+          "rmse": 7.398411750793457
+        }
+      },
+      "oil_press_psi": {
+        "reference": {
+          "mae": 1.6646245605145893,
+          "rmse": 2.0216023556764813
+        },
+        "persistence": {
+          "mae": 1.102818489074707,
+          "rmse": 1.3846869468688965
+        }
+      },
+      "oil_temp_c": {
+        "reference": {
+          "mae": 1.0972704213282984,
+          "rmse": 1.3785345291915518
+        },
+        "persistence": {
+          "mae": 1.120653748512268,
+          "rmse": 1.4088038206100464
+        }
+      },
+      "vibration_g": {
+        "reference": {
+          "mae": 0.07389574787462022,
+          "rmse": 0.0921530717802203
+        },
+        "persistence": {
+          "mae": 0.05452708899974823,
+          "rmse": 0.0689629465341568
+        }
+      }
+    },
+    "15": {
+      "cht_c": {
+        "reference": {
+          "mae": 2.8844272710574472,
+          "rmse": 3.6151333134153396
+        },
+        "persistence": {
+          "mae": 3.5660018920898438,
+          "rmse": 4.762989044189453
+        }
+      },
+      "egt_c": {
+        "reference": {
+          "mae": 12.94779785160863,
+          "rmse": 15.915532023766222
+        },
+        "persistence": {
+          "mae": 26.70155906677246,
+          "rmse": 39.924076080322266
+        }
+      },
+      "oil_temp_c": {
+        "reference": {
+          "mae": 1.5520291236034256,
+          "rmse": 1.9630075771345414
+        },
+        "persistence": {
+          "mae": 2.658452272415161,
+          "rmse": 3.4744679927825928
+        }
+      }
+    }
+  },
+  "targets": [
+    {
+      "metric": "Macro F1",
+      "target": ">= 85%",
+      "observed": 88.68,
+      "unit": "%",
+      "met": true
+    },
+    {
+      "metric": "Balanced accuracy",
+      "target": ">= 85%",
+      "observed": 85.11,
+      "unit": "%",
+      "met": true
+    },
+    {
+      "metric": "Binary F1",
+      "target": ">= 85%",
+      "observed": 88.39,
+      "unit": "%",
+      "met": true
+    },
+    {
+      "metric": "Thermal recall",
+      "target": ">= 80%",
+      "observed": 72.46,
+      "unit": "%",
+      "met": false
+    },
+    {
+      "metric": "Lubrication recall",
+      "target": ">= 80%",
+      "observed": 79.94,
+      "unit": "%",
+      "met": false
+    },
+    {
+      "metric": "Vibration recall",
+      "target": ">= 80%",
+      "observed": 90.26,
+      "unit": "%",
+      "met": true
+    },
+    {
+      "metric": "False starts/h",
+      "target": "<= 5",
+      "observed": 10.69,
+      "unit": "/h",
+      "met": false
+    },
+    {
+      "metric": "Replay latency",
+      "target": "<= 20 ms",
+      "observed": 15.92,
+      "unit": "ms",
+      "met": true
+    }
+  ],
+  "dataset": {
+    "total_runs": 496,
+    "total_rows": 238144,
+    "test_eligible_rows": 35470,
+    "run_counts": {
+      "train": 240,
+      "robustness": 96,
+      "validation": 80,
+      "test": 80
+    },
+    "sample_counts": {
+      "robustness": [
+        26442,
+        6180,
+        6197,
+        6754
+      ],
+      "test": [
+        21697,
+        5722,
+        5912,
+        5659
+      ],
+      "train": [
+        66881,
+        16577,
+        16032,
+        15950
+      ],
+      "validation": [
+        21319,
+        5870,
+        5489,
+        5463
+      ]
+    }
+  },
+  "compute": {
+    "fitting_s": 238.6,
+    "artifact_mb": 2.35,
+    "replay_ms_per_sample": 15.92,
+    "replay_observations": 502,
+    "batch_ms_per_sample": 0.1159
+  },
+  "caveats": [
+    "M1 and M2 were not evaluated with the M5 alarm policy, so M5 vs M1/M2 mixes model and policy effects.",
+    "M4 (argmax) is 0.84 pp below M2 on test macro F1 (86.35% vs 87.19%).",
+    "Scores are uncalibrated; synthetic single faults only; no sensor drift; ideal 1 Hz sampling; no field validation.",
+    "Credit: fault equations derived from SIH-RavenClaw, MIT License, Copyright (c) 2026 SIH26054 Team."
+  ]
+}

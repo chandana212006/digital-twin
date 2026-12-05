@@ -1,0 +1,59 @@
+# Team maintenance advisories mapped to M5 policy states.
+# NOTE: All actions below represent team guidance, not model output.
+# Model outputs are advisory only and uncalibrated.
+
+attribution: "team guidance, not model output"
+
+states:
+  WARMING_UP:
+    title: "Warm-Up Window"
+    severity: "info"
+    summary: "Collecting initial 44-second causal feature window before M5 classification begins."
+    actions:
+      - "Wait for sample 45 (t = 44 s) for full trailing 30 s + 15 s residual context."
+      - "Inspect observed vs 1 s expected baseline trends once 2+ samples are available."
+
+  UNAVAILABLE:
+    title: "Telemetry Unavailable"
+    severity: "warning"
+    summary: "Missing or non-finite sensor reading suspended M5 classification and reset alarm state."
+    actions:
+      - "Check sensor stream continuity across all 8 required channels."
+      - "Allow 45 consecutive valid 1 Hz samples for causal classification to resume."
+
+  NORMAL:
+    title: "Nominal Envelope"
+    severity: "normal"
+    summary: "M5 policy detects no confirmed subsystem anomaly."
+    actions:
+      - "Continue standard telemetry monitoring across thermal, lubrication, and vibration subsystems."
+
+  THERMAL:
+    title: "Overheating / Thermal Degradation Advisory"
+    severity: "alert"
+    summary: "M5 policy confirmed sustained elevation in the Overheating / thermal degradation fused score."
+    actions:
+      - "Verify CHT and EGT against healthy reference expectations and check cooling airflow / cowl ducting."
+      - "Cross-check power setting (RPM and MAP) and ambient temperature contribution before power reduction."
+      - "Inspect cylinder head cooling fins, baffling seals, and exhaust gas mixture/baffle integrity post-flight."
+      - "If team limits are configured, monitor Time-to-Limit trend while accounting for throttle changes."
+
+  LUBRICATION:
+    title: "Lubrication Degradation Advisory"
+    severity: "alert"
+    summary: "M5 policy confirmed sustained elevation in the Lubrication degradation fused score."
+    actions:
+      - "Cross-check oil pressure drop against oil temperature rise and RPM context."
+      - "Inspect oil cooler airflow, oil lines, pressure relief valve, and sump level post-flight."
+      - "Verify oil filter and magnetic chip detector for debris before next flight."
+      - "Note: V3 model does not isolate pump wear from cooler blockage or oil viscosity breakdown."
+
+  VIBRATION:
+    title: "Misfire-Related Vibration Anomaly Advisory"
+    severity: "alert"
+    summary: "M5 policy confirmed sustained elevation in the Misfire-related vibration anomaly fused score."
+    actions:
+      - "Note: This indicates a vibration magnitude proxy anomaly, NOT a confirmed physical misfire diagnosis."
+      - "Cross-check EGT residual and RPM/MAP fluctuations for rough-running correlation."
+      - "Inspect ignition leads, spark plugs, propeller balance, gearbox backlash, and engine mounts post-flight."
+      - "Verify accelerometer mounting security and harness integrity."

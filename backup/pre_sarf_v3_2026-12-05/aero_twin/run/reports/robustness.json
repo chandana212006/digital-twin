@@ -1,0 +1,198 @@
+{
+  "selection": [
+    "C172R/cleaned_0026_filled",
+    "C172S/cleaned_0009_filled",
+    "SR20/cleaned_0003_filled",
+    "SR20G6/cleaned_0006_filled"
+  ],
+  "rows_total": 118216,
+  "rows_jointly_scored": 117143,
+  "eligible_before_intersection": {
+    "Official matched subset": 117736,
+    "Added noise": 117736,
+    "Missing sensors": 117143,
+    "Half-strength labelled deviation": 117736
+  },
+  "scenarios": {
+    "Official matched subset": {
+      "accuracy": 0.911706205236335,
+      "macro_f1": 0.4710025666157778,
+      "balanced_accuracy": 0.6243550674748299,
+      "confusion": [
+        [
+          105777,
+          7890,
+          1276
+        ],
+        [
+          758,
+          585,
+          21
+        ],
+        [
+          384,
+          14,
+          438
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9893190171999364,
+          "recall": 0.9202561269498795,
+          "f1": 0.953538686210347,
+          "average_precision": 0.9908119966651876,
+          "support": 114943
+        },
+        "Throttle anomaly": {
+          "precision": 0.06891271056661562,
+          "recall": 0.42888563049853373,
+          "f1": 0.11874555972800162,
+          "average_precision": 0.16525499678355338,
+          "support": 1364
+        },
+        "Thermal anomaly": {
+          "precision": 0.2524495677233429,
+          "recall": 0.5239234449760766,
+          "f1": 0.34072345390898484,
+          "average_precision": 0.4908864790073941,
+          "support": 836
+        }
+      }
+    },
+    "Added noise": {
+      "accuracy": 0.01058535294469153,
+      "macro_f1": 0.013803241125362803,
+      "balanced_accuracy": 0.38812157746600223,
+      "confusion": [
+        [
+          3,
+          59926,
+          55014
+        ],
+        [
+          0,
+          681,
+          683
+        ],
+        [
+          0,
+          280,
+          556
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 1.0,
+          "recall": 2.6099892990438738e-05,
+          "f1": 5.219842360760705e-05,
+          "average_precision": 0.9849360954655553,
+          "support": 114943
+        },
+        "Throttle anomaly": {
+          "precision": 0.011184653538522181,
+          "recall": 0.499266862170088,
+          "f1": 0.021879166599733338,
+          "average_precision": 0.021588190060505632,
+          "support": 1364
+        },
+        "Thermal anomaly": {
+          "precision": 0.009883917302188327,
+          "recall": 0.6650717703349283,
+          "f1": 0.019478358352747464,
+          "average_precision": 0.18932125990160265,
+          "support": 836
+        }
+      }
+    },
+    "Missing sensors": {
+      "accuracy": 0.8993964641506534,
+      "macro_f1": 0.46121869483413613,
+      "balanced_accuracy": 0.6237282636239817,
+      "confusion": [
+        [
+          104319,
+          9276,
+          1348
+        ],
+        [
+          738,
+          603,
+          23
+        ],
+        [
+          367,
+          33,
+          436
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9895185157079982,
+          "recall": 0.9075715789565263,
+          "f1": 0.9467751523594731,
+          "average_precision": 0.9906749727094494,
+          "support": 114943
+        },
+        "Throttle anomaly": {
+          "precision": 0.06083535108958838,
+          "recall": 0.44208211143695014,
+          "f1": 0.106952820148989,
+          "average_precision": 0.16267712594183986,
+          "support": 1364
+        },
+        "Thermal anomaly": {
+          "precision": 0.24128389596015495,
+          "recall": 0.5215311004784688,
+          "f1": 0.3299281119939463,
+          "average_precision": 0.48659586585796755,
+          "support": 836
+        }
+      }
+    },
+    "Half-strength labelled deviation": {
+      "accuracy": 0.9108013282910631,
+      "macro_f1": 0.4463458975270554,
+      "balanced_accuracy": 0.5515518172299247,
+      "confusion": [
+        [
+          105922,
+          7825,
+          1196
+        ],
+        [
+          945,
+          411,
+          8
+        ],
+        [
+          404,
+          71,
+          361
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9874243737822898,
+          "recall": 0.9215176217777508,
+          "f1": 0.9533332733311133,
+          "average_precision": 0.9892669598449996,
+          "support": 114943
+        },
+        "Throttle anomaly": {
+          "precision": 0.04947634525099314,
+          "recall": 0.30131964809384165,
+          "f1": 0.08499638093268534,
+          "average_precision": 0.06702821694881701,
+          "support": 1364
+        },
+        "Thermal anomaly": {
+          "precision": 0.23067092651757187,
+          "recall": 0.4318181818181818,
+          "f1": 0.30070803831736775,
+          "average_precision": 0.36537367203921045,
+          "support": 836
+        }
+      }
+    }
+  }
+}

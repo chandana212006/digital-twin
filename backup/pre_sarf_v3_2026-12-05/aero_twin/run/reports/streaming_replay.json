@@ -1,0 +1,9 @@
+{
+  "flight": "abnormal_data/engine_power_loss/clean_data_C172R/cleaned_5.csv",
+  "rows": 7003,
+  "classified_rows": 6973,
+  "stream_batch_agree": true,
+  "probability_max_absolute_error": 0.0,
+  "end_to_end_us_per_input_row": 4289.40529773181,
+  "latency_includes_csv_parsing": true
+}

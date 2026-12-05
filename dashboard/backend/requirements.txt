@@ -1,0 +1,16 @@
+# Exact V3 runtime pins from models/v3/final/requirements.txt
+numpy==2.2.0
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.7.1
+joblib==1.5.2
+threadpoolctl==3.6.0
+
+# Dashboard backend dependencies
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+websockets>=13.0,<16.0
+pydantic>=2.9.0,<3.0.0
+PyYAML>=6.0.2,<7.0.0
+pytest>=8.3.0,<10.0.0
+httpx>=0.27.0,<1.0.0

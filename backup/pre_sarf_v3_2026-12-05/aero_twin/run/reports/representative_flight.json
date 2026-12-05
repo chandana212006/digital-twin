@@ -1,0 +1,10 @@
+{
+  "path": "abnormal_data/engine_power_loss/clean_data_C172R/cleaned_5.csv",
+  "group": "C172R/cleaned_0030_filled",
+  "variant_id": 295,
+  "excerpt_seconds": [
+    1798,
+    1979
+  ],
+  "rule": "Test thermal-drop variant nearest median flight length, tie by group. First event starting after warm-up."
+}

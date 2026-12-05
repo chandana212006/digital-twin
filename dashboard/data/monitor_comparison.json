@@ -1,0 +1,60 @@
+{
+  "badge": "EXPERIMENTAL",
+  "data_notice": "All data is SYNTHETIC and output is ADVISORY ONLY.",
+  "split": "test",
+  "test_runs": 80,
+  "eligible_rows": 35470,
+  "warmup_samples": 44,
+  "cusum_config": {
+    "k": 0.5,
+    "h": 235.5,
+    "tuning_split": "validation_healthy_only"
+  },
+  "limits_configured": false,
+  "monitors": {
+    "M5": {
+      "label": "M5 \u00b7 SARF (alarm policy)",
+      "badge": "V3 MODEL",
+      "status": "evaluated",
+      "events": 60,
+      "detected_events": 60,
+      "missed_events": 0,
+      "event_recall": 1.0,
+      "median_delay_s": 35.0,
+      "p90_delay_s": 86.9,
+      "false_starts_per_hour": 10.694834131044727,
+      "correct_subsystem_rate": 1.0
+    },
+    "CUSUM": {
+      "label": "CUSUM (k=0.5, h=235.5)",
+      "badge": "EXPERIMENTAL",
+      "status": "evaluated",
+      "events": 60,
+      "detected_events": 60,
+      "missed_events": 0,
+      "event_recall": 1.0,
+      "median_delay_s": 99.0,
+      "p90_delay_s": 189.1,
+      "false_starts": 23,
+      "normal_hours": 5.049166666666666,
+      "false_starts_per_hour": 4.555207129889421,
+      "correct_subsystem_rate": null
+    },
+    "FIXED_LIMIT": {
+      "label": "Fixed-Limit Monitor (config/limits.yaml)",
+      "badge": "EXPERIMENTAL",
+      "status": "limit_not_set",
+      "events": 60,
+      "detected_events": null,
+      "missed_events": null,
+      "event_recall": null,
+      "median_delay_s": null,
+      "p90_delay_s": null,
+      "false_starts": null,
+      "normal_hours": 5.049166666666666,
+      "false_starts_per_hour": null,
+      "correct_subsystem_rate": null,
+      "message": "Limit not set"
+    }
+  }
+}

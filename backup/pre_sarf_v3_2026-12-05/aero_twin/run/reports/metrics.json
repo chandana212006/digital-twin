@@ -1,0 +1,1535 @@
+{
+  "seed": 42,
+  "threads": 2,
+  "python": "3.12.6",
+  "dependencies": {
+    "numpy": "2.2.0",
+    "pandas": "2.2.3",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.7.1",
+    "joblib": "1.5.2",
+    "matplotlib": "3.10.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "smoke": false,
+  "selected": {
+    "name": "Random Forest",
+    "features": "F3",
+    "width": 85,
+    "validation": {
+      "accuracy": 0.9170563684819228,
+      "macro_f1": 0.48573897943208033,
+      "balanced_accuracy": 0.6287045036966131,
+      "confusion": [
+        [
+          505123,
+          34128,
+          6041
+        ],
+        [
+          3358,
+          3074,
+          90
+        ],
+        [
+          2425,
+          144,
+          2453
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.9886808923755055,
+          "recall": 0.9263348811279094,
+          "f1": 0.9564930060462148,
+          "average_precision": 0.990460891514476,
+          "support": 545292
+        },
+        "Throttle anomaly": {
+          "precision": 0.08231135864617362,
+          "recall": 0.4713278135541245,
+          "f1": 0.1401477158748974,
+          "average_precision": 0.20103950778545118,
+          "support": 6522
+        },
+        "Thermal anomaly": {
+          "precision": 0.28576421248835043,
+          "recall": 0.48845081640780563,
+          "f1": 0.3605762163751286,
+          "average_precision": 0.46974428221157133,
+          "support": 5022
+        }
+      }
+    },
+    "train_s": 45.26216340000974,
+    "batch_us_per_sample": 2.813480096883952,
+    "converged": true,
+    "model_bytes": 4072391,
+    "file": "random_forest_F3.joblib",
+    "test": {
+      "accuracy": 0.9077317780539886,
+      "macro_f1": 0.48605467922397594,
+      "balanced_accuracy": 0.6235673272983767,
+      "confusion": [
+        [
+          563711,
+          45028,
+          6102
+        ],
+        [
+          4203,
+          3084,
+          126
+        ],
+        [
+          2261,
+          182,
+          2843
+        ]
+      ],
+      "classes": {
+        "Normal": {
+          "precision": 0.988663129740869,
+          "recall": 0.9168402887901099,
+          "f1": 0.9513981245822841,
+          "average_precision": 0.9908209087468056,
+          "support": 614841
+        },
+        "Throttle anomaly": {
+          "precision": 0.06385886445521183,
+          "recall": 0.4160259004451639,
+          "f1": 0.11072217136087027,
+          "average_precision": 0.15054735430771432,
+          "support": 7413
+        },
+        "Thermal anomaly": {
+          "precision": 0.3134163818763091,
+          "recall": 0.5378357926598563,
+          "f1": 0.39604374172877344,
+          "average_precision": 0.5071257967149101,
+          "support": 5286
+        }
+      },
+      "macro_f1_ci95": [
+        0.4642447084767356,
+        0.5140178755689963
+      ]
+    }
+  },
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "features": "F1",
+      "width": 6,
+      "validation": {
+        "accuracy": 0.36855196143927477,
+        "macro_f1": 0.1923795045582671,
+        "balanced_accuracy": 0.33755680010520095,
+        "confusion": [
+          [
+            201744,
+            90928,
+            252620
+          ],
+          [
+            2483,
+            1093,
+            2946
+          ],
+          [
+            1889,
+            747,
+            2386
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9787886432882454,
+            "recall": 0.3699742523271935,
+            "f1": 0.5369759172114218,
+            "average_precision": 0.9789702165378213,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.011782080027595723,
+            "recall": 0.1675866298681386,
+            "f1": 0.02201631584248162,
+            "average_precision": 0.016841184421119162,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.009249782905346731,
+            "recall": 0.4751095181202708,
+            "f1": 0.018146280620897882,
+            "average_precision": 0.010536521040161596,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 0.48966329998802394,
+      "batch_us_per_sample": 0.2731961309509415,
+      "converged": true,
+      "model_bytes": 1146,
+      "file": "logistic_regression_F1.joblib",
+      "test": {
+        "accuracy": 0.34854829970997864,
+        "macro_f1": 0.1852284350667727,
+        "balanced_accuracy": 0.3465696221376884,
+        "confusion": [
+          [
+            214628,
+            124852,
+            275361
+          ],
+          [
+            2523,
+            1566,
+            3324
+          ],
+          [
+            1946,
+            806,
+            2534
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9796026417522833,
+            "recall": 0.3490788675446172,
+            "f1": 0.5147337092205896,
+            "average_precision": 0.9793158417800365,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.01230899830220713,
+            "recall": 0.21125050586806962,
+            "f1": 0.02326255041333363,
+            "average_precision": 0.013640204002232098,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.009010770964977472,
+            "recall": 0.47937949300037835,
+            "f1": 0.017689045566395,
+            "average_precision": 0.012794025267787437,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.12354454067033112,
+          0.23997736324388738
+        ]
+      }
+    },
+    {
+      "name": "Logistic Regression",
+      "features": "F2",
+      "width": 49,
+      "validation": {
+        "accuracy": 0.6303795013253454,
+        "macro_f1": 0.28101704339967243,
+        "balanced_accuracy": 0.44274678302304543,
+        "confusion": [
+          [
+            347229,
+            74162,
+            123901
+          ],
+          [
+            3448,
+            1376,
+            1698
+          ],
+          [
+            1739,
+            870,
+            2413
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9852815990193408,
+            "recall": 0.6367762593252789,
+            "f1": 0.7735900760603671,
+            "average_precision": 0.9848489991551571,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.01800858548843053,
+            "recall": 0.21097822753756518,
+            "f1": 0.033184613529482695,
+            "average_precision": 0.04862824036819607,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.018849795331687656,
+            "recall": 0.4804858622062923,
+            "f1": 0.036276440609167585,
+            "average_precision": 0.03905121812741873,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 8.499683599977288,
+      "batch_us_per_sample": 0.6904288172745549,
+      "converged": true,
+      "model_bytes": 3214,
+      "file": "logistic_regression_F2.joblib",
+      "test": {
+        "accuracy": 0.7250709118143863,
+        "macro_f1": 0.30547872277271515,
+        "balanced_accuracy": 0.4378060817250851,
+        "confusion": [
+          [
+            451584,
+            78445,
+            84812
+          ],
+          [
+            5062,
+            1278,
+            1073
+          ],
+          [
+            1817,
+            1320,
+            2149
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9849955176317391,
+            "recall": 0.7344728149228825,
+            "f1": 0.8414838666398337,
+            "average_precision": 0.9856846476095493,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.015769406364522537,
+            "recall": 0.17239983812221774,
+            "f1": 0.02889572216695306,
+            "average_precision": 0.03035222136874844,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.024411023013835565,
+            "recall": 0.4065455921301551,
+            "f1": 0.04605657951135877,
+            "average_precision": 0.07442193716640588,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.2869850963201551,
+          0.3230159316119495
+        ]
+      }
+    },
+    {
+      "name": "Logistic Regression",
+      "features": "F3",
+      "width": 85,
+      "validation": {
+        "accuracy": 0.9133084067840441,
+        "macro_f1": 0.40132750819977847,
+        "balanced_accuracy": 0.5166630253165027,
+        "confusion": [
+          [
+            505088,
+            21865,
+            18339
+          ],
+          [
+            3970,
+            1490,
+            1062
+          ],
+          [
+            2427,
+            610,
+            1985
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9874932793728066,
+            "recall": 0.9262706953338762,
+            "f1": 0.9559027117357778,
+            "average_precision": 0.9886894266946169,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.062174003755476735,
+            "recall": 0.22845752836553204,
+            "f1": 0.09774658050972546,
+            "average_precision": 0.06113875728709698,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.09281773122603572,
+            "recall": 0.39526085225009955,
+            "f1": 0.15033323235383217,
+            "average_precision": 0.20041094601399453,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 16.591482100018766,
+      "batch_us_per_sample": 1.1396812952188022,
+      "converged": true,
+      "model_bytes": 4904,
+      "file": "logistic_regression_F3.joblib",
+      "test": {
+        "accuracy": 0.9134413742550276,
+        "macro_f1": 0.41471959762401206,
+        "balanced_accuracy": 0.49786080740288363,
+        "confusion": [
+          [
+            569719,
+            36444,
+            8678
+          ],
+          [
+            4993,
+            1760,
+            660
+          ],
+          [
+            2474,
+            1070,
+            1742
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9870630957784838,
+            "recall": 0.9266119208055416,
+            "f1": 0.9558827107104118,
+            "average_precision": 0.9885259688308203,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.044813362529918015,
+            "recall": 0.2374207473357615,
+            "f1": 0.0753957204360957,
+            "average_precision": 0.04120778523692185,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.1572202166064982,
+            "recall": 0.3295497540673477,
+            "f1": 0.21288036172552854,
+            "average_precision": 0.23406586293537618,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.39313922384180666,
+          0.44144130808682613
+        ]
+      }
+    },
+    {
+      "name": "Random Forest",
+      "features": "F1",
+      "width": 6,
+      "validation": {
+        "accuracy": 0.6672036290757063,
+        "macro_f1": 0.2807429264725219,
+        "balanced_accuracy": 0.340740077506493,
+        "confusion": [
+          [
+            369563,
+            82858,
+            92871
+          ],
+          [
+            4460,
+            1000,
+            1062
+          ],
+          [
+            3383,
+            679,
+            960
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9792186663699041,
+            "recall": 0.6777341314378351,
+            "f1": 0.8010486638098273,
+            "average_precision": 0.9792484664968928,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.011829139903237636,
+            "recall": 0.1533272002453235,
+            "f1": 0.021963781723937228,
+            "average_precision": 0.02291825203519595,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.010116657709209319,
+            "recall": 0.1911589008363202,
+            "f1": 0.019216333883801232,
+            "average_precision": 0.01040518365274678,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 7.733656399999745,
+      "batch_us_per_sample": 4.115032189215104,
+      "converged": true,
+      "model_bytes": 5501417,
+      "file": "random_forest_F1.joblib",
+      "test": {
+        "accuracy": 0.6787758549255825,
+        "macro_f1": 0.285292083415369,
+        "balanced_accuracy": 0.35992798194115366,
+        "confusion": [
+          [
+            423533,
+            102747,
+            88561
+          ],
+          [
+            4995,
+            1253,
+            1165
+          ],
+          [
+            3546,
+            567,
+            1173
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9802325527571666,
+            "recall": 0.6888496375485694,
+            "f1": 0.8091067565179599,
+            "average_precision": 0.9797596627268745,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.011982747903258198,
+            "recall": 0.16902738432483475,
+            "f1": 0.02237899624933024,
+            "average_precision": 0.017146476656744434,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.012904432391995511,
+            "recall": 0.22190692395005676,
+            "f1": 0.02439049747881686,
+            "average_precision": 0.012752776893155994,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.27103468581578344,
+          0.2963132715702927
+        ]
+      }
+    },
+    {
+      "name": "Random Forest",
+      "features": "F2",
+      "width": 49,
+      "validation": {
+        "accuracy": 0.9055844090540123,
+        "macro_f1": 0.44150179421630104,
+        "balanced_accuracy": 0.5856673267286548,
+        "confusion": [
+          [
+            499506,
+            35426,
+            10360
+          ],
+          [
+            3950,
+            2316,
+            256
+          ],
+          [
+            2363,
+            219,
+            2440
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9875192509573583,
+            "recall": 0.9160339781254814,
+            "f1": 0.9504343499402061,
+            "average_precision": 0.9896136285101431,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.06100998393087643,
+            "recall": 0.35510579576816925,
+            "f1": 0.1041296675134321,
+            "average_precision": 0.1487633765898754,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.1868872549019608,
+            "recall": 0.4858622062923138,
+            "f1": 0.26994136519526496,
+            "average_precision": 0.40998890301424973,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 25.85852809995413,
+      "batch_us_per_sample": 2.817288778463788,
+      "converged": true,
+      "model_bytes": 4587241,
+      "file": "random_forest_F2.joblib",
+      "test": {
+        "accuracy": 0.8924387290053224,
+        "macro_f1": 0.4555778699634037,
+        "balanced_accuracy": 0.5936436022015866,
+        "confusion": [
+          [
+            554644,
+            52111,
+            8086
+          ],
+          [
+            4591,
+            2619,
+            203
+          ],
+          [
+            2301,
+            207,
+            2778
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9877265215409163,
+            "recall": 0.9020933867455163,
+            "f1": 0.9429698132486439,
+            "average_precision": 0.9895836910436041,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.047672788830842604,
+            "recall": 0.35329825981384055,
+            "f1": 0.08400962309542903,
+            "average_precision": 0.1163568030299319,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.25101653564651666,
+            "recall": 0.5255391600454029,
+            "f1": 0.33975417354613835,
+            "average_precision": 0.4621664390184323,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.43849831293767255,
+          0.4767145058226444
+        ]
+      }
+    },
+    {
+      "name": "Random Forest",
+      "features": "F3",
+      "width": 85,
+      "validation": {
+        "accuracy": 0.9170563684819228,
+        "macro_f1": 0.48573897943208033,
+        "balanced_accuracy": 0.6287045036966131,
+        "confusion": [
+          [
+            505123,
+            34128,
+            6041
+          ],
+          [
+            3358,
+            3074,
+            90
+          ],
+          [
+            2425,
+            144,
+            2453
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9886808923755055,
+            "recall": 0.9263348811279094,
+            "f1": 0.9564930060462148,
+            "average_precision": 0.990460891514476,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.08231135864617362,
+            "recall": 0.4713278135541245,
+            "f1": 0.1401477158748974,
+            "average_precision": 0.20103950778545118,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.28576421248835043,
+            "recall": 0.48845081640780563,
+            "f1": 0.3605762163751286,
+            "average_precision": 0.46974428221157133,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 45.26216340000974,
+      "batch_us_per_sample": 2.813480096883952,
+      "converged": true,
+      "model_bytes": 4072391,
+      "file": "random_forest_F3.joblib",
+      "test": {
+        "accuracy": 0.9077317780539886,
+        "macro_f1": 0.48605467922397594,
+        "balanced_accuracy": 0.6235673272983767,
+        "confusion": [
+          [
+            563711,
+            45028,
+            6102
+          ],
+          [
+            4203,
+            3084,
+            126
+          ],
+          [
+            2261,
+            182,
+            2843
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.988663129740869,
+            "recall": 0.9168402887901099,
+            "f1": 0.9513981245822841,
+            "average_precision": 0.9908209087468056,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.06385886445521183,
+            "recall": 0.4160259004451639,
+            "f1": 0.11072217136087027,
+            "average_precision": 0.15054735430771432,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.3134163818763091,
+            "recall": 0.5378357926598563,
+            "f1": 0.39604374172877344,
+            "average_precision": 0.5071257967149101,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.4642447084767356,
+          0.5140178755689963
+        ]
+      }
+    },
+    {
+      "name": "Histogram Gradient Boosting",
+      "features": "F1",
+      "width": 6,
+      "validation": {
+        "accuracy": 0.500373539067158,
+        "macro_f1": 0.23612780817056936,
+        "balanced_accuracy": 0.34157981374895496,
+        "confusion": [
+          [
+            275601,
+            150101,
+            119590
+          ],
+          [
+            3395,
+            1813,
+            1314
+          ],
+          [
+            2590,
+            1220,
+            1212
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9787453921714858,
+            "recall": 0.505419114896239,
+            "f1": 0.666606198254156,
+            "average_precision": 0.9790503735698728,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.011839304138858777,
+            "recall": 0.2779822140447715,
+            "f1": 0.02271132935811996,
+            "average_precision": 0.01708790541030773,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.009924989354384356,
+            "recall": 0.24133811230585425,
+            "f1": 0.019065896899432114,
+            "average_precision": 0.0164385691313946,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 2.0964231999823824,
+      "batch_us_per_sample": 19.45610973008158,
+      "converged": true,
+      "model_bytes": 350864,
+      "file": "histogram_gradient_boosting_F1.joblib",
+      "test": {
+        "accuracy": 0.48949230327947224,
+        "macro_f1": 0.23357647962694128,
+        "balanced_accuracy": 0.3568036864277044,
+        "confusion": [
+          [
+            303532,
+            176628,
+            134681
+          ],
+          [
+            3513,
+            2075,
+            1825
+          ],
+          [
+            2557,
+            1160,
+            1569
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9803941835001065,
+            "recall": 0.493675600683754,
+            "f1": 0.6566808337561104,
+            "average_precision": 0.9801258523500836,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.011536558380545193,
+            "recall": 0.279913665182787,
+            "f1": 0.02215980691599564,
+            "average_precision": 0.01805656769135987,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.011363389462248777,
+            "recall": 0.29682179341657206,
+            "f1": 0.021888798208717853,
+            "average_precision": 0.011039686933146758,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.21920558230396262,
+          0.2472799934365753
+        ]
+      }
+    },
+    {
+      "name": "Histogram Gradient Boosting",
+      "features": "F2",
+      "width": 49,
+      "validation": {
+        "accuracy": 0.8466999260105309,
+        "macro_f1": 0.39838522280854366,
+        "balanced_accuracy": 0.633823623038667,
+        "confusion": [
+          [
+            465413,
+            58800,
+            21079
+          ],
+          [
+            2632,
+            3466,
+            424
+          ],
+          [
+            2136,
+            292,
+            2594
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9898592244263379,
+            "recall": 0.8535115130975698,
+            "f1": 0.9166427861695978,
+            "average_precision": 0.9916177598165646,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.05540458454554174,
+            "recall": 0.5314320760502913,
+            "f1": 0.10034742327735958,
+            "average_precision": 0.1645250763602144,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.10764825496949827,
+            "recall": 0.5165272799681402,
+            "f1": 0.17816545897867372,
+            "average_precision": 0.4146671200955752,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 9.499564500001725,
+      "batch_us_per_sample": 42.68422347578612,
+      "converged": true,
+      "model_bytes": 393857,
+      "file": "histogram_gradient_boosting_F2.joblib",
+      "test": {
+        "accuracy": 0.8302323357873602,
+        "macro_f1": 0.39527563023916507,
+        "balanced_accuracy": 0.6280196032340059,
+        "confusion": [
+          [
+            514358,
+            80430,
+            20053
+          ],
+          [
+            3161,
+            3865,
+            387
+          ],
+          [
+            2181,
+            324,
+            2781
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.989720992880508,
+            "recall": 0.8365707556913088,
+            "f1": 0.9067243933890445,
+            "average_precision": 0.9914194777763057,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.04567532114536924,
+            "recall": 0.5213813570754081,
+            "f1": 0.08399252433936022,
+            "average_precision": 0.1278915215053518,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.11976228413935662,
+            "recall": 0.5261066969353008,
+            "f1": 0.19510997298909039,
+            "average_precision": 0.443831135145341,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.38236790886112504,
+          0.40967756912442466
+        ]
+      }
+    },
+    {
+      "name": "Histogram Gradient Boosting",
+      "features": "F3",
+      "width": 85,
+      "validation": {
+        "accuracy": 0.8623741999439691,
+        "macro_f1": 0.4265849775281721,
+        "balanced_accuracy": 0.6656492452993962,
+        "confusion": [
+          [
+            473601,
+            57847,
+            13844
+          ],
+          [
+            2334,
+            4057,
+            131
+          ],
+          [
+            2221,
+            258,
+            2543
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9904738202594969,
+            "recall": 0.8685273211417003,
+            "f1": 0.9255008559301499,
+            "average_precision": 0.9918968591485908,
+            "support": 545292
+          },
+          "Throttle anomaly": {
+            "precision": 0.06526495286509443,
+            "recall": 0.6220484513952775,
+            "f1": 0.11813522800069885,
+            "average_precision": 0.2327588228586563,
+            "support": 6522
+          },
+          "Thermal anomaly": {
+            "precision": 0.15395326310691368,
+            "recall": 0.5063719633612107,
+            "f1": 0.23611884865366758,
+            "average_precision": 0.4640064679376607,
+            "support": 5022
+          }
+        }
+      },
+      "train_s": 15.580052400007844,
+      "batch_us_per_sample": 50.19253704947155,
+      "converged": true,
+      "model_bytes": 438783,
+      "file": "histogram_gradient_boosting_F3.joblib",
+      "test": {
+        "accuracy": 0.8406858526946489,
+        "macro_f1": 0.41580609544517316,
+        "balanced_accuracy": 0.6573382958194016,
+        "confusion": [
+          [
+            520367,
+            78941,
+            15533
+          ],
+          [
+            2891,
+            4345,
+            177
+          ],
+          [
+            2147,
+            287,
+            2852
+          ]
+        ],
+        "classes": {
+          "Normal": {
+            "precision": 0.9904112065930092,
+            "recall": 0.846344014143494,
+            "f1": 0.9127276043941395,
+            "average_precision": 0.991972499471944,
+            "support": 614841
+          },
+          "Throttle anomaly": {
+            "precision": 0.051990475392770394,
+            "recall": 0.5861324699851612,
+            "f1": 0.09550919921746202,
+            "average_precision": 0.18472168198168065,
+            "support": 7413
+          },
+          "Thermal anomaly": {
+            "precision": 0.15364723628919297,
+            "recall": 0.5395384033295497,
+            "f1": 0.23918148272391815,
+            "average_precision": 0.49621959928715514,
+            "support": 5286
+          }
+        },
+        "macro_f1_ci95": [
+          0.4027378178349442,
+          0.4292287919567748
+        ]
+      }
+    }
+  ],
+  "baseline_comparison": {
+    "Threshold": {
+      "k": 0,
+      "h": 6,
+      "validation_binary_f1": 0.19600106638229806,
+      "precision": 0.22841121495327102,
+      "recall": 0.14434207417906922,
+      "f1": 0.17689635205558774,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 3766,
+      "false_alarms_per_normal_hour": 22.050578930162434,
+      "event_detection_rate": 0.15705458290422245,
+      "detected_events": 305,
+      "missed_events": 1637,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          236
+        ],
+        "Thermal anomaly": [
+          118,
+          69
+        ]
+      }
+    },
+    "CUSUM": {
+      "k": 2,
+      "h": 5,
+      "validation_binary_f1": 0.07496721848877233,
+      "precision": 0.045392519981063244,
+      "recall": 0.2567131270178754,
+      "f1": 0.07714424317001313,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 3537,
+      "false_alarms_per_normal_hour": 20.70974447052165,
+      "event_detection_rate": 0.20854788877445932,
+      "detected_events": 405,
+      "missed_events": 1537,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          329
+        ],
+        "Thermal anomaly": [
+          118,
+          76
+        ]
+      }
+    },
+    "Selected ML": {
+      "precision": 0.10868996775037043,
+      "recall": 0.490983542011182,
+      "f1": 0.17798013245033112,
+      "normal_hours": 170.78916666666666,
+      "false_alarm_events": 13898,
+      "false_alarms_per_normal_hour": 81.37518480387612,
+      "event_detection_rate": 0.5072090628218332,
+      "detected_events": 985,
+      "missed_events": 957,
+      "median_delay_s": 0.0,
+      "p90_delay_s": 2.0,
+      "events_by_class": {
+        "Throttle anomaly": [
+          1824,
+          891
+        ],
+        "Thermal anomaly": [
+          118,
+          94
+        ]
+      }
+    }
+  },
+  "f3_minus_f2_ci95": {
+    "Logistic Regression": [
+      0.08566689174504148,
+      0.14003994400346104
+    ],
+    "Random Forest": [
+      0.014206348935902327,
+      0.04801774961945478
+    ],
+    "Histogram Gradient Boosting": [
+      0.011737630744295492,
+      0.030344093378082897
+    ]
+  },
+  "thermal": {
+    "coefficients_a_b_c_d": [
+      [
+        0.03632590056768699,
+        -0.00015855948428890578,
+        0.00173858007592405,
+        0.5440427319898336
+      ],
+      [
+        0.03589386729127285,
+        -0.00017037129386972605,
+        0.001606609164936727,
+        0.5271671739317655
+      ],
+      [
+        0.03305447822785222,
+        -0.00016097069366322256,
+        0.001223402965636792,
+        0.4252625262998176
+      ],
+      [
+        0.03516109886106707,
+        -0.0001600365659871354,
+        0.0013219960937196698,
+        0.4443220624072562
+      ]
+    ],
+    "diagnostics": [
+      {
+        "transitions": 696397,
+        "condition_number_scaled_design": 29.92244476770176,
+        "fuel_rpm_correlation": 0.824141216272157,
+        "discrete_pole": 0.9982614199240759
+      },
+      {
+        "transitions": 696397,
+        "condition_number_scaled_design": 30.00535674764592,
+        "fuel_rpm_correlation": 0.824141216272157,
+        "discrete_pole": 0.9983933908350633
+      },
+      {
+        "transitions": 696397,
+        "condition_number_scaled_design": 27.197151147156557,
+        "fuel_rpm_correlation": 0.824141216272157,
+        "discrete_pole": 0.9987765970343632
+      },
+      {
+        "transitions": 696397,
+        "condition_number_scaled_design": 27.464071786363146,
+        "fuel_rpm_correlation": 0.824141216272157,
+        "discrete_pole": 0.9986780039062804
+      }
+    ],
+    "training_residual_folds": {
+      "C172R/cleaned_0001_filled": 0,
+      "C172R/cleaned_0005_filled": 0,
+      "C172R/cleaned_0013_filled": 0,
+      "C172R/cleaned_0014_filled": 0,
+      "C172R/cleaned_0015_filled": 0,
+      "C172R/cleaned_0024_filled": 0,
+      "C172S/cleaned_0003_filled": 0,
+      "C172S/cleaned_0021_filled": 0,
+      "C172S/cleaned_0023_filled": 0,
+      "C172S/cleaned_0029_filled": 0,
+      "SR20/cleaned_0001_filled": 0,
+      "SR20/cleaned_0009_filled": 0,
+      "SR20/cleaned_0011_filled": 0,
+      "SR20/cleaned_0019_filled": 0,
+      "SR20/cleaned_0020_filled": 0,
+      "SR20/cleaned_0023_filled": 0,
+      "SR20G6/cleaned_0005_filled": 0,
+      "SR20G6/cleaned_0011_filled": 0,
+      "SR20G6/cleaned_0015_filled": 0,
+      "SR20G6/cleaned_0018_filled": 0,
+      "SR20G6/cleaned_0028_filled": 0,
+      "C172R/cleaned_0007_filled": 1,
+      "C172R/cleaned_0010_filled": 1,
+      "C172R/cleaned_0012_filled": 1,
+      "C172R/cleaned_0016_filled": 1,
+      "C172R/cleaned_0020_filled": 1,
+      "C172R/cleaned_0028_filled": 1,
+      "C172S/cleaned_0008_filled": 1,
+      "C172S/cleaned_0014_filled": 1,
+      "C172S/cleaned_0016_filled": 1,
+      "C172S/cleaned_0017_filled": 1,
+      "C172S/cleaned_0022_filled": 1,
+      "C172S/cleaned_0028_filled": 1,
+      "SR20/cleaned_0006_filled": 1,
+      "SR20/cleaned_0007_filled": 1,
+      "SR20/cleaned_0018_filled": 1,
+      "SR20/cleaned_0021_filled": 1,
+      "SR20G6/cleaned_0004_filled": 1,
+      "SR20G6/cleaned_0008_filled": 1,
+      "SR20G6/cleaned_0009_filled": 1,
+      "SR20G6/cleaned_0010_filled": 1,
+      "SR20G6/cleaned_0030_filled": 1,
+      "C172R/cleaned_0004_filled": 2,
+      "C172R/cleaned_0009_filled": 2,
+      "C172R/cleaned_0011_filled": 2,
+      "C172R/cleaned_0019_filled": 2,
+      "C172R/cleaned_0021_filled": 2,
+      "C172S/cleaned_0005_filled": 2,
+      "C172S/cleaned_0010_filled": 2,
+      "C172S/cleaned_0013_filled": 2,
+      "C172S/cleaned_0024_filled": 2,
+      "C172S/cleaned_0027_filled": 2,
+      "C172S/cleaned_0030_filled": 2,
+      "SR20/cleaned_0002_filled": 2,
+      "SR20/cleaned_0008_filled": 2,
+      "SR20/cleaned_0010_filled": 2,
+      "SR20/cleaned_0013_filled": 2,
+      "SR20/cleaned_0029_filled": 2,
+      "SR20/cleaned_0030_filled": 2,
+      "SR20G6/cleaned_0007_filled": 2,
+      "SR20G6/cleaned_0017_filled": 2,
+      "SR20G6/cleaned_0024_filled": 2,
+      "SR20G6/cleaned_0029_filled": 2,
+      "C172R/cleaned_0002_filled": 3,
+      "C172R/cleaned_0003_filled": 3,
+      "C172R/cleaned_0018_filled": 3,
+      "C172R/cleaned_0029_filled": 3,
+      "C172S/cleaned_0001_filled": 3,
+      "C172S/cleaned_0004_filled": 3,
+      "C172S/cleaned_0015_filled": 3,
+      "C172S/cleaned_0019_filled": 3,
+      "C172S/cleaned_0026_filled": 3,
+      "SR20/cleaned_0016_filled": 3,
+      "SR20/cleaned_0017_filled": 3,
+      "SR20/cleaned_0022_filled": 3,
+      "SR20/cleaned_0025_filled": 3,
+      "SR20/cleaned_0028_filled": 3,
+      "SR20G6/cleaned_0003_filled": 3,
+      "SR20G6/cleaned_0012_filled": 3,
+      "SR20G6/cleaned_0014_filled": 3,
+      "SR20G6/cleaned_0016_filled": 3,
+      "SR20G6/cleaned_0019_filled": 3,
+      "SR20G6/cleaned_0022_filled": 3,
+      "SR20G6/cleaned_0023_filled": 3
+    },
+    "thermal_test": {
+      "1": {
+        "1": {
+          "grey_box": {
+            "n": 157465,
+            "mae": 0.14147663859145687,
+            "rmse": 0.19960080954941686,
+            "r2": 0.9999575308004156
+          },
+          "persistence": {
+            "n": 157465,
+            "mae": 0.14585526942495156,
+            "rmse": 0.22963042155862465,
+            "r2": 0.9999437906807801
+          }
+        },
+        "2": {
+          "grey_box": {
+            "n": 157465,
+            "mae": 0.14123275594837306,
+            "rmse": 0.1993388884318531,
+            "r2": 0.9999468240337741
+          },
+          "persistence": {
+            "n": 157465,
+            "mae": 0.1479065189089639,
+            "rmse": 0.23399316701565231,
+            "r2": 0.999926728062338
+          }
+        },
+        "3": {
+          "grey_box": {
+            "n": 157465,
+            "mae": 0.13432835186513978,
+            "rmse": 0.1932674886015624,
+            "r2": 0.9999583077892309
+          },
+          "persistence": {
+            "n": 157465,
+            "mae": 0.1382072206522085,
+            "rmse": 0.2215466255954629,
+            "r2": 0.9999452142517778
+          }
+        },
+        "4": {
+          "grey_box": {
+            "n": 157465,
+            "mae": 0.13705338449608873,
+            "rmse": 0.1994390695943429,
+            "r2": 0.9999540029488321
+          },
+          "persistence": {
+            "n": 157465,
+            "mae": 0.14466452862540882,
+            "rmse": 0.2333878364354997,
+            "r2": 0.9999370108210586
+          }
+        }
+      },
+      "5": {
+        "1": {
+          "grey_box": {
+            "n": 157385,
+            "mae": 0.6701042904367299,
+            "rmse": 0.9428059679446135,
+            "r2": 0.9990502597261689
+          },
+          "persistence": {
+            "n": 157385,
+            "mae": 0.7115423960352002,
+            "rmse": 1.1035983622841252,
+            "r2": 0.9986986853966388
+          }
+        },
+        "2": {
+          "grey_box": {
+            "n": 157385,
+            "mae": 0.6668415246254801,
+            "rmse": 0.942937614312566,
+            "r2": 0.9988073913741484
+          },
+          "persistence": {
+            "n": 157385,
+            "mae": 0.7216971121771454,
+            "rmse": 1.1271500617975452,
+            "r2": 0.9982958983229033
+          }
+        },
+        "3": {
+          "grey_box": {
+            "n": 157385,
+            "mae": 0.6280918744022631,
+            "rmse": 0.8773750912209682,
+            "r2": 0.9991390424038759
+          },
+          "persistence": {
+            "n": 157385,
+            "mae": 0.6683425993582617,
+            "rmse": 1.0329323620365294,
+            "r2": 0.9988066854681987
+          }
+        },
+        "4": {
+          "grey_box": {
+            "n": 157385,
+            "mae": 0.6473512741047885,
+            "rmse": 0.942684859457618,
+            "r2": 0.9989698539764333
+          },
+          "persistence": {
+            "n": 157385,
+            "mae": 0.7046249642596181,
+            "rmse": 1.1228106483044527,
+            "r2": 0.9985385674635004
+          }
+        }
+      },
+      "30": {
+        "1": {
+          "grey_box": {
+            "n": 156885,
+            "mae": 3.798818275201025,
+            "rmse": 5.296513618492204,
+            "r2": 0.9695960488118167
+          },
+          "persistence": {
+            "n": 156885,
+            "mae": 4.131488670044938,
+            "rmse": 6.375621864875458,
+            "r2": 0.9559450266608294
+          }
+        },
+        "2": {
+          "grey_box": {
+            "n": 156885,
+            "mae": 3.786194907079435,
+            "rmse": 5.313560345556719,
+            "r2": 0.9615887090569435
+          },
+          "persistence": {
+            "n": 156885,
+            "mae": 4.184342671383497,
+            "rmse": 6.504731029587755,
+            "r2": 0.9424366109141332
+          }
+        },
+        "3": {
+          "grey_box": {
+            "n": 156885,
+            "mae": 3.576705144136892,
+            "rmse": 4.936396292034437,
+            "r2": 0.9724066128248724
+          },
+          "persistence": {
+            "n": 156885,
+            "mae": 3.868677693852184,
+            "rmse": 5.942485347321681,
+            "r2": 0.9600127793616853
+          }
+        },
+        "4": {
+          "grey_box": {
+            "n": 156885,
+            "mae": 3.6954428486057034,
+            "rmse": 5.342590004747631,
+            "r2": 0.9664114844553748
+          },
+          "persistence": {
+            "n": 156885,
+            "mae": 4.092889058864772,
+            "rmse": 6.48603337426044,
+            "r2": 0.9504954093251562
+          }
+        }
+      }
+    },
+    "baseline_reference": {
+      "mean": [
+        -0.02913564306927911,
+        -0.00013532461551584414,
+        0.0005628586662869012,
+        0.0005820881528044501,
+        0.0005217018789160185,
+        0.0005125517047716751
+      ],
+      "sd": [
+        25.013277938084823,
+        0.2611298822779715,
+        0.21537263525992456,
+        0.21596183455444756,
+        0.4231322475754438,
+        0.21392919248796835
+      ]
+    },
+    "split_counts": {
+      "train": {
+        "raw": [
+          2729285,
+          32572,
+          24067
+        ],
+        "eligible": [
+          2719330,
+          32474,
+          24040
+        ],
+        "used": [
+          63457,
+          32474,
+          24040
+        ]
+      },
+      "validation": {
+        "raw": [
+          547193,
+          6538,
+          5025
+        ],
+        "eligible": [
+          545292,
+          6522,
+          5022
+        ],
+        "used": [
+          545292,
+          6522,
+          5022
+        ]
+      },
+      "test": {
+        "raw": [
+          617197,
+          7434,
+          5309
+        ],
+        "eligible": [
+          614841,
+          7413,
+          5286
+        ],
+        "used": [
+          614841,
+          7413,
+          5286
+        ]
+      }
+    }
+  }
+}

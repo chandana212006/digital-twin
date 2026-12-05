@@ -1,0 +1,4454 @@
+{
+  "selected": {
+    "id": "histogram_gradient_boosting_F3",
+    "model": "Histogram Gradient Boosting",
+    "features": "F3",
+    "stage": "V2",
+    "policy": {
+      "throttle": 0.78,
+      "thermal": 0.76,
+      "gate": 0.0,
+      "thermal_confirm": 1,
+      "hold": 0,
+      "release_fraction": 0.8,
+      "argmax": false
+    },
+    "fit_s": 15.580052400007844,
+    "batch_us": 50.19253704947155,
+    "size_bytes": 438783,
+    "validation": {
+      "id": "histogram_gradient_boosting_F3",
+      "policy": {
+        "throttle": 0.78,
+        "thermal": 0.76,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "macro_f1": 0.6262527273037901,
+      "accuracy": 0.9762479437392697,
+      "balanced_accuracy": 0.5931375198858136,
+      "confusion": [
+        [
+          539118,
+          5766,
+          408
+        ],
+        [
+          4237,
+          2265,
+          20
+        ],
+        [
+          2766,
+          29,
+          2227
+        ]
+      ],
+      "precision": [
+        0.9871768344377895,
+        0.28101736972704716,
+        0.8387947269303202
+      ],
+      "recall": [
+        0.988677625932528,
+        0.3472861085556578,
+        0.44344882516925527
+      ],
+      "thermal_rise_recall": 0.9060211554109032,
+      "thermal_drop_recall": 0.0,
+      "throttle_recall": 0.3472861085556578,
+      "binary": {
+        "precision": 0.42379841343910407,
+        "recall": 0.39336451836451836,
+        "f1": 0.4080147356125612
+      },
+      "false_alarms_per_normal_hour": 22.644748134944212,
+      "normal_alarm_fraction": 0.011322374067472107,
+      "event_recall": 0.5047058823529412
+    },
+    "test": {
+      "macro_f1": 0.6140401890102036,
+      "accuracy": 0.9751362462950569,
+      "balanced_accuracy": 0.5826906212668136,
+      "confusion": [
+        [
+          607292,
+          6990,
+          559
+        ],
+        [
+          5217,
+          2181,
+          15
+        ],
+        [
+          2805,
+          17,
+          2464
+        ]
+      ],
+      "precision": [
+        0.9869627539760187,
+        0.2373748367435786,
+        0.8110599078341014
+      ],
+      "recall": [
+        0.9877220289473213,
+        0.29421286928369084,
+        0.4661369655694287
+      ],
+      "thermal_rise_recall": 0.9207772795216741,
+      "thermal_drop_recall": 0.0,
+      "throttle_recall": 0.29421286928369084,
+      "binary": {
+        "precision": 0.3825453950597088,
+        "recall": 0.3682967162768722,
+        "f1": 0.37528585757271815
+      },
+      "false_alarms_per_normal_hour": 24.39850302761202,
+      "normal_alarm_fraction": 0.01227797105267866,
+      "event_recall": 0.44799176107106076,
+      "normal_hours": 170.78916666666666,
+      "false_starts": 4167,
+      "detected_events": 870,
+      "total_events": 1942,
+      "delay_median_s": 1.0,
+      "delay_p90_s": 3.0,
+      "event_families": {
+        "thermal_drop": {
+          "events": 59,
+          "detected": 4
+        },
+        "thermal_rise": {
+          "events": 59,
+          "detected": 59
+        },
+        "throttle": {
+          "events": 1824,
+          "detected": 807
+        }
+      }
+    },
+    "final_artifact_bytes": 439639
+  },
+  "original_selected": {
+    "macro_f1": 0.48605467922397594,
+    "accuracy": 0.9077317780539886,
+    "balanced_accuracy": 0.6235673272983767,
+    "confusion": [
+      [
+        563711,
+        45028,
+        6102
+      ],
+      [
+        4203,
+        3084,
+        126
+      ],
+      [
+        2261,
+        182,
+        2843
+      ]
+    ],
+    "precision": [
+      0.988663129740869,
+      0.06385886445521183,
+      0.3134163818763091
+    ],
+    "recall": [
+      0.9168402887901099,
+      0.4160259004451639,
+      0.5378357926598563
+    ],
+    "thermal_rise_recall": 0.9730941704035875,
+    "thermal_drop_recall": 0.09157088122605364,
+    "throttle_recall": 0.4160259004451639,
+    "binary": {
+      "precision": 0.10868996775037043,
+      "recall": 0.490983542011182,
+      "f1": 0.17798013245033112
+    },
+    "false_alarms_per_normal_hour": 81.37518480387612,
+    "normal_alarm_fraction": 0.08315971120989003,
+    "event_recall": 0.5072090628218332,
+    "normal_hours": 170.78916666666666,
+    "false_starts": 13898,
+    "detected_events": 985,
+    "total_events": 1942,
+    "delay_median_s": 0.0,
+    "delay_p90_s": 2.0,
+    "event_families": {
+      "thermal_drop": {
+        "events": 59,
+        "detected": 35
+      },
+      "thermal_rise": {
+        "events": 59,
+        "detected": 59
+      },
+      "throttle": {
+        "events": 1824,
+        "detected": 891
+      }
+    }
+  },
+  "validation_original": {
+    "macro_f1": 0.48573897943208033,
+    "accuracy": 0.9170563684819228,
+    "balanced_accuracy": 0.6287045036966131,
+    "confusion": [
+      [
+        505123,
+        34128,
+        6041
+      ],
+      [
+        3358,
+        3074,
+        90
+      ],
+      [
+        2425,
+        144,
+        2453
+      ]
+    ],
+    "precision": [
+      0.9886808923755055,
+      0.08231135864617362,
+      0.28576421248835043
+    ],
+    "recall": [
+      0.9263348811279094,
+      0.4713278135541245,
+      0.48845081640780563
+    ],
+    "thermal_rise_recall": 0.9715215622457283,
+    "thermal_drop_recall": 0.02535101404056162,
+    "throttle_recall": 0.4713278135541245,
+    "binary": {
+      "precision": 0.12543000217722622,
+      "recall": 0.49904712404712404,
+      "f1": 0.20047325747294428
+    },
+    "false_alarms_per_normal_hour": 69.4857067406087,
+    "normal_alarm_fraction": 0.07366511887209055,
+    "event_recall": 0.5505882352941176,
+    "normal_hours": 151.47,
+    "false_starts": 10525,
+    "detected_events": 936,
+    "total_events": 1700,
+    "delay_median_s": 0.0,
+    "delay_p90_s": 1.0,
+    "event_families": {
+      "thermal_drop": {
+        "events": 56,
+        "detected": 25
+      },
+      "thermal_rise": {
+        "events": 56,
+        "detected": 56
+      },
+      "throttle": {
+        "events": 1588,
+        "detected": 855
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "id": "logistic_regression_F1",
+      "model": "Logistic Regression",
+      "features": "F1",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.5,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": true
+      },
+      "fit_s": 0.48966329998802394,
+      "batch_us": 0.2731961309509415,
+      "size_bytes": 1146,
+      "validation": {
+        "id": "logistic_regression_F1",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.5,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": true
+        },
+        "macro_f1": 0.1923795045582671,
+        "accuracy": 0.36855196143927477,
+        "balanced_accuracy": 0.33755680010520095,
+        "confusion": [
+          [
+            201744,
+            90928,
+            252620
+          ],
+          [
+            2483,
+            1093,
+            2946
+          ],
+          [
+            1889,
+            747,
+            2386
+          ]
+        ],
+        "precision": [
+          0.9787886432882454,
+          0.011782080027595723,
+          0.009249782905346731
+        ],
+        "recall": [
+          0.3699742523271935,
+          0.1675866298681386,
+          0.4751095181202708
+        ],
+        "thermal_rise_recall": 0.5126118795768918,
+        "thermal_drop_recall": 0.4391575663026521,
+        "throttle_recall": 0.1675866298681386,
+        "binary": {
+          "precision": 0.020449361313868614,
+          "recall": 0.6212751212751213,
+          "f1": 0.03959543316476382
+        },
+        "false_alarms_per_normal_hour": 13.553839044035122,
+        "normal_alarm_fraction": 0.6300257476728065,
+        "event_recall": 0.6441176470588236
+      },
+      "test": {
+        "macro_f1": 0.1852284350667727,
+        "accuracy": 0.34854829970997864,
+        "balanced_accuracy": 0.3465696221376884,
+        "confusion": [
+          [
+            214628,
+            124852,
+            275361
+          ],
+          [
+            2523,
+            1566,
+            3324
+          ],
+          [
+            1946,
+            806,
+            2534
+          ]
+        ],
+        "precision": [
+          0.9796026417522833,
+          0.01230899830220713,
+          0.009010770964977472
+        ],
+        "recall": [
+          0.3490788675446172,
+          0.21125050586806962,
+          0.47937949300037835
+        ],
+        "thermal_rise_recall": 0.49551569506726456,
+        "thermal_drop_recall": 0.46283524904214557,
+        "throttle_recall": 0.21125050586806962,
+        "binary": {
+          "precision": 0.020149690409677727,
+          "recall": 0.648082526183164,
+          "f1": 0.03908420437762085
+        },
+        "false_alarms_per_normal_hour": 10.673979126310705,
+        "normal_alarm_fraction": 0.6509211324553827,
+        "event_recall": 0.6668383110195675,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 1823,
+        "detected_events": 1295,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 0.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 42
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 42
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 1211
+          }
+        }
+      }
+    },
+    {
+      "id": "logistic_regression_F2",
+      "model": "Logistic Regression",
+      "features": "F2",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.5,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": true
+      },
+      "fit_s": 8.499683599977288,
+      "batch_us": 0.6904288172745549,
+      "size_bytes": 3214,
+      "validation": {
+        "id": "logistic_regression_F2",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.5,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": true
+        },
+        "macro_f1": 0.28101704339967243,
+        "accuracy": 0.6303795013253454,
+        "balanced_accuracy": 0.44274678302304543,
+        "confusion": [
+          [
+            347229,
+            74162,
+            123901
+          ],
+          [
+            3448,
+            1376,
+            1698
+          ],
+          [
+            1739,
+            870,
+            2413
+          ]
+        ],
+        "precision": [
+          0.9852815990193408,
+          0.01800858548843053,
+          0.018849795331687656
+        ],
+        "recall": [
+          0.6367762593252789,
+          0.21097822753756518,
+          0.4804858622062923
+        ],
+        "thermal_rise_recall": 0.7453213995117982,
+        "thermal_drop_recall": 0.2265990639625585,
+        "throttle_recall": 0.21097822753756518,
+        "binary": {
+          "precision": 0.031097739947167597,
+          "recall": 0.5506756756756757,
+          "f1": 0.05887092293159971
+        },
+        "false_alarms_per_normal_hour": 58.48682907506437,
+        "normal_alarm_fraction": 0.3632237406747211,
+        "event_recall": 0.5429411764705883
+      },
+      "test": {
+        "macro_f1": 0.30547872277271515,
+        "accuracy": 0.7250709118143863,
+        "balanced_accuracy": 0.4378060817250851,
+        "confusion": [
+          [
+            451584,
+            78445,
+            84812
+          ],
+          [
+            5062,
+            1278,
+            1073
+          ],
+          [
+            1817,
+            1320,
+            2149
+          ]
+        ],
+        "precision": [
+          0.9849955176317391,
+          0.015769406364522537,
+          0.024411023013835565
+        ],
+        "recall": [
+          0.7344728149228825,
+          0.17239983812221774,
+          0.4065455921301551
+        ],
+        "thermal_rise_recall": 0.6610612855007474,
+        "thermal_drop_recall": 0.14559386973180077,
+        "throttle_recall": 0.17239983812221774,
+        "binary": {
+          "precision": 0.03442218634113451,
+          "recall": 0.4583038034490905,
+          "f1": 0.0640348560866121
+        },
+        "false_alarms_per_normal_hour": 55.36065421791976,
+        "normal_alarm_fraction": 0.2655271850771175,
+        "event_recall": 0.3861997940267765,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 9455,
+        "detected_events": 750,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 35
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 656
+          }
+        }
+      }
+    },
+    {
+      "id": "logistic_regression_F3",
+      "model": "Logistic Regression",
+      "features": "F3",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.5,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": true
+      },
+      "fit_s": 16.591482100018766,
+      "batch_us": 1.1396812952188022,
+      "size_bytes": 4904,
+      "validation": {
+        "id": "logistic_regression_F3",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.5,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": true
+        },
+        "macro_f1": 0.40132750819977847,
+        "accuracy": 0.9133084067840441,
+        "balanced_accuracy": 0.5166630253165027,
+        "confusion": [
+          [
+            505088,
+            21865,
+            18339
+          ],
+          [
+            3970,
+            1490,
+            1062
+          ],
+          [
+            2427,
+            610,
+            1985
+          ]
+        ],
+        "precision": [
+          0.9874932793728066,
+          0.062174003755476735,
+          0.09281773122603572
+        ],
+        "recall": [
+          0.9262706953338762,
+          0.22845752836553204,
+          0.39526085225009955
+        ],
+        "thermal_rise_recall": 0.7656631407648494,
+        "thermal_drop_recall": 0.040171606864274574,
+        "throttle_recall": 0.22845752836553204,
+        "binary": {
+          "precision": 0.11349253599700117,
+          "recall": 0.44585932085932084,
+          "f1": 0.18092978293347395
+        },
+        "false_alarms_per_normal_hour": 69.63095002310689,
+        "normal_alarm_fraction": 0.07372930466612383,
+        "event_recall": 0.46941176470588236
+      },
+      "test": {
+        "macro_f1": 0.41471959762401206,
+        "accuracy": 0.9134413742550276,
+        "balanced_accuracy": 0.49786080740288363,
+        "confusion": [
+          [
+            569719,
+            36444,
+            8678
+          ],
+          [
+            4993,
+            1760,
+            660
+          ],
+          [
+            2474,
+            1070,
+            1742
+          ]
+        ],
+        "precision": [
+          0.9870630957784838,
+          0.044813362529918015,
+          0.1572202166064982
+        ],
+        "recall": [
+          0.9266119208055416,
+          0.2374207473357615,
+          0.3295497540673477
+        ],
+        "thermal_rise_recall": 0.6356502242152466,
+        "thermal_drop_recall": 0.015708812260536397,
+        "throttle_recall": 0.2374207473357615,
+        "binary": {
+          "precision": 0.10390435715136831,
+          "recall": 0.41200094495629574,
+          "f1": 0.16595562463324504
+        },
+        "false_alarms_per_normal_hour": 75.84790214055342,
+        "normal_alarm_fraction": 0.0733880791944584,
+        "event_recall": 0.41040164778578786,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 12954,
+        "detected_events": 797,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 30
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 708
+          }
+        }
+      }
+    },
+    {
+      "id": "random_forest_F1",
+      "model": "Random Forest",
+      "features": "F1",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.5,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": true
+      },
+      "fit_s": 7.733656399999745,
+      "batch_us": 4.115032189215104,
+      "size_bytes": 5501417,
+      "validation": {
+        "id": "random_forest_F1",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.5,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": true
+        },
+        "macro_f1": 0.2807429264725219,
+        "accuracy": 0.6672036290757063,
+        "balanced_accuracy": 0.340740077506493,
+        "confusion": [
+          [
+            369563,
+            82858,
+            92871
+          ],
+          [
+            4460,
+            1000,
+            1062
+          ],
+          [
+            3383,
+            679,
+            960
+          ]
+        ],
+        "precision": [
+          0.9792186663699041,
+          0.011829139903237636,
+          0.010116657709209319
+        ],
+        "recall": [
+          0.6777341314378351,
+          0.1533272002453235,
+          0.1911589008363202
+        ],
+        "thermal_rise_recall": 0.18917819365337674,
+        "thermal_drop_recall": 0.19305772230889234,
+        "throttle_recall": 0.1533272002453235,
+        "binary": {
+          "precision": 0.020626428133533967,
+          "recall": 0.3205994455994456,
+          "f1": 0.03875920282342099
+        },
+        "false_alarms_per_normal_hour": 132.42226183402653,
+        "normal_alarm_fraction": 0.3222658685621649,
+        "event_recall": 0.43117647058823527
+      },
+      "test": {
+        "macro_f1": 0.285292083415369,
+        "accuracy": 0.6787758549255825,
+        "balanced_accuracy": 0.35992798194115366,
+        "confusion": [
+          [
+            423533,
+            102747,
+            88561
+          ],
+          [
+            4995,
+            1253,
+            1165
+          ],
+          [
+            3546,
+            567,
+            1173
+          ]
+        ],
+        "precision": [
+          0.9802325527571666,
+          0.011982747903258198,
+          0.012904432391995511
+        ],
+        "recall": [
+          0.6888496375485694,
+          0.16902738432483475,
+          0.22190692395005676
+        ],
+        "thermal_rise_recall": 0.257847533632287,
+        "thermal_drop_recall": 0.1850574712643678,
+        "throttle_recall": 0.16902738432483475,
+        "binary": {
+          "precision": 0.021272241719787584,
+          "recall": 0.32742735648476257,
+          "f1": 0.03994907885571542
+        },
+        "false_alarms_per_normal_hour": 139.7336872459709,
+        "normal_alarm_fraction": 0.3111503624514305,
+        "event_recall": 0.4428424304840371,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 23865,
+        "detected_events": 860,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 43
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 47
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 770
+          }
+        }
+      }
+    },
+    {
+      "id": "random_forest_F2",
+      "model": "Random Forest",
+      "features": "F2",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.5,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": true
+      },
+      "fit_s": 25.85852809995413,
+      "batch_us": 2.817288778463788,
+      "size_bytes": 4587241,
+      "validation": {
+        "id": "random_forest_F2",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.5,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": true
+        },
+        "macro_f1": 0.44150179421630104,
+        "accuracy": 0.9055844090540123,
+        "balanced_accuracy": 0.5856673267286548,
+        "confusion": [
+          [
+            499506,
+            35426,
+            10360
+          ],
+          [
+            3950,
+            2316,
+            256
+          ],
+          [
+            2363,
+            219,
+            2440
+          ]
+        ],
+        "precision": [
+          0.9875192509573583,
+          0.06100998393087643,
+          0.1868872549019608
+        ],
+        "recall": [
+          0.9160339781254814,
+          0.35510579576816925,
+          0.4858622062923138
+        ],
+        "thermal_rise_recall": 0.9450772986167616,
+        "thermal_drop_recall": 0.04563182527301092,
+        "throttle_recall": 0.35510579576816925,
+        "binary": {
+          "precision": 0.10253444930121332,
+          "recall": 0.45313582813582814,
+          "f1": 0.16722878470612682
+        },
+        "false_alarms_per_normal_hour": 119.37017231134878,
+        "normal_alarm_fraction": 0.08396602187451861,
+        "event_recall": 0.5329411764705883
+      },
+      "test": {
+        "macro_f1": 0.4555778699634037,
+        "accuracy": 0.8924387290053224,
+        "balanced_accuracy": 0.5936436022015866,
+        "confusion": [
+          [
+            554644,
+            52111,
+            8086
+          ],
+          [
+            4591,
+            2619,
+            203
+          ],
+          [
+            2301,
+            207,
+            2778
+          ]
+        ],
+        "precision": [
+          0.9877265215409163,
+          0.047672788830842604,
+          0.25101653564651666
+        ],
+        "recall": [
+          0.9020933867455163,
+          0.35329825981384055,
+          0.5255391600454029
+        ],
+        "thermal_rise_recall": 0.9267563527653214,
+        "thermal_drop_recall": 0.11417624521072797,
+        "throttle_recall": 0.35329825981384055,
+        "binary": {
+          "precision": 0.08797951639294588,
+          "recall": 0.4572801007953382,
+          "f1": 0.14756743707355502
+        },
+        "false_alarms_per_normal_hour": 135.88683903643383,
+        "normal_alarm_fraction": 0.09790661325448367,
+        "event_recall": 0.5319258496395468,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 23208,
+        "detected_events": 1033,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 37
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 937
+          }
+        }
+      }
+    },
+    {
+      "id": "random_forest_F3",
+      "model": "Random Forest",
+      "features": "F3",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.5,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": true
+      },
+      "fit_s": 45.26216340000974,
+      "batch_us": 2.813480096883952,
+      "size_bytes": 4072391,
+      "validation": {
+        "id": "random_forest_F3",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.5,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": true
+        },
+        "macro_f1": 0.48573897943208033,
+        "accuracy": 0.9170563684819228,
+        "balanced_accuracy": 0.6287045036966131,
+        "confusion": [
+          [
+            505123,
+            34128,
+            6041
+          ],
+          [
+            3358,
+            3074,
+            90
+          ],
+          [
+            2425,
+            144,
+            2453
+          ]
+        ],
+        "precision": [
+          0.9886808923755055,
+          0.08231135864617362,
+          0.28576421248835043
+        ],
+        "recall": [
+          0.9263348811279094,
+          0.4713278135541245,
+          0.48845081640780563
+        ],
+        "thermal_rise_recall": 0.9715215622457283,
+        "thermal_drop_recall": 0.02535101404056162,
+        "throttle_recall": 0.4713278135541245,
+        "binary": {
+          "precision": 0.12543000217722622,
+          "recall": 0.49904712404712404,
+          "f1": 0.20047325747294428
+        },
+        "false_alarms_per_normal_hour": 69.4857067406087,
+        "normal_alarm_fraction": 0.07366511887209055,
+        "event_recall": 0.5505882352941176
+      },
+      "test": {
+        "macro_f1": 0.48605467922397594,
+        "accuracy": 0.9077317780539886,
+        "balanced_accuracy": 0.6235673272983767,
+        "confusion": [
+          [
+            563711,
+            45028,
+            6102
+          ],
+          [
+            4203,
+            3084,
+            126
+          ],
+          [
+            2261,
+            182,
+            2843
+          ]
+        ],
+        "precision": [
+          0.988663129740869,
+          0.06385886445521183,
+          0.3134163818763091
+        ],
+        "recall": [
+          0.9168402887901099,
+          0.4160259004451639,
+          0.5378357926598563
+        ],
+        "thermal_rise_recall": 0.9730941704035875,
+        "thermal_drop_recall": 0.09157088122605364,
+        "throttle_recall": 0.4160259004451639,
+        "binary": {
+          "precision": 0.10868996775037043,
+          "recall": 0.490983542011182,
+          "f1": 0.17798013245033112
+        },
+        "false_alarms_per_normal_hour": 81.37518480387612,
+        "normal_alarm_fraction": 0.08315971120989003,
+        "event_recall": 0.5072090628218332,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 13898,
+        "detected_events": 985,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 35
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 891
+          }
+        }
+      }
+    },
+    {
+      "id": "histogram_gradient_boosting_F1",
+      "model": "Histogram Gradient Boosting",
+      "features": "F1",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.65,
+        "thermal": 0.3,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 2.0964231999823824,
+      "batch_us": 19.45610973008158,
+      "size_bytes": 350864,
+      "validation": {
+        "id": "histogram_gradient_boosting_F1",
+        "policy": {
+          "throttle": 0.65,
+          "thermal": 0.3,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.26353930785766244,
+        "accuracy": 0.5835380614759104,
+        "balanced_accuracy": 0.3576182511171175,
+        "confusion": [
+          [
+            322484,
+            2062,
+            220746
+          ],
+          [
+            3842,
+            144,
+            2536
+          ],
+          [
+            2696,
+            19,
+            2307
+          ]
+        ],
+        "precision": [
+          0.9801289883351265,
+          0.06471910112359551,
+          0.010226562465368436
+        ],
+        "recall": [
+          0.5913969029437439,
+          0.02207911683532659,
+          0.459378733572282
+        ],
+        "thermal_rise_recall": 0.45199349064279903,
+        "thermal_drop_recall": 0.4664586583463339,
+        "throttle_recall": 0.02207911683532659,
+        "binary": {
+          "precision": 0.021974066563073383,
+          "recall": 0.4336451836451836,
+          "f1": 0.041828558059475766
+        },
+        "false_alarms_per_normal_hour": 104.29127880108273,
+        "normal_alarm_fraction": 0.4086030970562561,
+        "event_recall": 0.5111764705882353
+      },
+      "test": {
+        "macro_f1": 0.26108879108737426,
+        "accuracy": 0.5964193517544698,
+        "balanced_accuracy": 0.3655505054782604,
+        "confusion": [
+          [
+            371657,
+            1151,
+            242033
+          ],
+          [
+            4206,
+            64,
+            3143
+          ],
+          [
+            2730,
+            0,
+            2556
+          ]
+        ],
+        "precision": [
+          0.9816795344869028,
+          0.05267489711934156,
+          0.010317601278801285
+        ],
+        "recall": [
+          0.6044766045205183,
+          0.008633481721300419,
+          0.48354143019296253
+        ],
+        "thermal_rise_recall": 0.5351270553064275,
+        "thermal_drop_recall": 0.4306513409961686,
+        "throttle_recall": 0.008633481721300419,
+        "binary": {
+          "precision": 0.023149505718084572,
+          "recall": 0.4538152610441767,
+          "f1": 0.04405188690062145
+        },
+        "false_alarms_per_normal_hour": 90.91911567380835,
+        "normal_alarm_fraction": 0.3955233954794817,
+        "event_recall": 0.5149330587023687,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 15528,
+        "detected_events": 1000,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.1000000000000227,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 44
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 54
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 902
+          }
+        }
+      }
+    },
+    {
+      "id": "histogram_gradient_boosting_F2",
+      "model": "Histogram Gradient Boosting",
+      "features": "F2",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.76,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 9.499564500001725,
+      "batch_us": 42.68422347578612,
+      "size_bytes": 393857,
+      "validation": {
+        "id": "histogram_gradient_boosting_F2",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.76,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.5291846555459617,
+        "accuracy": 0.9261667708265988,
+        "balanced_accuracy": 0.5907949002837527,
+        "confusion": [
+          [
+            510873,
+            33384,
+            1035
+          ],
+          [
+            3610,
+            2844,
+            68
+          ],
+          [
+            2880,
+            136,
+            2006
+          ]
+        ],
+        "precision": [
+          0.9874556162694278,
+          0.07820921790782093,
+          0.6452235445480862
+        ],
+        "recall": [
+          0.936879690147664,
+          0.43606255749770007,
+          0.39944245320589405
+        ],
+        "thermal_rise_recall": 0.8148901545972336,
+        "thermal_drop_recall": 0.001170046801872075,
+        "throttle_recall": 0.43606255749770007,
+        "binary": {
+          "precision": 0.1280368859726902,
+          "recall": 0.4378031878031878,
+          "f1": 0.19813003508634378
+        },
+        "false_alarms_per_normal_hour": 147.06542549679804,
+        "normal_alarm_fraction": 0.06312030985233599,
+        "event_recall": 0.721764705882353
+      },
+      "test": {
+        "macro_f1": 0.5304475220098737,
+        "accuracy": 0.9094081652165599,
+        "balanced_accuracy": 0.5840066913579,
+        "confusion": [
+          [
+            565378,
+            48908,
+            555
+          ],
+          [
+            4194,
+            3177,
+            42
+          ],
+          [
+            2982,
+            169,
+            2135
+          ]
+        ],
+        "precision": [
+          0.9874666843651428,
+          0.06079917326903204,
+          0.7814787701317716
+        ],
+        "recall": [
+          0.9195515588583064,
+          0.42857142857142855,
+          0.4038970866439652
+        ],
+        "thermal_rise_recall": 0.7978325859491778,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.42857142857142855,
+        "binary": {
+          "precision": 0.10044374931800822,
+          "recall": 0.43491613512875027,
+          "f1": 0.16319716333013223
+        },
+        "false_alarms_per_normal_hour": 178.19631416902908,
+        "normal_alarm_fraction": 0.08044844114169354,
+        "event_recall": 0.713697219361483,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 30434,
+        "detected_events": 1386,
+        "total_events": 1942,
+        "delay_median_s": 1.0,
+        "delay_p90_s": 3.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 34
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 1293
+          }
+        }
+      }
+    },
+    {
+      "id": "histogram_gradient_boosting_F3",
+      "model": "Histogram Gradient Boosting",
+      "features": "F3",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.78,
+        "thermal": 0.76,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 15.580052400007844,
+      "batch_us": 50.19253704947155,
+      "size_bytes": 438783,
+      "validation": {
+        "id": "histogram_gradient_boosting_F3",
+        "policy": {
+          "throttle": 0.78,
+          "thermal": 0.76,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.6262527273037901,
+        "accuracy": 0.9762479437392697,
+        "balanced_accuracy": 0.5931375198858136,
+        "confusion": [
+          [
+            539118,
+            5766,
+            408
+          ],
+          [
+            4237,
+            2265,
+            20
+          ],
+          [
+            2766,
+            29,
+            2227
+          ]
+        ],
+        "precision": [
+          0.9871768344377895,
+          0.28101736972704716,
+          0.8387947269303202
+        ],
+        "recall": [
+          0.988677625932528,
+          0.3472861085556578,
+          0.44344882516925527
+        ],
+        "thermal_rise_recall": 0.9060211554109032,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.3472861085556578,
+        "binary": {
+          "precision": 0.42379841343910407,
+          "recall": 0.39336451836451836,
+          "f1": 0.4080147356125612
+        },
+        "false_alarms_per_normal_hour": 22.644748134944212,
+        "normal_alarm_fraction": 0.011322374067472107,
+        "event_recall": 0.5047058823529412
+      },
+      "test": {
+        "macro_f1": 0.6140401890102036,
+        "accuracy": 0.9751362462950569,
+        "balanced_accuracy": 0.5826906212668136,
+        "confusion": [
+          [
+            607292,
+            6990,
+            559
+          ],
+          [
+            5217,
+            2181,
+            15
+          ],
+          [
+            2805,
+            17,
+            2464
+          ]
+        ],
+        "precision": [
+          0.9869627539760187,
+          0.2373748367435786,
+          0.8110599078341014
+        ],
+        "recall": [
+          0.9877220289473213,
+          0.29421286928369084,
+          0.4661369655694287
+        ],
+        "thermal_rise_recall": 0.9207772795216741,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.29421286928369084,
+        "binary": {
+          "precision": 0.3825453950597088,
+          "recall": 0.3682967162768722,
+          "f1": 0.37528585757271815
+        },
+        "false_alarms_per_normal_hour": 24.39850302761202,
+        "normal_alarm_fraction": 0.01227797105267866,
+        "event_recall": 0.44799176107106076,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 4167,
+        "detected_events": 870,
+        "total_events": 1942,
+        "delay_median_s": 1.0,
+        "delay_p90_s": 3.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 4
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 807
+          }
+        }
+      }
+    },
+    {
+      "id": "weighted_rf_F3",
+      "model": "Reweighted Random Forest",
+      "features": "F3",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.62,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 53.13772559998324,
+      "batch_us": 2.8682136597035184,
+      "size_bytes": 3350750,
+      "validation": {
+        "id": "weighted_rf_F3",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.62,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.6089966159224778,
+        "accuracy": 0.9727962990898577,
+        "balanced_accuracy": 0.5878217444472251,
+        "confusion": [
+          [
+            537291,
+            7483,
+            518
+          ],
+          [
+            4345,
+            2127,
+            50
+          ],
+          [
+            2722,
+            30,
+            2270
+          ]
+        ],
+        "precision": [
+          0.9870177346525632,
+          0.22064315352697095,
+          0.7998590556730092
+        ],
+        "recall": [
+          0.9853271274839902,
+          0.3261269549218031,
+          0.4520111509358821
+        ],
+        "thermal_rise_recall": 0.9235150528885273,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.3261269549218031,
+        "binary": {
+          "precision": 0.3587914729924667,
+          "recall": 0.38782051282051283,
+          "f1": 0.37274165348430605
+        },
+        "false_alarms_per_normal_hour": 16.775599128540303,
+        "normal_alarm_fraction": 0.014672872516009771,
+        "event_recall": 0.3847058823529412
+      },
+      "test": {
+        "macro_f1": 0.5971078410447502,
+        "accuracy": 0.9722153169519074,
+        "balanced_accuracy": 0.5714711335520718,
+        "confusion": [
+          [
+            605690,
+            8575,
+            576
+          ],
+          [
+            5415,
+            1948,
+            50
+          ],
+          [
+            2782,
+            38,
+            2466
+          ]
+        ],
+        "precision": [
+          0.9866473797294942,
+          0.18445222990247137,
+          0.797542043984476
+        ],
+        "recall": [
+          0.9851164772681067,
+          0.2627815998920815,
+          0.46651532349602726
+        ],
+        "thermal_rise_recall": 0.92152466367713,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.2627815998920815,
+        "binary": {
+          "precision": 0.3297443785248663,
+          "recall": 0.3545161036302071,
+          "f1": 0.34168184578020644
+        },
+        "false_alarms_per_normal_hour": 15.457654905902503,
+        "normal_alarm_fraction": 0.014883522731893287,
+        "event_recall": 0.315653964984552,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 2640,
+        "detected_events": 613,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 6
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 548
+          }
+        }
+      }
+    },
+    {
+      "id": "weighted_rf_F4",
+      "model": "Reweighted Random Forest",
+      "features": "F4",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.62,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 64.10458980000112,
+      "batch_us": 3.4679411671128526,
+      "size_bytes": 3543604,
+      "validation": {
+        "id": "weighted_rf_F4",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.62,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.610795210775391,
+        "accuracy": 0.9728034825334569,
+        "balanced_accuracy": 0.5885463716640932,
+        "confusion": [
+          [
+            537294,
+            7513,
+            485
+          ],
+          [
+            4390,
+            2084,
+            48
+          ],
+          [
+            2677,
+            31,
+            2314
+          ]
+        ],
+        "precision": [
+          0.9870178061984602,
+          0.21645201495637723,
+          0.8127853881278538
+        ],
+        "recall": [
+          0.9853326291234787,
+          0.3195338853112542,
+          0.4607726005575468
+        ],
+        "thermal_rise_recall": 0.9414157851912124,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.3195338853112542,
+        "binary": {
+          "precision": 0.358877755511022,
+          "recall": 0.38782051282051283,
+          "f1": 0.37278820933427703
+        },
+        "false_alarms_per_normal_hour": 16.709579454677495,
+        "normal_alarm_fraction": 0.014667370876521204,
+        "event_recall": 0.37588235294117645
+      },
+      "test": {
+        "macro_f1": 0.5970539523360697,
+        "accuracy": 0.9718583675940976,
+        "balanced_accuracy": 0.5699707960228778,
+        "confusion": [
+          [
+            605506,
+            8831,
+            504
+          ],
+          [
+            5482,
+            1886,
+            45
+          ],
+          [
+            2759,
+            39,
+            2488
+          ]
+        ],
+        "precision": [
+          0.9865726431249359,
+          0.17534399404983264,
+          0.8192295027988146
+        ],
+        "recall": [
+          0.9848172129054503,
+          0.2544179144745717,
+          0.47067726068861143
+        ],
+        "thermal_rise_recall": 0.9260089686098655,
+        "thermal_drop_recall": 0.0038314176245210726,
+        "throttle_recall": 0.2544179144745717,
+        "binary": {
+          "precision": 0.3232074240556804,
+          "recall": 0.3510512638790456,
+          "f1": 0.33655443152649855
+        },
+        "false_alarms_per_normal_hour": 14.91897905312105,
+        "normal_alarm_fraction": 0.015182787094549647,
+        "event_recall": 0.30690010298661174,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 2548,
+        "detected_events": 596,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 7
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 530
+          }
+        }
+      }
+    },
+    {
+      "id": "extra_trees_F4",
+      "model": "Extra Trees",
+      "features": "F4",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.5,
+        "thermal": 0.62,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 103.79859429999487,
+      "batch_us": 4.566073875804261,
+      "size_bytes": 8592719,
+      "validation": {
+        "id": "extra_trees_F4",
+        "policy": {
+          "throttle": 0.5,
+          "thermal": 0.62,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.6231631435559266,
+        "accuracy": 0.9768782909150989,
+        "balanced_accuracy": 0.5853804611271002,
+        "confusion": [
+          [
+            539632,
+            5229,
+            431
+          ],
+          [
+            4400,
+            2085,
+            37
+          ],
+          [
+            2757,
+            21,
+            2244
+          ]
+        ],
+        "precision": [
+          0.9869108559243145,
+          0.2842535787321063,
+          0.827433628318584
+        ],
+        "recall": [
+          0.9896202401649025,
+          0.31968721251149956,
+          0.44683393070489846
+        ],
+        "thermal_rise_recall": 0.9129373474369405,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.31968721251149956,
+        "binary": {
+          "precision": 0.4366477555489201,
+          "recall": 0.380024255024255,
+          "f1": 0.4063730257977861
+        },
+        "false_alarms_per_normal_hour": 12.240047534165182,
+        "normal_alarm_fraction": 0.010379759835097526,
+        "event_recall": 0.36705882352941177
+      },
+      "test": {
+        "macro_f1": 0.6074153020813526,
+        "accuracy": 0.9759648787328298,
+        "balanced_accuracy": 0.5670802560791183,
+        "confusion": [
+          [
+            608173,
+            6220,
+            448
+          ],
+          [
+            5569,
+            1812,
+            32
+          ],
+          [
+            2792,
+            22,
+            2472
+          ]
+        ],
+        "precision": [
+          0.9864387041103978,
+          0.22498137571393095,
+          0.8373983739837398
+        ],
+        "recall": [
+          0.989154919727214,
+          0.2444354512343181,
+          0.4676503972758229
+        ],
+        "thermal_rise_recall": 0.9237668161434978,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.2444354512343181,
+        "binary": {
+          "precision": 0.3941486461929856,
+          "recall": 0.3416017009213324,
+          "f1": 0.3659987344442101
+        },
+        "false_alarms_per_normal_hour": 11.7923170380635,
+        "normal_alarm_fraction": 0.010845080272785973,
+        "event_recall": 0.29351184346035014,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 2014,
+        "detected_events": 570,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 3
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 58
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 509
+          }
+        }
+      }
+    },
+    {
+      "id": "hierarchical_F4",
+      "model": "Hierarchical Histogram Gradient Boosting",
+      "features": "F4",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.65,
+        "thermal": 0.76,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 24.878279500000644,
+      "batch_us": 100.18614526558032,
+      "size_bytes": 912490,
+      "validation": {
+        "id": "hierarchical_F4",
+        "policy": {
+          "throttle": 0.65,
+          "thermal": 0.76,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.6175619926736184,
+        "accuracy": 0.9694380392072351,
+        "balanced_accuracy": 0.6147624135803491,
+        "confusion": [
+          [
+            534870,
+            10022,
+            400
+          ],
+          [
+            3842,
+            2661,
+            19
+          ],
+          [
+            2686,
+            49,
+            2287
+          ]
+        ],
+        "precision": [
+          0.9879423270865426,
+          0.2090009425070688,
+          0.8451589061345159
+        ],
+        "recall": [
+          0.9808873044167162,
+          0.4080036798528059,
+          0.45539625647152526
+        ],
+        "thermal_rise_recall": 0.9304312449145646,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.4080036798528059,
+        "binary": {
+          "precision": 0.3249125534395647,
+          "recall": 0.43451143451143454,
+          "f1": 0.3718034245052257
+        },
+        "false_alarms_per_normal_hour": 33.31352743117449,
+        "normal_alarm_fraction": 0.01911269558328382,
+        "event_recall": 0.558235294117647
+      },
+      "test": {
+        "macro_f1": 0.6099277381790369,
+        "accuracy": 0.9679749498039966,
+        "balanced_accuracy": 0.602697741006536,
+        "confusion": [
+          [
+            602327,
+            12068,
+            446
+          ],
+          [
+            4822,
+            2568,
+            23
+          ],
+          [
+            2685,
+            53,
+            2548
+          ]
+        ],
+        "precision": [
+          0.9876900927137549,
+          0.17482469875416978,
+          0.8445475638051044
+        ],
+        "recall": [
+          0.9796467704658602,
+          0.3464184540671793,
+          0.4820279984865683
+        ],
+        "thermal_rise_recall": 0.9484304932735426,
+        "thermal_drop_recall": 0.0038314176245210726,
+        "throttle_recall": 0.3464184540671793,
+        "binary": {
+          "precision": 0.29323393200045184,
+          "recall": 0.40885109063705805,
+          "f1": 0.3415227758592337
+        },
+        "false_alarms_per_normal_hour": 36.20838558261404,
+        "normal_alarm_fraction": 0.02035322953413972,
+        "event_recall": 0.5066941297631308,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 6184,
+        "detected_events": 984,
+        "total_events": 1942,
+        "delay_median_s": 1.0,
+        "delay_p90_s": 3.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 15
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 910
+          }
+        }
+      }
+    },
+    {
+      "id": "noise_extra_F4",
+      "model": "Noise-augmented Extra Trees",
+      "features": "F4",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.3,
+        "thermal": 0.48,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 162.1770767000271,
+      "batch_us": 4.68041527232643,
+      "size_bytes": 11070470,
+      "validation": {
+        "id": "noise_extra_F4",
+        "policy": {
+          "throttle": 0.3,
+          "thermal": 0.48,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.5605922523252641,
+        "accuracy": 0.9282804991056612,
+        "balanced_accuracy": 0.6136965996888792,
+        "confusion": [
+          [
+            511712,
+            32999,
+            581
+          ],
+          [
+            3617,
+            2847,
+            58
+          ],
+          [
+            2585,
+            96,
+            2341
+          ]
+        ],
+        "precision": [
+          0.9880250389060732,
+          0.07921095097657337,
+          0.7855704697986577
+        ],
+        "recall": [
+          0.9384183153246334,
+          0.4365225390984361,
+          0.4661489446435683
+        ],
+        "thermal_rise_recall": 0.95240032546786,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.4365225390984361,
+        "binary": {
+          "precision": 0.13724885668773446,
+          "recall": 0.4627512127512127,
+          "f1": 0.21170689176871557
+        },
+        "false_alarms_per_normal_hour": 49.204462929953124,
+        "normal_alarm_fraction": 0.061581684675366594,
+        "event_recall": 0.4976470588235294
+      },
+      "test": {
+        "macro_f1": 0.5446971362820417,
+        "accuracy": 0.8939621378716894,
+        "balanced_accuracy": 0.5998031943355516,
+        "confusion": [
+          [
+            555383,
+            58857,
+            601
+          ],
+          [
+            4311,
+            3057,
+            45
+          ],
+          [
+            2642,
+            87,
+            2557
+          ]
+        ],
+        "precision": [
+          0.9876355061742446,
+          0.049305656360381284,
+          0.7983140805494848
+        ],
+        "recall": [
+          0.9032953235064025,
+          0.41238365034399027,
+          0.4837306091562618
+        ],
+        "thermal_rise_recall": 0.9555306427503737,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.41238365034399027,
+        "binary": {
+          "precision": 0.0881234280105515,
+          "recall": 0.4524765729585007,
+          "f1": 0.14751678369254073
+        },
+        "false_alarms_per_normal_hour": 75.08087456757113,
+        "normal_alarm_fraction": 0.09670467649359753,
+        "event_recall": 0.4840370751802266,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 12823,
+        "detected_events": 940,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 15
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 866
+          }
+        }
+      }
+    },
+    {
+      "id": "drop_blend_F4",
+      "model": "Histogram Gradient Boosting with fall specialist",
+      "features": "F4",
+      "stage": "V2",
+      "policy": {
+        "throttle": 0.78,
+        "thermal": 0.88,
+        "gate": 0.0,
+        "thermal_confirm": 1,
+        "hold": 0,
+        "release_fraction": 0.8,
+        "argmax": false
+      },
+      "fit_s": 9.096339100040495,
+      "batch_us": 70.17183892657751,
+      "size_bytes": 696752,
+      "validation": {
+        "id": "drop_blend_F4",
+        "policy": {
+          "throttle": 0.78,
+          "thermal": 0.88,
+          "gate": 0.0,
+          "thermal_confirm": 1,
+          "hold": 0,
+          "release_fraction": 0.8,
+          "argmax": false
+        },
+        "macro_f1": 0.6211512652674446,
+        "accuracy": 0.9768064564791069,
+        "balanced_accuracy": 0.5810121956912219,
+        "confusion": [
+          [
+            539636,
+            5343,
+            313
+          ],
+          [
+            4335,
+            2180,
+            7
+          ],
+          [
+            2894,
+            23,
+            2105
+          ]
+        ],
+        "precision": [
+          0.9867810154242821,
+          0.2888947786906971,
+          0.8680412371134021
+        ],
+        "recall": [
+          0.9896275756842206,
+          0.3342532965348053,
+          0.4191557148546396
+        ],
+        "thermal_rise_recall": 0.8563873067534581,
+        "thermal_drop_recall": 0.0,
+        "throttle_recall": 0.3342532965348053,
+        "binary": {
+          "precision": 0.43275498946946145,
+          "recall": 0.3737872487872488,
+          "f1": 0.401115500813386
+        },
+        "false_alarms_per_normal_hour": 20.54532250610682,
+        "normal_alarm_fraction": 0.010372424315779435,
+        "event_recall": 0.47352941176470587
+      },
+      "test": {
+        "macro_f1": 0.6132840973885202,
+        "accuracy": 0.9761481339834911,
+        "balanced_accuracy": 0.5719393069690658,
+        "confusion": [
+          [
+            608134,
+            6361,
+            346
+          ],
+          [
+            5328,
+            2079,
+            6
+          ],
+          [
+            2911,
+            16,
+            2359
+          ]
+        ],
+        "precision": [
+          0.9866330939220245,
+          0.2458609271523179,
+          0.8701586130579122
+        ],
+        "recall": [
+          0.9890914886938249,
+          0.2804532577903683,
+          0.4462731744230042
+        ],
+        "thermal_rise_recall": 0.8811659192825112,
+        "thermal_drop_recall": 0.0003831417624521073,
+        "throttle_recall": 0.2804532577903683,
+        "binary": {
+          "precision": 0.3993910629533447,
+          "recall": 0.3512087565950075,
+          "f1": 0.3737534568004693
+        },
+        "false_alarms_per_normal_hour": 21.69926859139192,
+        "normal_alarm_fraction": 0.010908511306175093,
+        "event_recall": 0.4145211122554068,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 3706,
+        "detected_events": 805,
+        "total_events": 1942,
+        "delay_median_s": 1.0,
+        "delay_p90_s": 3.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 4
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 57
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 744
+          }
+        }
+      }
+    },
+    {
+      "id": "logistic_regression_F1",
+      "model": "Logistic Regression",
+      "features": "F1",
+      "stage": "V1",
+      "fit_s": 0.48966329998802394,
+      "batch_us": 0.2731961309509415,
+      "size_bytes": 1146,
+      "validation": {
+        "macro_f1": 0.1923795045582671
+      },
+      "test": {
+        "macro_f1": 0.1852284350667727,
+        "accuracy": 0.34854829970997864,
+        "balanced_accuracy": 0.3465696221376884,
+        "confusion": [
+          [
+            214628,
+            124852,
+            275361
+          ],
+          [
+            2523,
+            1566,
+            3324
+          ],
+          [
+            1946,
+            806,
+            2534
+          ]
+        ],
+        "precision": [
+          0.9796026417522833,
+          0.01230899830220713,
+          0.009010770964977472
+        ],
+        "recall": [
+          0.3490788675446172,
+          0.21125050586806962,
+          0.47937949300037835
+        ],
+        "thermal_rise_recall": 0.49551569506726456,
+        "thermal_drop_recall": 0.46283524904214557,
+        "throttle_recall": 0.21125050586806962,
+        "binary": {
+          "precision": 0.020149690409677727,
+          "recall": 0.648082526183164,
+          "f1": 0.03908420437762085
+        },
+        "false_alarms_per_normal_hour": 10.673979126310705,
+        "normal_alarm_fraction": 0.6509211324553827,
+        "event_recall": 0.6668383110195675,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 1823,
+        "detected_events": 1295,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 0.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 42
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 42
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 1211
+          }
+        }
+      }
+    },
+    {
+      "id": "logistic_regression_F2",
+      "model": "Logistic Regression",
+      "features": "F2",
+      "stage": "V1",
+      "fit_s": 8.499683599977288,
+      "batch_us": 0.6904288172745549,
+      "size_bytes": 3214,
+      "validation": {
+        "macro_f1": 0.28101704339967243
+      },
+      "test": {
+        "macro_f1": 0.30547872277271515,
+        "accuracy": 0.7250709118143863,
+        "balanced_accuracy": 0.4378060817250851,
+        "confusion": [
+          [
+            451584,
+            78445,
+            84812
+          ],
+          [
+            5062,
+            1278,
+            1073
+          ],
+          [
+            1817,
+            1320,
+            2149
+          ]
+        ],
+        "precision": [
+          0.9849955176317391,
+          0.015769406364522537,
+          0.024411023013835565
+        ],
+        "recall": [
+          0.7344728149228825,
+          0.17239983812221774,
+          0.4065455921301551
+        ],
+        "thermal_rise_recall": 0.6610612855007474,
+        "thermal_drop_recall": 0.14559386973180077,
+        "throttle_recall": 0.17239983812221774,
+        "binary": {
+          "precision": 0.03442218634113451,
+          "recall": 0.4583038034490905,
+          "f1": 0.0640348560866121
+        },
+        "false_alarms_per_normal_hour": 55.36065421791976,
+        "normal_alarm_fraction": 0.2655271850771175,
+        "event_recall": 0.3861997940267765,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 9455,
+        "detected_events": 750,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 35
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 656
+          }
+        }
+      }
+    },
+    {
+      "id": "logistic_regression_F3",
+      "model": "Logistic Regression",
+      "features": "F3",
+      "stage": "V1",
+      "fit_s": 16.591482100018766,
+      "batch_us": 1.1396812952188022,
+      "size_bytes": 4904,
+      "validation": {
+        "macro_f1": 0.40132750819977847
+      },
+      "test": {
+        "macro_f1": 0.41471959762401206,
+        "accuracy": 0.9134413742550276,
+        "balanced_accuracy": 0.49786080740288363,
+        "confusion": [
+          [
+            569719,
+            36444,
+            8678
+          ],
+          [
+            4993,
+            1760,
+            660
+          ],
+          [
+            2474,
+            1070,
+            1742
+          ]
+        ],
+        "precision": [
+          0.9870630957784838,
+          0.044813362529918015,
+          0.1572202166064982
+        ],
+        "recall": [
+          0.9266119208055416,
+          0.2374207473357615,
+          0.3295497540673477
+        ],
+        "thermal_rise_recall": 0.6356502242152466,
+        "thermal_drop_recall": 0.015708812260536397,
+        "throttle_recall": 0.2374207473357615,
+        "binary": {
+          "precision": 0.10390435715136831,
+          "recall": 0.41200094495629574,
+          "f1": 0.16595562463324504
+        },
+        "false_alarms_per_normal_hour": 75.84790214055342,
+        "normal_alarm_fraction": 0.0733880791944584,
+        "event_recall": 0.41040164778578786,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 12954,
+        "detected_events": 797,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 30
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 708
+          }
+        }
+      }
+    },
+    {
+      "id": "random_forest_F1",
+      "model": "Random Forest",
+      "features": "F1",
+      "stage": "V1",
+      "fit_s": 7.733656399999745,
+      "batch_us": 4.115032189215104,
+      "size_bytes": 5501417,
+      "validation": {
+        "macro_f1": 0.2807429264725219
+      },
+      "test": {
+        "macro_f1": 0.285292083415369,
+        "accuracy": 0.6787758549255825,
+        "balanced_accuracy": 0.35992798194115366,
+        "confusion": [
+          [
+            423533,
+            102747,
+            88561
+          ],
+          [
+            4995,
+            1253,
+            1165
+          ],
+          [
+            3546,
+            567,
+            1173
+          ]
+        ],
+        "precision": [
+          0.9802325527571666,
+          0.011982747903258198,
+          0.012904432391995511
+        ],
+        "recall": [
+          0.6888496375485694,
+          0.16902738432483475,
+          0.22190692395005676
+        ],
+        "thermal_rise_recall": 0.257847533632287,
+        "thermal_drop_recall": 0.1850574712643678,
+        "throttle_recall": 0.16902738432483475,
+        "binary": {
+          "precision": 0.021272241719787584,
+          "recall": 0.32742735648476257,
+          "f1": 0.03994907885571542
+        },
+        "false_alarms_per_normal_hour": 139.7336872459709,
+        "normal_alarm_fraction": 0.3111503624514305,
+        "event_recall": 0.4428424304840371,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 23865,
+        "detected_events": 860,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 43
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 47
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 770
+          }
+        }
+      }
+    },
+    {
+      "id": "random_forest_F2",
+      "model": "Random Forest",
+      "features": "F2",
+      "stage": "V1",
+      "fit_s": 25.85852809995413,
+      "batch_us": 2.817288778463788,
+      "size_bytes": 4587241,
+      "validation": {
+        "macro_f1": 0.44150179421630104
+      },
+      "test": {
+        "macro_f1": 0.4555778699634037,
+        "accuracy": 0.8924387290053224,
+        "balanced_accuracy": 0.5936436022015866,
+        "confusion": [
+          [
+            554644,
+            52111,
+            8086
+          ],
+          [
+            4591,
+            2619,
+            203
+          ],
+          [
+            2301,
+            207,
+            2778
+          ]
+        ],
+        "precision": [
+          0.9877265215409163,
+          0.047672788830842604,
+          0.25101653564651666
+        ],
+        "recall": [
+          0.9020933867455163,
+          0.35329825981384055,
+          0.5255391600454029
+        ],
+        "thermal_rise_recall": 0.9267563527653214,
+        "thermal_drop_recall": 0.11417624521072797,
+        "throttle_recall": 0.35329825981384055,
+        "binary": {
+          "precision": 0.08797951639294588,
+          "recall": 0.4572801007953382,
+          "f1": 0.14756743707355502
+        },
+        "false_alarms_per_normal_hour": 135.88683903643383,
+        "normal_alarm_fraction": 0.09790661325448367,
+        "event_recall": 0.5319258496395468,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 23208,
+        "detected_events": 1033,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 37
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 937
+          }
+        }
+      }
+    },
+    {
+      "id": "random_forest_F3",
+      "model": "Random Forest",
+      "features": "F3",
+      "stage": "V1",
+      "fit_s": 45.26216340000974,
+      "batch_us": 2.813480096883952,
+      "size_bytes": 4072391,
+      "validation": {
+        "macro_f1": 0.48573897943208033
+      },
+      "test": {
+        "macro_f1": 0.48605467922397594,
+        "accuracy": 0.9077317780539886,
+        "balanced_accuracy": 0.6235673272983767,
+        "confusion": [
+          [
+            563711,
+            45028,
+            6102
+          ],
+          [
+            4203,
+            3084,
+            126
+          ],
+          [
+            2261,
+            182,
+            2843
+          ]
+        ],
+        "precision": [
+          0.988663129740869,
+          0.06385886445521183,
+          0.3134163818763091
+        ],
+        "recall": [
+          0.9168402887901099,
+          0.4160259004451639,
+          0.5378357926598563
+        ],
+        "thermal_rise_recall": 0.9730941704035875,
+        "thermal_drop_recall": 0.09157088122605364,
+        "throttle_recall": 0.4160259004451639,
+        "binary": {
+          "precision": 0.10868996775037043,
+          "recall": 0.490983542011182,
+          "f1": 0.17798013245033112
+        },
+        "false_alarms_per_normal_hour": 81.37518480387612,
+        "normal_alarm_fraction": 0.08315971120989003,
+        "event_recall": 0.5072090628218332,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 13898,
+        "detected_events": 985,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 35
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 891
+          }
+        }
+      }
+    },
+    {
+      "id": "histogram_gradient_boosting_F1",
+      "model": "Histogram Gradient Boosting",
+      "features": "F1",
+      "stage": "V1",
+      "fit_s": 2.0964231999823824,
+      "batch_us": 19.45610973008158,
+      "size_bytes": 350864,
+      "validation": {
+        "macro_f1": 0.23612780817056936
+      },
+      "test": {
+        "macro_f1": 0.23357647962694128,
+        "accuracy": 0.48949230327947224,
+        "balanced_accuracy": 0.3568036864277044,
+        "confusion": [
+          [
+            303532,
+            176628,
+            134681
+          ],
+          [
+            3513,
+            2075,
+            1825
+          ],
+          [
+            2557,
+            1160,
+            1569
+          ]
+        ],
+        "precision": [
+          0.9803941835001065,
+          0.011536558380545193,
+          0.011363389462248777
+        ],
+        "recall": [
+          0.493675600683754,
+          0.279913665182787,
+          0.29682179341657206
+        ],
+        "thermal_rise_recall": 0.34118086696562033,
+        "thermal_drop_recall": 0.25134099616858235,
+        "throttle_recall": 0.279913665182787,
+        "binary": {
+          "precision": 0.020849977039548592,
+          "recall": 0.5220096070556737,
+          "f1": 0.04009835559843575
+        },
+        "false_alarms_per_normal_hour": 134.92659077712776,
+        "normal_alarm_fraction": 0.506324399316246,
+        "event_recall": 0.6333676622039135,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 23044,
+        "detected_events": 1230,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 1.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 53
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 55
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 1122
+          }
+        }
+      }
+    },
+    {
+      "id": "histogram_gradient_boosting_F2",
+      "model": "Histogram Gradient Boosting",
+      "features": "F2",
+      "stage": "V1",
+      "fit_s": 9.499564500001725,
+      "batch_us": 42.68422347578612,
+      "size_bytes": 393857,
+      "validation": {
+        "macro_f1": 0.39838522280854366
+      },
+      "test": {
+        "macro_f1": 0.39527563023916507,
+        "accuracy": 0.8302323357873602,
+        "balanced_accuracy": 0.6280196032340059,
+        "confusion": [
+          [
+            514358,
+            80430,
+            20053
+          ],
+          [
+            3161,
+            3865,
+            387
+          ],
+          [
+            2181,
+            324,
+            2781
+          ]
+        ],
+        "precision": [
+          0.989720992880508,
+          0.04567532114536924,
+          0.11976228413935662
+        ],
+        "recall": [
+          0.8365707556913088,
+          0.5213813570754081,
+          0.5261066969353008
+        ],
+        "thermal_rise_recall": 0.9260089686098655,
+        "thermal_drop_recall": 0.11609195402298851,
+        "throttle_recall": 0.5213813570754081,
+        "binary": {
+          "precision": 0.06822143916913946,
+          "recall": 0.5793369556658005,
+          "f1": 0.12206837621018923
+        },
+        "false_alarms_per_normal_hour": 279.95920896622056,
+        "normal_alarm_fraction": 0.16342924430869119,
+        "event_recall": 0.8398558187435633,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 47814,
+        "detected_events": 1631,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 52
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 1520
+          }
+        }
+      }
+    },
+    {
+      "id": "histogram_gradient_boosting_F3",
+      "model": "Histogram Gradient Boosting",
+      "features": "F3",
+      "stage": "V1",
+      "fit_s": 15.580052400007844,
+      "batch_us": 50.19253704947155,
+      "size_bytes": 438783,
+      "validation": {
+        "macro_f1": 0.4265849775281721
+      },
+      "test": {
+        "macro_f1": 0.41580609544517316,
+        "accuracy": 0.8406858526946489,
+        "balanced_accuracy": 0.6573382958194016,
+        "confusion": [
+          [
+            520367,
+            78941,
+            15533
+          ],
+          [
+            2891,
+            4345,
+            177
+          ],
+          [
+            2147,
+            287,
+            2852
+          ]
+        ],
+        "precision": [
+          0.9904112065930092,
+          0.051990475392770394,
+          0.15364723628919297
+        ],
+        "recall": [
+          0.846344014143494,
+          0.5861324699851612,
+          0.5395384033295497
+        ],
+        "thermal_rise_recall": 0.9708520179372198,
+        "thermal_drop_recall": 0.09731800766283524,
+        "throttle_recall": 0.5861324699851612,
+        "binary": {
+          "precision": 0.07500856709257356,
+          "recall": 0.6032758484920072,
+          "f1": 0.13342738213421113
+        },
+        "false_alarms_per_normal_hour": 241.3853337692184,
+        "normal_alarm_fraction": 0.153655985856506,
+        "event_recall": 0.8341915550978373,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 41226,
+        "detected_events": 1620,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 52
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 1509
+          }
+        }
+      }
+    },
+    {
+      "id": "CUSUM",
+      "model": "CUSUM",
+      "features": "RPM/fuel rate + 1s thermal residuals",
+      "stage": "V1 baseline",
+      "fit_s": null,
+      "batch_us": null,
+      "size_bytes": null,
+      "validation": {
+        "binary": {
+          "f1": 0.07496721848877233
+        }
+      },
+      "test": {
+        "macro_f1": null,
+        "accuracy": null,
+        "balanced_accuracy": null,
+        "confusion": null,
+        "precision": [
+          0.9830148887393337,
+          0.013534211479016402,
+          0.0
+        ],
+        "recall": null,
+        "thermal_rise_recall": null,
+        "thermal_drop_recall": null,
+        "throttle_recall": null,
+        "binary": {
+          "precision": 0.045392519981063244,
+          "recall": 0.2567131270178754,
+          "f1": 0.07714424317001313
+        },
+        "false_alarms_per_normal_hour": 20.70974447052165,
+        "normal_alarm_fraction": 0.1115052509510589,
+        "event_recall": 0.20854788877445932,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 3537,
+        "detected_events": 405,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 17
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 329
+          }
+        }
+      }
+    },
+    {
+      "id": "Threshold",
+      "model": "Threshold",
+      "features": "RPM/fuel rate + 1s thermal residuals",
+      "stage": "V1 baseline",
+      "fit_s": null,
+      "batch_us": null,
+      "size_bytes": null,
+      "validation": {
+        "binary": {
+          "f1": 0.19600106638229806
+        }
+      },
+      "test": {
+        "macro_f1": null,
+        "accuracy": null,
+        "balanced_accuracy": null,
+        "confusion": null,
+        "precision": [
+          0.9824604731120312,
+          0.045109034267912775,
+          0.0
+        ],
+        "recall": null,
+        "thermal_rise_recall": null,
+        "thermal_drop_recall": null,
+        "throttle_recall": null,
+        "binary": {
+          "precision": 0.22841121495327102,
+          "recall": 0.14434207417906922,
+          "f1": 0.17689635205558774
+        },
+        "false_alarms_per_normal_hour": 22.050578930162434,
+        "normal_alarm_fraction": 0.010070896378087994,
+        "event_recall": 0.15705458290422245,
+        "normal_hours": 170.78916666666666,
+        "false_starts": 3766,
+        "detected_events": 305,
+        "total_events": 1942,
+        "delay_median_s": 0.0,
+        "delay_p90_s": 2.0,
+        "event_families": {
+          "thermal_drop": {
+            "events": 59,
+            "detected": 10
+          },
+          "thermal_rise": {
+            "events": 59,
+            "detected": 59
+          },
+          "throttle": {
+            "events": 1824,
+            "detected": 236
+          }
+        }
+      }
+    }
+  ],
+  "paired_flight_bootstrap_95": {
+    "validation": {
+      "macro_f1": {
+        "v1": [
+          0.462171876111936,
+          0.5155147111395971
+        ],
+        "final": [
+          0.6116698329545801,
+          0.638887916493216
+        ],
+        "delta": [
+          0.1172693314984557,
+          0.16121155398792228
+        ]
+      },
+      "binary_f1": {
+        "v1": [
+          0.15556519269977942,
+          0.24945577339791905
+        ],
+        "final": [
+          0.3745837323833428,
+          0.4348302122141264
+        ],
+        "delta": [
+          0.17340985688944424,
+          0.23421366052489956
+        ]
+      },
+      "false_alarms_per_normal_hour": {
+        "v1": [
+          49.71949197679492,
+          95.27398706765595
+        ],
+        "final": [
+          18.37487583009121,
+          27.415840994710894
+        ],
+        "delta": [
+          -69.91837378263668,
+          -29.604113660294416
+        ]
+      },
+      "event_recall": {
+        "v1": [
+          0.5199123330869728,
+          0.5836248661498687
+        ],
+        "final": [
+          0.4664778239187832,
+          0.5395151406790956
+        ],
+        "delta": [
+          -0.0976870030507704,
+          -0.006340425202332047
+        ]
+      },
+      "normal_alarm_fraction": {
+        "v1": [
+          0.05110413463449701,
+          0.10576483920030075
+        ],
+        "final": [
+          0.009616549483288446,
+          0.013583623352075752
+        ],
+        "delta": [
+          -0.09287561137210161,
+          -0.04093600500679481
+        ]
+      }
+    },
+    "reused_test_exploratory": {
+      "macro_f1": {
+        "v1": [
+          0.4642447084767356,
+          0.5140178755689963
+        ],
+        "final": [
+          0.5975483168701557,
+          0.6317223291185408
+        ],
+        "delta": [
+          0.10847977215110532,
+          0.14544226775547656
+        ]
+      },
+      "binary_f1": {
+        "v1": [
+          0.14033344944422,
+          0.2287683956524939
+        ],
+        "final": [
+          0.34431408373902256,
+          0.408785920423623
+        ],
+        "delta": [
+          0.16450596934486572,
+          0.22384829287437355
+        ]
+      },
+      "false_alarms_per_normal_hour": {
+        "v1": [
+          58.47016443833697,
+          109.13591562539764
+        ],
+        "final": [
+          20.52931511762815,
+          28.645424000251563
+        ],
+        "delta": [
+          -83.22557850847909,
+          -35.78205039773726
+        ]
+      },
+      "event_recall": {
+        "v1": [
+          0.47816159740031555,
+          0.5405014654037428
+        ],
+        "final": [
+          0.39861989638674455,
+          0.5016467581800444
+        ],
+        "delta": [
+          -0.11003581952776023,
+          -0.011914662130083954
+        ]
+      },
+      "normal_alarm_fraction": {
+        "v1": [
+          0.058120323770537816,
+          0.11395280347865643
+        ],
+        "final": [
+          0.010772392344062747,
+          0.013827089762853031
+        ],
+        "delta": [
+          -0.10126277434645088,
+          -0.046293408576480274
+        ]
+      }
+    }
+  },
+  "replay": {
+    "flight": "CAFUC2/abnormal_data/engine_power_loss/clean_data_C172R/cleaned_5.csv",
+    "rows": 7003,
+    "classified_rows": 6973,
+    "end_to_end_ms_per_sample": 5.566464315291109,
+    "probability_max_absolute_error": 0.0,
+    "batch_stream_class_match": true
+  },
+  "perturbations": {
+    "source_groups": [
+      "C172R/cleaned_0006_filled",
+      "SR20/cleaned_0024_filled",
+      "SR20G6/cleaned_0013_filled",
+      "C172S/cleaned_0018_filled"
+    ],
+    "rows": 156444,
+    "noise_sd": {
+      "lower_noise": [
+        2.0,
+        0.02,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "V1_noise": [
+        20.0,
+        0.1,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "block_seconds": 60,
+    "models": {
+      "v1": {
+        "clean": {
+          "scores": {
+            "macro_f1": 0.49083523285363634,
+            "accuracy": 0.916724195239191,
+            "balanced_accuracy": 0.6258095291077996,
+            "confusion": [
+              [
+                141810,
+                9583,
+                1667
+              ],
+              [
+                961,
+                851,
+                19
+              ],
+              [
+                739,
+                59,
+                755
+              ]
+            ],
+            "precision": [
+              0.9881541356003066,
+              0.08110168683884494,
+              0.3092994674313806
+            ],
+            "recall": [
+              0.926499411995296,
+              0.4647733478973239,
+              0.4861558274307791
+            ],
+            "thermal_rise_recall": 0.9712328767123287,
+            "thermal_drop_recall": 0.05589307411907655,
+            "throttle_recall": 0.4647733478973239,
+            "binary": {
+              "precision": 0.13019947425390443,
+              "recall": 0.49763593380614657,
+              "f1": 0.20639784287290108
+            },
+            "false_alarms_per_normal_hour": 70.91336730693845,
+            "normal_alarm_fraction": 0.07350058800470403,
+            "event_recall": 0.549792531120332,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 3015,
+            "detected_events": 265,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 1.5999999999999943,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 10
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 238
+              }
+            }
+          },
+          "permuted_blocks": 0
+        },
+        "lower_noise": {
+          "scores": {
+            "macro_f1": 0.23313804873898256,
+            "accuracy": 0.09919204315921352,
+            "balanced_accuracy": 0.4920616055407266,
+            "confusion": [
+              [
+                13096,
+                139548,
+                416
+              ],
+              [
+                86,
+                1728,
+                17
+              ],
+              [
+                71,
+                788,
+                694
+              ]
+            ],
+            "precision": [
+              0.988153625594205,
+              0.012163531929271314,
+              0.6157941437444543
+            ],
+            "recall": [
+              0.08556121782307592,
+              0.9437465865647188,
+              0.4468770122343851
+            ],
+            "thermal_rise_recall": 0.9493150684931507,
+            "thermal_drop_recall": 0.001215066828675577,
+            "throttle_recall": 0.9437465865647188,
+            "binary": {
+              "precision": 0.022536332590735453,
+              "recall": 0.9536052009456265,
+              "f1": 0.04403206549548013
+            },
+            "false_alarms_per_normal_hour": 80.76832614660917,
+            "normal_alarm_fraction": 0.9144387821769241,
+            "event_recall": 0.9771784232365145,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 3434,
+            "detected_events": 471,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 0.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 17
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 437
+              }
+            }
+          },
+          "permuted_blocks": 0
+        },
+        "V1_noise": {
+          "scores": {
+            "macro_f1": 0.0162220690930071,
+            "accuracy": 0.012496484365012401,
+            "balanced_accuracy": 0.3870662973732555,
+            "confusion": [
+              [
+                19,
+                75947,
+                77094
+              ],
+              [
+                0,
+                875,
+                956
+              ],
+              [
+                0,
+                492,
+                1061
+              ]
+            ],
+            "precision": [
+              1.0,
+              0.01131748454354968,
+              0.013411535690359116
+            ],
+            "recall": [
+              0.0001241343264079446,
+              0.4778809393773894,
+              0.683193818415969
+            ],
+            "thermal_rise_recall": 0.9657534246575342,
+            "thermal_drop_recall": 0.43256379100850545,
+            "throttle_recall": 0.4778809393773894,
+            "binary": {
+              "precision": 0.021633370624900113,
+              "recall": 1.0,
+              "f1": 0.04235055597619659
+            },
+            "false_alarms_per_normal_hour": 0.6350450803606429,
+            "normal_alarm_fraction": 0.9998758656735921,
+            "event_recall": 1.0,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 27,
+            "detected_events": 482,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 0.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 17
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 448
+              }
+            }
+          },
+          "permuted_blocks": 0
+        },
+        "permute_RPM": {
+          "scores": {
+            "macro_f1": 0.4907203759175429,
+            "accuracy": 0.9095011633555777,
+            "balanced_accuracy": 0.6198815326132492,
+            "confusion": [
+              [
+                140700,
+                10886,
+                1474
+              ],
+              [
+                978,
+                827,
+                26
+              ],
+              [
+                732,
+                62,
+                759
+              ]
+            ],
+            "precision": [
+              0.9879924162629029,
+              0.07023354564755839,
+              0.33598937583001326
+            ],
+            "recall": [
+              0.9192473539788318,
+              0.4516657564172583,
+              0.48873148744365746
+            ],
+            "thermal_rise_recall": 0.9712328767123287,
+            "thermal_drop_recall": 0.060753341433778855,
+            "throttle_recall": 0.4516657564172583,
+            "binary": {
+              "precision": 0.11928174433518597,
+              "recall": 0.4946808510638298,
+              "f1": 0.1922149500516707
+            },
+            "false_alarms_per_normal_hour": 79.07487259898079,
+            "normal_alarm_fraction": 0.08075264602116818,
+            "event_recall": 0.5477178423236515,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 3362,
+            "detected_events": 264,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 2.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 11
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 236
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        },
+        "permute_fuel": {
+          "scores": {
+            "macro_f1": 0.4733091504235509,
+            "accuracy": 0.8980338012323899,
+            "balanced_accuracy": 0.6219911824130687,
+            "confusion": [
+              [
+                138874,
+                12273,
+                1913
+              ],
+              [
+                960,
+                851,
+                20
+              ],
+              [
+                713,
+                73,
+                767
+              ]
+            ],
+            "precision": [
+              0.9880965086412374,
+              0.06448435250435705,
+              0.2840740740740741
+            ],
+            "recall": [
+              0.9073173918724683,
+              0.4647733478973239,
+              0.49388280746941404
+            ],
+            "thermal_rise_recall": 0.9671232876712329,
+            "thermal_drop_recall": 0.07411907654921021,
+            "throttle_recall": 0.4647733478973239,
+            "binary": {
+              "precision": 0.10763037051015915,
+              "recall": 0.5056146572104019,
+              "f1": 0.17748042113998236
+            },
+            "false_alarms_per_normal_hour": 92.15209721677773,
+            "normal_alarm_fraction": 0.0926826081275317,
+            "event_recall": 0.5622406639004149,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 3918,
+            "detected_events": 271,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 2.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 13
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 241
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        },
+        "permute_CHT": {
+          "scores": {
+            "macro_f1": 0.3169843280810129,
+            "accuracy": 0.82205773311856,
+            "balanced_accuracy": 0.35082353804666067,
+            "confusion": [
+              [
+                128227,
+                17989,
+                6844
+              ],
+              [
+                1449,
+                300,
+                82
+              ],
+              [
+                1281,
+                193,
+                79
+              ]
+            ],
+            "precision": [
+              0.979153462586956,
+              0.01623200952277892,
+              0.011277658815132048
+            ],
+            "recall": [
+              0.8377564353848164,
+              0.1638448935008192,
+              0.050869285254346426
+            ],
+            "thermal_rise_recall": 0.0821917808219178,
+            "thermal_drop_recall": 0.023086269744835967,
+            "throttle_recall": 0.1638448935008192,
+            "binary": {
+              "precision": 0.025660140463765843,
+              "recall": 0.19326241134751773,
+              "f1": 0.04530497731287451
+            },
+            "false_alarms_per_normal_hour": 132.3480987847903,
+            "normal_alarm_fraction": 0.16224356461518358,
+            "event_recall": 0.35269709543568467,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 5627,
+            "detected_events": 170,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 11.199999999999989,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 16
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 14
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 140
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        },
+        "permute_RPM_and_fuel": {
+          "scores": {
+            "macro_f1": 0.4519396353196689,
+            "accuracy": 0.889781647106952,
+            "balanced_accuracy": 0.6156799724385569,
+            "confusion": [
+              [
+                137603,
+                12816,
+                2641
+              ],
+              [
+                966,
+                828,
+                37
+              ],
+              [
+                704,
+                79,
+                770
+              ]
+            ],
+            "precision": [
+              0.9880091618619545,
+              0.06033666107993879,
+              0.22331786542923435
+            ],
+            "recall": [
+              0.8990134587743369,
+              0.4522119060622611,
+              0.49581455247907275
+            ],
+            "thermal_rise_recall": 0.9712328767123287,
+            "thermal_drop_recall": 0.07411907654921021,
+            "throttle_recall": 0.4522119060622611,
+            "binary": {
+              "precision": 0.0998194630481626,
+              "recall": 0.5065011820330969,
+              "f1": 0.1667720749209438
+            },
+            "false_alarms_per_normal_hour": 99.32575460603685,
+            "normal_alarm_fraction": 0.10098654122566314,
+            "event_recall": 0.5643153526970954,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 4223,
+            "detected_events": 272,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 2.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 13
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 242
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        }
+      },
+      "final": {
+        "clean": {
+          "scores": {
+            "macro_f1": 0.6156998496932874,
+            "accuracy": 0.9757165503311089,
+            "balanced_accuracy": 0.5782540775878421,
+            "confusion": [
+              [
+                151399,
+                1534,
+                127
+              ],
+              [
+                1246,
+                580,
+                5
+              ],
+              [
+                871,
+                16,
+                666
+              ]
+            ],
+            "precision": [
+              0.9862099064592615,
+              0.27230046948356806,
+              0.8345864661654135
+            ],
+            "recall": [
+              0.9891480465177055,
+              0.3167667941015838,
+              0.42884739214423695
+            ],
+            "thermal_rise_recall": 0.9123287671232877,
+            "thermal_drop_recall": 0.0,
+            "throttle_recall": 0.3167667941015838,
+            "binary": {
+              "precision": 0.4327185792349727,
+              "recall": 0.37440898345153667,
+              "f1": 0.4014575411913815
+            },
+            "false_alarms_per_normal_hour": 22.367698941591534,
+            "normal_alarm_fraction": 0.010851953482294525,
+            "event_recall": 0.48132780082987553,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 951,
+            "detected_events": 232,
+            "total_events": 482,
+            "delay_median_s": 1.0,
+            "delay_p90_s": 3.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 6
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 209
+              }
+            }
+          },
+          "permuted_blocks": 0
+        },
+        "lower_noise": {
+          "scores": {
+            "macro_f1": 0.4524761479291846,
+            "accuracy": 0.6429457185957914,
+            "balanced_accuracy": 0.5217879004689999,
+            "confusion": [
+              [
+                99015,
+                53929,
+                116
+              ],
+              [
+                881,
+                946,
+                4
+              ],
+              [
+                629,
+                300,
+                624
+              ]
+            ],
+            "precision": [
+              0.9849788609798558,
+              0.01714544630720435,
+              0.8387096774193549
+            ],
+            "recall": [
+              0.6469031752254017,
+              0.5166575641725832,
+              0.40180296200901483
+            ],
+            "thermal_rise_recall": 0.8547945205479452,
+            "thermal_drop_recall": 0.0,
+            "throttle_recall": 0.5166575641725832,
+            "binary": {
+              "precision": 0.03351275952717323,
+              "recall": 0.5537825059101655,
+              "f1": 0.06320084987268772
+            },
+            "false_alarms_per_normal_hour": 329.6354370834967,
+            "normal_alarm_fraction": 0.3530968247745982,
+            "event_recall": 0.7095435684647303,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 14015,
+            "detected_events": 342,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 2.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 15
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 310
+              }
+            }
+          },
+          "permuted_blocks": 0
+        },
+        "V1_noise": {
+          "scores": {
+            "macro_f1": 0.28262927076673294,
+            "accuracy": 0.6365728311728158,
+            "balanced_accuracy": 0.44055161807490856,
+            "confusion": [
+              [
+                98488,
+                19326,
+                35246
+              ],
+              [
+                1074,
+                308,
+                449
+              ],
+              [
+                666,
+                95,
+                792
+              ]
+            ],
+            "precision": [
+              0.9826395817536018,
+              0.01561153631709666,
+              0.021706361169731684
+            ],
+            "recall": [
+              0.6434600810139814,
+              0.16821409066084106,
+              0.5099806825499034
+            ],
+            "thermal_rise_recall": 0.873972602739726,
+            "thermal_drop_recall": 0.18712029161603888,
+            "throttle_recall": 0.16821409066084106,
+            "binary": {
+              "precision": 0.02924434324747403,
+              "recall": 0.4858156028368794,
+              "f1": 0.055167785234899326
+            },
+            "false_alarms_per_normal_hour": 568.1066248529988,
+            "normal_alarm_fraction": 0.35653991898601856,
+            "event_recall": 0.7489626556016598,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 24154,
+            "detected_events": 361,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 3.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 17
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 327
+              }
+            }
+          },
+          "permuted_blocks": 0
+        },
+        "permute_RPM": {
+          "scores": {
+            "macro_f1": 0.583980508325128,
+            "accuracy": 0.9693244867172918,
+            "balanced_accuracy": 0.5588411505395676,
+            "confusion": [
+              [
+                150495,
+                2430,
+                135
+              ],
+              [
+                1339,
+                483,
+                9
+              ],
+              [
+                878,
+                8,
+                667
+              ]
+            ],
+            "precision": [
+              0.9854824768191105,
+              0.16535433070866143,
+              0.8224414303329223
+            ],
+            "recall": [
+              0.9832418659349275,
+              0.263790278536319,
+              0.42949130714745654
+            ],
+            "thermal_rise_recall": 0.9136986301369863,
+            "thermal_drop_recall": 0.0,
+            "throttle_recall": 0.263790278536319,
+            "binary": {
+              "precision": 0.31270096463022506,
+              "recall": 0.3448581560283688,
+              "f1": 0.3279932546374368
+            },
+            "false_alarms_per_normal_hour": 27.94198353586829,
+            "normal_alarm_fraction": 0.01675813406507252,
+            "event_recall": 0.37344398340248963,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 1188,
+            "detected_events": 180,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 2.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 3
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 160
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        },
+        "permute_fuel": {
+          "scores": {
+            "macro_f1": 0.5911954915626741,
+            "accuracy": 0.9710823042110915,
+            "balanced_accuracy": 0.5626451533232809,
+            "confusion": [
+              [
+                150752,
+                2179,
+                129
+              ],
+              [
+                1327,
+                502,
+                2
+              ],
+              [
+                866,
+                21,
+                666
+              ]
+            ],
+            "precision": [
+              0.9856615123083461,
+              0.1857883049592894,
+              0.835633626097867
+            ],
+            "recall": [
+              0.984920946034235,
+              0.2741671217913708,
+              0.42884739214423695
+            ],
+            "thermal_rise_recall": 0.9123287671232877,
+            "thermal_drop_recall": 0.0,
+            "throttle_recall": 0.2741671217913708,
+            "binary": {
+              "precision": 0.34038296656187483,
+              "recall": 0.3519503546099291,
+              "f1": 0.3460700276042423
+            },
+            "false_alarms_per_normal_hour": 28.859270874166995,
+            "normal_alarm_fraction": 0.01507905396576506,
+            "event_recall": 0.37344398340248963,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 1227,
+            "detected_events": 180,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 2.0999999999999943,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 4
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 159
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        },
+        "permute_CHT": {
+          "scores": {
+            "macro_f1": 0.3415139036133828,
+            "accuracy": 0.9118917951471454,
+            "balanced_accuracy": 0.3622021595529829,
+            "confusion": [
+              [
+                142385,
+                6816,
+                3859
+              ],
+              [
+                1569,
+                212,
+                50
+              ],
+              [
+                1437,
+                53,
+                63
+              ]
+            ],
+            "precision": [
+              0.9793247174859516,
+              0.029939274113825732,
+              0.015861027190332326
+            ],
+            "recall": [
+              0.9302561087155364,
+              0.11578372474057892,
+              0.04056664520283323
+            ],
+            "thermal_rise_recall": 0.043835616438356165,
+            "thermal_drop_recall": 0.03766707168894289,
+            "throttle_recall": 0.11578372474057892,
+            "binary": {
+              "precision": 0.034198860037998734,
+              "recall": 0.11170212765957446,
+              "f1": 0.052365449885710326
+            },
+            "false_alarms_per_normal_hour": 81.68561348490788,
+            "normal_alarm_fraction": 0.06974389128446361,
+            "event_recall": 0.3153526970954357,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 3473,
+            "detected_events": 152,
+            "total_events": 482,
+            "delay_median_s": 2.0,
+            "delay_p90_s": 11.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 15
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 8
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 129
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        },
+        "permute_RPM_and_fuel": {
+          "scores": {
+            "macro_f1": 0.5644454613432027,
+            "accuracy": 0.9629963437396128,
+            "balanced_accuracy": 0.5523694744090176,
+            "confusion": [
+              [
+                149527,
+                3345,
+                188
+              ],
+              [
+                1351,
+                472,
+                8
+              ],
+              [
+                883,
+                14,
+                656
+              ]
+            ],
+            "precision": [
+              0.9852794855068167,
+              0.1232054293918037,
+              0.7699530516431925
+            ],
+            "recall": [
+              0.9769175486737227,
+              0.2577826324412889,
+              0.4224082421120412
+            ],
+            "thermal_rise_recall": 0.8958904109589041,
+            "thermal_drop_recall": 0.002430133657351154,
+            "throttle_recall": 0.2577826324412889,
+            "binary": {
+              "precision": 0.24556907964979713,
+              "recall": 0.3398345153664303,
+              "f1": 0.2851121854468824
+            },
+            "false_alarms_per_normal_hour": 38.737749901999216,
+            "normal_alarm_fraction": 0.023082451326277276,
+            "event_recall": 0.3630705394190871,
+            "normal_hours": 42.516666666666666,
+            "false_starts": 1647,
+            "detected_events": 175,
+            "total_events": 482,
+            "delay_median_s": 0.0,
+            "delay_p90_s": 3.0,
+            "event_families": {
+              "thermal_drop": {
+                "events": 17,
+                "detected": 5
+              },
+              "thermal_rise": {
+                "events": 17,
+                "detected": 17
+              },
+              "throttle": {
+                "events": 448,
+                "detected": 153
+              }
+            }
+          },
+          "permuted_blocks": 2612
+        }
+      }
+    }
+  },
+  "selection_constraints": {
+    "event_floor": 0.46799999999999997,
+    "throttle_floor": 0.30636307881018093,
+    "false_ceiling": 34.74285337030435,
+    "reduced_alarm_pool": true
+  },
+  "source_groups": {
+    "validation": 16,
+    "reused_test": 20
+  },
+  "test_eligible_rows": 627540,
+  "test_scope": "Exploratory reuse of the previously viewed V1 test set.",
+  "training_fit_count": 7,
+  "v1_reference": "aero_twin\\run",
+  "xgboost": "Not evaluated. XGBoost was absent and pip could not resolve a compatible distribution from the official index.",
+  "thermal_v1": {
+    "1": {
+      "1": {
+        "grey_box": {
+          "n": 157465,
+          "mae": 0.14147663859145687,
+          "rmse": 0.19960080954941686,
+          "r2": 0.9999575308004156
+        },
+        "persistence": {
+          "n": 157465,
+          "mae": 0.14585526942495156,
+          "rmse": 0.22963042155862465,
+          "r2": 0.9999437906807801
+        }
+      },
+      "2": {
+        "grey_box": {
+          "n": 157465,
+          "mae": 0.14123275594837306,
+          "rmse": 0.1993388884318531,
+          "r2": 0.9999468240337741
+        },
+        "persistence": {
+          "n": 157465,
+          "mae": 0.1479065189089639,
+          "rmse": 0.23399316701565231,
+          "r2": 0.999926728062338
+        }
+      },
+      "3": {
+        "grey_box": {
+          "n": 157465,
+          "mae": 0.13432835186513978,
+          "rmse": 0.1932674886015624,
+          "r2": 0.9999583077892309
+        },
+        "persistence": {
+          "n": 157465,
+          "mae": 0.1382072206522085,
+          "rmse": 0.2215466255954629,
+          "r2": 0.9999452142517778
+        }
+      },
+      "4": {
+        "grey_box": {
+          "n": 157465,
+          "mae": 0.13705338449608873,
+          "rmse": 0.1994390695943429,
+          "r2": 0.9999540029488321
+        },
+        "persistence": {
+          "n": 157465,
+          "mae": 0.14466452862540882,
+          "rmse": 0.2333878364354997,
+          "r2": 0.9999370108210586
+        }
+      }
+    },
+    "5": {
+      "1": {
+        "grey_box": {
+          "n": 157385,
+          "mae": 0.6701042904367299,
+          "rmse": 0.9428059679446135,
+          "r2": 0.9990502597261689
+        },
+        "persistence": {
+          "n": 157385,
+          "mae": 0.7115423960352002,
+          "rmse": 1.1035983622841252,
+          "r2": 0.9986986853966388
+        }
+      },
+      "2": {
+        "grey_box": {
+          "n": 157385,
+          "mae": 0.6668415246254801,
+          "rmse": 0.942937614312566,
+          "r2": 0.9988073913741484
+        },
+        "persistence": {
+          "n": 157385,
+          "mae": 0.7216971121771454,
+          "rmse": 1.1271500617975452,
+          "r2": 0.9982958983229033
+        }
+      },
+      "3": {
+        "grey_box": {
+          "n": 157385,
+          "mae": 0.6280918744022631,
+          "rmse": 0.8773750912209682,
+          "r2": 0.9991390424038759
+        },
+        "persistence": {
+          "n": 157385,
+          "mae": 0.6683425993582617,
+          "rmse": 1.0329323620365294,
+          "r2": 0.9988066854681987
+        }
+      },
+      "4": {
+        "grey_box": {
+          "n": 157385,
+          "mae": 0.6473512741047885,
+          "rmse": 0.942684859457618,
+          "r2": 0.9989698539764333
+        },
+        "persistence": {
+          "n": 157385,
+          "mae": 0.7046249642596181,
+          "rmse": 1.1228106483044527,
+          "r2": 0.9985385674635004
+        }
+      }
+    },
+    "30": {
+      "1": {
+        "grey_box": {
+          "n": 156885,
+          "mae": 3.798818275201025,
+          "rmse": 5.296513618492204,
+          "r2": 0.9695960488118167
+        },
+        "persistence": {
+          "n": 156885,
+          "mae": 4.131488670044938,
+          "rmse": 6.375621864875458,
+          "r2": 0.9559450266608294
+        }
+      },
+      "2": {
+        "grey_box": {
+          "n": 156885,
+          "mae": 3.786194907079435,
+          "rmse": 5.313560345556719,
+          "r2": 0.9615887090569435
+        },
+        "persistence": {
+          "n": 156885,
+          "mae": 4.184342671383497,
+          "rmse": 6.504731029587755,
+          "r2": 0.9424366109141332
+        }
+      },
+      "3": {
+        "grey_box": {
+          "n": 156885,
+          "mae": 3.576705144136892,
+          "rmse": 4.936396292034437,
+          "r2": 0.9724066128248724
+        },
+        "persistence": {
+          "n": 156885,
+          "mae": 3.868677693852184,
+          "rmse": 5.942485347321681,
+          "r2": 0.9600127793616853
+        }
+      },
+      "4": {
+        "grey_box": {
+          "n": 156885,
+          "mae": 3.6954428486057034,
+          "rmse": 5.342590004747631,
+          "r2": 0.9664114844553748
+        },
+        "persistence": {
+          "n": 156885,
+          "mae": 4.092889058864772,
+          "rmse": 6.48603337426044,
+          "r2": 0.9504954093251562
+        }
+      }
+    }
+  },
+  "final_model_input_names": [
+    "E1 RPM",
+    "E1 FFlow",
+    "E1 CHT1",
+    "E1 CHT2",
+    "E1 CHT3",
+    "E1 CHT4",
+    "rate E1 RPM",
+    "rate E1 FFlow",
+    "rate E1 CHT1",
+    "rate E1 CHT2",
+    "rate E1 CHT3",
+    "rate E1 CHT4",
+    "mean 5s E1 RPM",
+    "mean 5s E1 FFlow",
+    "mean 5s E1 CHT1",
+    "mean 5s E1 CHT2",
+    "mean 5s E1 CHT3",
+    "mean 5s E1 CHT4",
+    "sd 5s E1 RPM",
+    "sd 5s E1 FFlow",
+    "sd 5s E1 CHT1",
+    "sd 5s E1 CHT2",
+    "sd 5s E1 CHT3",
+    "sd 5s E1 CHT4",
+    "change 5s E1 RPM",
+    "change 5s E1 FFlow",
+    "change 5s E1 CHT1",
+    "change 5s E1 CHT2",
+    "change 5s E1 CHT3",
+    "change 5s E1 CHT4",
+    "mean 30s E1 RPM",
+    "mean 30s E1 FFlow",
+    "mean 30s E1 CHT1",
+    "mean 30s E1 CHT2",
+    "mean 30s E1 CHT3",
+    "mean 30s E1 CHT4",
+    "sd 30s E1 RPM",
+    "sd 30s E1 FFlow",
+    "sd 30s E1 CHT1",
+    "sd 30s E1 CHT2",
+    "sd 30s E1 CHT3",
+    "sd 30s E1 CHT4",
+    "change 30s E1 RPM",
+    "change 30s E1 FFlow",
+    "change 30s E1 CHT1",
+    "change 30s E1 CHT2",
+    "change 30s E1 CHT3",
+    "change 30s E1 CHT4",
+    "CHT spread",
+    "residual E1 CHT1",
+    "residual E1 CHT2",
+    "residual E1 CHT3",
+    "residual E1 CHT4",
+    "absolute residual E1 CHT1",
+    "absolute residual E1 CHT2",
+    "absolute residual E1 CHT3",
+    "absolute residual E1 CHT4",
+    "mean residual 5s E1 CHT1",
+    "mean residual 5s E1 CHT2",
+    "mean residual 5s E1 CHT3",
+    "mean residual 5s E1 CHT4",
+    "sd residual 5s E1 CHT1",
+    "sd residual 5s E1 CHT2",
+    "sd residual 5s E1 CHT3",
+    "sd residual 5s E1 CHT4",
+    "residual change 5s E1 CHT1",
+    "residual change 5s E1 CHT2",
+    "residual change 5s E1 CHT3",
+    "residual change 5s E1 CHT4",
+    "residual 5s E1 CHT1",
+    "residual 5s E1 CHT2",
+    "residual 5s E1 CHT3",
+    "residual 5s E1 CHT4",
+    "absolute residual 5s E1 CHT1",
+    "absolute residual 5s E1 CHT2",
+    "absolute residual 5s E1 CHT3",
+    "absolute residual 5s E1 CHT4",
+    "residual 30s E1 CHT1",
+    "residual 30s E1 CHT2",
+    "residual 30s E1 CHT3",
+    "residual 30s E1 CHT4",
+    "absolute residual 30s E1 CHT1",
+    "absolute residual 30s E1 CHT2",
+    "absolute residual 30s E1 CHT3",
+    "absolute residual 30s E1 CHT4"
+  ]
+}

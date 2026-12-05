@@ -1,0 +1,51 @@
+{
+  "metrics": {
+    "accuracy": 0.966134157757304,
+    "macro_f1": 0.5689761073199561,
+    "balanced_accuracy": 0.6286887997903029,
+    "confusion": [
+      [
+        155353,
+        2367,
+        1282
+      ],
+      [
+        1052,
+        828,
+        31
+      ],
+      [
+        750,
+        17,
+        696
+      ]
+    ],
+    "classes": {
+      "Normal": {
+        "precision": 0.9885336133116986,
+        "recall": 0.9770506031370675,
+        "f1": 0.9827585661554228,
+        "average_precision": 0.9894426546600248,
+        "support": 159002
+      },
+      "Throttle anomaly": {
+        "precision": 0.2577833125778331,
+        "recall": 0.43328100470957615,
+        "f1": 0.32324809681827055,
+        "average_precision": 0.23212686414896483,
+        "support": 1911
+      },
+      "Thermal anomaly": {
+        "precision": 0.3464410154305625,
+        "recall": 0.47573479152426523,
+        "f1": 0.4009216589861751,
+        "average_precision": 0.45182655941328526,
+        "support": 1463
+      }
+    }
+  },
+  "train_groups": 63,
+  "test_groups": 5,
+  "fit_seconds": 39.894768800004385,
+  "eligible_rows": 162376
+}

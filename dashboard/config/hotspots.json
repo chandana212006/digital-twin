@@ -1,0 +1,101 @@
+{
+  "caption": "Illustrative engine model - data is simulated",
+  "sensors": [
+    {
+      "id": "rpm",
+      "label": "Engine Speed",
+      "short": "RPM",
+      "unit": "rev/min",
+      "role": "Context (propeller / crankshaft speed)",
+      "subsystem": "context",
+      "has_expected": false,
+      "position": [0.0, 0.14, -0.56],
+      "anchor": [0.0, 0.04, -0.48],
+      "side": "left"
+    },
+    {
+      "id": "map_inhg",
+      "label": "Manifold Absolute Pressure",
+      "short": "MAP",
+      "unit": "inHg abs",
+      "role": "Context (operating load proxy)",
+      "subsystem": "context",
+      "has_expected": false,
+      "position": [0.0, 0.44, 0.08],
+      "anchor": [0.0, 0.28, 0.04],
+      "side": "top"
+    },
+    {
+      "id": "cht_c",
+      "label": "Cylinder Head Temperature",
+      "short": "CHT",
+      "unit": "°C",
+      "role": "Thermal target & specialist input",
+      "subsystem": "thermal",
+      "has_expected": true,
+      "position": [0.68, 0.16, 0.22],
+      "anchor": [0.46, 0.04, 0.18],
+      "side": "right"
+    },
+    {
+      "id": "egt_c",
+      "label": "Exhaust Gas Temperature",
+      "short": "EGT",
+      "unit": "°C",
+      "role": "Thermal & combustion specialist target",
+      "subsystem": "thermal",
+      "has_expected": true,
+      "position": [0.64, -0.32, -0.16],
+      "anchor": [0.38, -0.22, -0.14],
+      "side": "right"
+    },
+    {
+      "id": "oil_press_psi",
+      "label": "Oil Pressure",
+      "short": "OIL P",
+      "unit": "psi",
+      "role": "Lubrication target & specialist input",
+      "subsystem": "lubrication",
+      "has_expected": true,
+      "position": [-0.62, -0.16, 0.24],
+      "anchor": [-0.26, -0.18, 0.22],
+      "side": "left"
+    },
+    {
+      "id": "oil_temp_c",
+      "label": "Oil Temperature",
+      "short": "OIL T",
+      "unit": "°C",
+      "role": "Lubrication target & thermal lag proxy",
+      "subsystem": "lubrication",
+      "has_expected": true,
+      "position": [-0.56, -0.44, -0.18],
+      "anchor": [-0.22, -0.34, -0.14],
+      "side": "left"
+    },
+    {
+      "id": "vibration_g",
+      "label": "Vibration Magnitude",
+      "short": "VIB",
+      "unit": "g",
+      "role": "Vibration proxy (combustion specialist target)",
+      "subsystem": "vibration",
+      "has_expected": true,
+      "position": [0.46, -0.26, 0.42],
+      "anchor": [0.16, -0.12, 0.34],
+      "side": "right"
+    },
+    {
+      "id": "ambient_c",
+      "label": "Ambient Temperature",
+      "short": "OAT",
+      "unit": "°C",
+      "role": "Context (thermal environment)",
+      "subsystem": "context",
+      "has_expected": false,
+      "position": [-0.62, 0.42, 0.28],
+      "anchor": [-0.36, 0.28, 0.22],
+      "side": "left"
+    }
+  ]
+}
